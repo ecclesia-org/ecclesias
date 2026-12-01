@@ -49,6 +49,10 @@ for f in sorted((ROOT / "content/posts").glob("*.md")):
     body = m.group(2)
     if meta.get("format") == "markdown":
         body = markdown.markdown(body, extensions=["extra", "sane_lists"])
+    # 유튜브 주소를 넣었으면 영상 번호만 뽑기
+    yt = str(meta.get("youtube") or "")
+    m2 = re.search(r"(?:v=|youtu\.be/|shorts/|embed/)([\w-]{11})", yt) or re.fullmatch(r"([\w-]{11})", yt.strip())
+    meta["youtube"] = m2.group(1) if m2 else ""
     meta["id"] = f.stem
     meta["date"] = str(meta.get("date", ""))
     meta["body"] = body

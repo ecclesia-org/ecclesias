@@ -1,0 +1,85 @@
+# Pages CMS (app.pagescms.org) 글쓰기 화면 설정
+media:
+  input: static/assets/uploads
+  output: /assets/uploads
+
+content:
+  - name: posts
+    label: 말씀 자료실 글
+    type: collection
+    path: content/posts
+    filename: '{year}{month}{day}-{hour}{minute}{second}.md'
+    subfolders: false
+    view:
+      fields: [title, sub, date]
+      primary: title
+      sort: [date, title]
+      search: [title]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: 제목
+        type: string
+        required: true
+      - name: date
+        label: 날짜
+        type: date
+        required: true
+      - name: category
+        label: 분류
+        type: select
+        required: true
+        options:
+          values:
+            - { value: swedenborg-works, label: 천계비의 · 스베덴보리 저작 }
+            - { value: arcana, label: 교회비의 }
+            - { value: scripts, label: 영상 대본 }
+            - { value: easy, label: 쉽게 풀어 읽는 말씀 }
+            - { value: news, label: 선교회 소식 }
+      - name: sub
+        label: 세부 칸
+        type: select
+        required: true
+        options:
+          values:
+            - { value: 천계비의 발췌, label: "천계비의 · 스베덴보리 › 천계비의 발췌" }
+            - { value: 하나님의 모양과 형상, label: "천계비의 · 스베덴보리 › 하나님의 모양과 형상" }
+            - { value: 말씀에 대한 바른 이해, label: "천계비의 · 스베덴보리 › 말씀에 대한 바른 이해" }
+            - { value: 영적인 표징과 표의, label: "천계비의 · 스베덴보리 › 영적인 표징과 표의" }
+            - { value: 새 예루살렘 사대교리, label: "천계비의 · 스베덴보리 › 새 예루살렘 사대교리" }
+            - { value: 새 교회 교리해설, label: "천계비의 · 스베덴보리 › 새 교회 교리해설" }
+            - { value: 스베덴보리 생애와 신학사상, label: "천계비의 · 스베덴보리 › 생애와 신학사상" }
+            - { value: 마태복음, label: "교회비의 › 마태복음" }
+            - { value: 마가복음, label: "교회비의 › 마가복음" }
+            - { value: 누가복음, label: "교회비의 › 누가복음" }
+            - { value: 요한복음, label: "교회비의 › 요한복음" }
+            - { value: 표징어 해설, label: "교회비의 › 표징어 해설" }
+            - { value: 책 소개·평가, label: "교회비의 › 책 소개·평가" }
+            - { value: 롱폼 대본, label: "영상 대본 › 롱폼 대본" }
+            - { value: 쇼츠 대본, label: "영상 대본 › 쇼츠 대본" }
+            - { value: English Scripts, label: "영상 대본 › English Scripts" }
+            - { value: 오디오 해설, label: "쉽게 풀어 읽는 말씀 › 오디오 해설" }
+            - { value: 요약 노트, label: "쉽게 풀어 읽는 말씀 › 요약 노트" }
+            - { value: 묻고 답하기, label: "쉽게 풀어 읽는 말씀 › 묻고 답하기" }
+            - { value: 알림, label: "선교회 소식 › 알림" }
+            - { value: 출간 소식, label: "선교회 소식 › 출간 소식" }
+      - name: scripture
+        label: 성경 책과 장 (선택, 예 "마태복음 5")
+        type: string
+      - name: youtube
+        label: 유튜브 영상 주소 (선택)
+        type: string
+      - name: audio
+        label: 오디오 파일 (선택)
+        type: file
+      - name: old_board
+        label: 옛 홈페이지 게시판
+        type: string
+        hidden: true
+      - name: body
+        label: 본문
+        type: rich-text
+        options:
+          format: html
