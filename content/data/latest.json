@@ -1,25 +1,239 @@
 {
-  "updated": "2026-12-01",
-  "channels": {
-    "sermon": {"handle": "@ecclesia7733", "id": "UCUqKVyIr4FUgamc2g_dIh8Q", "videos": [
-      {"id": "rgsRosjEGus", "title": "온유한 사람은, 정말 손해만 볼까? #shorts #신앙 #성경 #교회비의", "published": "2026-11-30"},
-      {"id": "-nN2_tXNRG8", "title": "슬퍼하는 사람이, 왜 복이 있다고 하실까? #shorts #신앙 #성경 #교회비의", "published": "2026-11-29"},
-      {"id": "bXb3SiQGHTU", "title": "누가복음2장39-47(만나지 못하매 찾으면서 예루살렘에 돌아갔더니 사흘 후에 성전에서 만난즉)#교회비의 #라정채 목자 #스베덴보리 #천계비의", "published": "2026-11-29"},
-      {"id": "YaoGr_9WRHQ", "title": "하나님은 왜 사람이 되셨을까? #shorts #요한복음 #교회비의", "published": "2026-11-28"},
-      {"id": "6O7i3Aa67KA", "title": "요한복음16장28-33( 세상에서는 너희가 환난을 당하나 담대하라 내가 세상을 이기었노라)#교회비의 #라정채목자#스베데보리 #천계비의 #주님의 영화 #세상 #멸망된 교회", "published": "2026-11-25"},
-      {"id": "Ytnrrpi6dhc", "title": "누가복음2장36-38(아셀 지파 바누엘의 딸 안나라 하는 선지자가 있어 나이가 매우 많았더라 ) #교회비의 #라정채목자 #스베덴보리 #천계비의 #아셀", "published": "2026-11-22"}
-    ]},
-    "ko": {"handle": "@ArcanaEcclesia", "id": "UCQ5fgs2GgMFdWaVmGdp0zBg", "videos": [
-      {"id": "ohzDGJ1ZOuw", "title": "입술로는 공경하는데, 주님은 왜 마음이 멀다고 하실까? #shorts #신앙 #성경 #교회비의", "published": "2026-11-30"},
-      {"id": "yjL7Ko-UC_k", "title": "주님은 오늘도 내 영혼의 병을 고치실까? | 마태복음 4장 23~25절 속뜻", "published": "2026-11-29"},
-      {"id": "IRG0LZVQs3U", "title": "손을 안 씻고 먹으면, 정말 하나님 앞에 더러워질까? #shorts #신앙 #성경 #교회비의", "published": "2026-11-29"},
-      {"id": "j-JikxwI9i0", "title": "하나님은 왜 선악과를 만드셨어요? | 교회비의 어린이 만화 · 성경 질문 ①", "published": "2026-11-28"}
-    ]},
-    "en": {"handle": "@ArcanaEcclesia-y8j", "id": "UCkVKA5dryk76IIPP1xhE3Kw", "videos": [
-      {"id": "-2CYRhNWGRQ", "title": "You Honor Him with Your Lips, but Where Is Your Heart? #shorts #bible #Swedenborg", "published": "2026-11-30"},
-      {"id": "A80Ip-BFSIE", "title": "Unwashed Hands, an Unclean Soul? #shorts #bible #Swedenborg", "published": "2026-11-29"},
-      {"id": "lct-HAmqNnU", "title": "The Wind Keeps Rising, So Where Is the Lord? #shorts #bible #Swedenborg", "published": "2026-11-28"},
-      {"id": "3NDn0m6egJU", "title": "I Have So Little, What Can I Possibly Share? #shorts #bible #Swedenborg", "published": "2026-11-27"}
-    ]}
+ "updated": "2026-12-01",
+ "channels": {
+  "sermon": {
+   "handle": "@ecclesia7733",
+   "id": "UCUqKVyIr4FUgamc2g_dIh8Q",
+   "videos": [
+    {
+     "id": "rgsRosjEGus",
+     "title": "온유한 사람은, 정말 손해만 볼까? #shorts #신앙 #성경 #교회비의",
+     "published": "2026-11-30",
+     "desc": "주님은 온유한 자가 땅을 기업으로 받는다고 하셨습니다.\n온유함은 무엇이고, 그들이 상속받는 땅은 무엇인지 말씀의 속뜻으로 풀어 봅니다.\n\n📖 보다 깊은 가르침을 원하시는 분께, 라정채 목자의 사복음서 영적 해설서 『교회비의(敎會秘義) Arcana Ecclesia』를 권합니다. 이 영상은 제2권(마태복음 5~6장) 624~632항의 내용입니다.\n\n#교회비의 #마태복음 #산상수훈 #말씀의속뜻 #영적해석 #스베덴보리"
+    },
+    {
+     "id": "-nN2_tXNRG8",
+     "title": "슬퍼하는 사람이, 왜 복이 있다고 하실까? #shorts #신앙 #성경 #교회비의",
+     "published": "2026-11-29",
+     "desc": "주님은 애통하는 자가 복이 있다고 하셨습니다.\n말씀의 속뜻에서 이 슬픔은 무엇이고, 주님은 그들을 어떻게 위로하시는지 풀어 봅니다.\n\n📖 보다 깊은 가르침을 원하시는 분께, 라정채 목자의 사복음서 영적 해설서 『교회비의(敎會秘義) Arcana Ecclesia』를 권합니다. 이 영상은 제2권(마태복음 5~6장) 619~623항의 내용입니다.\n\n#교회비의 #마태복음 #산상수훈 #말씀의속뜻 #영적해석 #스베덴보리"
+    },
+    {
+     "id": "bXb3SiQGHTU",
+     "title": "누가복음2장39-47(만나지 못하매 찾으면서 예루살렘에 돌아갔더니 사흘 후에 성전에서 만난즉)#교회비의 #라정채 목자 #스베덴보리 #천계비의",
+     "published": "2026-11-29",
+     "desc": "채널명: 라정채-새예루살렘선교회 TV\n\n안녕하십니까? 새예루살렘 선교회 라정채 목자입니다. 이곳은 에마누엘 스베덴보리의 거룩한 가르침에 기초하여 성경 말씀의 깊은 영적 의미를 전하는 공간입니다.\n\n문자적인 해석을 넘어, 말씀 속에 감추어진 생명의 빛과 천국의 원리를 통해 여러분을 영적 거듭남의 길로 안내합니다.\n📜 채널의 핵심 사역: 이 채널에서는 창세기, 출애굽기, 마태복음, 마가복음, 요한복음, 요한계시록 등 성경의 주요 말씀들을 장별, 절별로 깊이 있게 강해합니다.\n\n영적 해설(영해): 성경의 내적 의미를 밝혀 영혼의 양식으로"
+    },
+    {
+     "id": "YaoGr_9WRHQ",
+     "title": "하나님은 왜 사람이 되셨을까? #shorts #요한복음 #교회비의",
+     "published": "2026-11-28",
+     "desc": "📖 요한복음 1장 14절 · 말씀의 속뜻\n\"말씀이 육신이 되어 우리 가운데 거하시매.\" '거하다(에스케노센)'의 뿌리 '스케네'는 장막입니다. 무한하신 하나님은 사람의 모습을 입으셔야만 유한한 우리에게 가까이 오실 수 있었고, 지금도 성경 말씀 속에서 우리 곁에 장막을 치고 함께하십니다.\n📖 보다 깊은 가르침을 원하시는 분께, 라정채 목자의 사복음서 영적 해설서 『교회비의(敎會秘義) Arcana Ecclesia』를 권합니다. 이 영상은 요한복음 1장 9237항의 내용입니다.\n#교회비의 #요한복음 #말씀의속뜻 #스베덴보리 #라정채목자"
+    },
+    {
+     "id": "Q07pUeWST90",
+     "title": "영이 가난한 자가 왜 복이 있을까? #shorts #신앙 #성경 #교회비의",
+     "published": "2026-11-27",
+     "desc": "\"영이 가난한 자는 복이 있나니, 천국이 그들의 것이요.\"\n가난한 것이 왜 복일까요? 성경이 말하는 가난과 복, 그리고 천국이 그들의 것이라는 말씀의 속뜻을 풀어 봅니다.\n\n📖 보다 깊은 가르침을 원하시는 분께, 라정채 목자의 사복음서 영적 해설서 『교회비의(敎會秘義) Arcana Ecclesia』를 권합니다. 이 영상은 제2권(마태복음 5~6장) 604~618항의 내용입니다.\n\n#교회비의 #마태복음 #말씀의속뜻 #영적해석 #스베덴보리 #신앙"
+    },
+    {
+     "id": "TUF5nAZg94w",
+     "title": "예수님은 왜 산에 올라가 가르치셨을까? #shorts #신앙 #성경 #교회비의",
+     "published": "2026-11-26",
+     "desc": "주님은 무리를 보시고 산에 올라가 앉으셨고, 제자들이 나아오자 입을 열어 가르치셨습니다.\n산상수훈이 왜 산 위에서 시작되는지, 산과 앉으심과 입을 여심의 속뜻을 풀어 봅니다.\n\n📖 보다 깊은 가르침을 원하시는 분께, 라정채 목자의 사복음서 영적 해설서 『교회비의(敎會秘義) Arcana Ecclesia』를 권합니다. 이 영상은 제2권(마태복음 5~6장) 590~599항의 내용입니다.\n\n#교회비의 #마태복음 #말씀의속뜻 #영적해석 #스베덴보리 #신앙"
+    },
+    {
+     "id": "TQmeIaKIYn4",
+     "title": "주님은 왜 억지로 나를 고치지 않으실까? #shorts #신앙 #성경 #교회비의",
+     "published": "2026-11-25",
+     "desc": "사람들이 온갖 병든 이들을 주님께 데려오자, 주님은 그들을 고치셨습니다.\n주님은 전능하신데, 왜 내 악을 한순간에 억지로 고치지 않으실까요? 데려오는 일과 고치시는 일의 속뜻을 풀어 봅니다.\n\n📖 보다 깊은 가르침을 원하시는 분께, 라정채 목자의 사복음서 영적 해설서 『교회비의(敎會秘義) Arcana Ecclesia』를 권합니다. 이 영상은 제1권(마태복음 1~4장) 583~586항의 내용입니다.\n\n#교회비의 #마태복음 #말씀의속뜻 #영적해석 #스베덴보리 #신앙"
+    },
+    {
+     "id": "6O7i3Aa67KA",
+     "title": "요한복음16장28-33( 세상에서는 너희가 환난을 당하나 담대하라 내가 세상을 이기었노라)#교회비의 #라정채목자#스베데보리 #천계비의 #주님의 영화 #세상 #멸망된 교회",
+     "published": "2026-11-25",
+     "desc": "채널명: 라정채-새예루살렘선교회 TV\n\n안녕하십니까? 새예루살렘 선교회 라정채 목자입니다. 이곳은 에마누엘 스베덴보리의 거룩한 가르침에 기초하여 성경 말씀의 깊은 영적 의미를 전하는 공간입니다.\n\n문자적인 해석을 넘어, 말씀 속에 감추어진 생명의 빛과 천국의 원리를 통해 여러분을 영적 거듭남의 길로 안내합니다.\n📜 채널의 핵심 사역: 이 채널에서는 창세기, 출애굽기, 마태복음, 마가복음, 요한복음, 요한계시록 등 성경의 주요 말씀들을 장별, 절별로 깊이 있게 강해합니다.\n\n영적 해설(영해): 성경의 내적 의미를 밝혀 영혼의 양식으로"
+    },
+    {
+     "id": "s__-RhOa9Mo",
+     "title": "교회에 다니면 하나님의 자녀일까? #shorts #요한복음 #교회비의",
+     "published": "2026-11-24",
+     "desc": "📖 요한복음 1장 12~13절 · 말씀의 속뜻\n\"그를 영접하는 자 곧 그의 이름을 믿는 자들에게는 하나님의 자식이 되는 권세를 주셨으니.\" '권세(엑수시아)'의 뿌리 '엑세스티'에 담긴 뜻으로, 자녀라는 이름표가 아니라 자녀로 살아갈 자유와 능력, 그리고 주님께로부터 다시 태어나는 길을 풀어 봅니다.\n📖 보다 깊은 가르침을 원하시는 분께, 라정채 목자의 사복음서 영적 해설서 『교회비의(教會秘義) Arcana Ecclesia』를 권합니다. 이 영상은 요한복음 1장 9232~9236항의 내용입니다.\n#교회비의 #요한복음 #말씀의속뜻 #"
+    },
+    {
+     "id": "4ZPJ34WjyaY",
+     "title": "예수님은 내 영혼의 어떤 병을 고치실까? #shorts #신앙 #성경 #교회비의",
+     "published": "2026-11-23",
+     "desc": "주님은 백성 중의 모든 병과 모든 약한 것을 고치셨습니다.\n영혼의 병은 무엇이고, 왜 레위기에서는 병든 사람을 의사가 아니라 제사장에게 데려가라고 했는지 풀어 봅니다.\n\n📖 보다 깊은 가르침을 원하시는 분께, 라정채 목자의 사복음서 영적 해설서 『교회비의(敎會秘義) Arcana Ecclesia』를 권합니다. 이 영상은 제1권(마태복음 1~4장) 580~581항의 내용입니다.\n\n#교회비의 #마태복음 #말씀의속뜻 #영적해석 #스베덴보리 #신앙"
+    },
+    {
+     "id": "gGh2JwPazb0",
+     "title": "천국 복음, 정말 죽어서 가는 곳의 이야기일까? #shorts #신앙 #성경 #교회비의",
+     "published": "2026-11-22",
+     "desc": "주님은 회당에서 가르치시고, 천국 복음을 선포하셨습니다.\n천국은 죽은 뒤에야 들어가는 먼 곳일까요? 말씀의 속뜻에서 천국과 복음, 선포가 무엇을 뜻하는지 풀어 봅니다.\n\n📖 보다 깊은 가르침을 원하시는 분께, 라정채 목자의 사복음서 영적 해설서 『교회비의(敎會秘義) Arcana Ecclesia』를 권합니다. 이 영상은 제1권(마태복음 1~4장) 577~579항의 내용입니다.\n\n#교회비의 #마태복음 #말씀의속뜻 #영적해석 #스베덴보리 #신앙"
+    },
+    {
+     "id": "Ytnrrpi6dhc",
+     "title": "누가복음2장36-38(아셀 지파 바누엘의 딸 안나라 하는 선지자가 있어 나이가 매우 많았더라 ) #교회비의 #라정채목자 #스베덴보리 #천계비의 #아셀",
+     "published": "2026-11-22",
+     "desc": "채널명: 라정채-새예루살렘선교회 TV\n\n안녕하십니까? 새예루살렘 선교회 라정채 목자입니다. 이곳은 에마누엘 스베덴보리의 거룩한 가르침에 기초하여 성경 말씀의 깊은 영적 의미를 전하는 공간입니다.\n\n문자적인 해석을 넘어, 말씀 속에 감추어진 생명의 빛과 천국의 원리를 통해 여러분을 영적 거듭남의 길로 안내합니다.\n📜 채널의 핵심 사역: 이 채널에서는 창세기, 출애굽기, 마태복음, 마가복음, 요한복음, 요한계시록 등 성경의 주요 말씀들을 장별, 절별로 깊이 있게 강해합니다.\n\n영적 해설(영해): 성경의 내적 의미를 밝혀 영혼의 양식으로"
+    }
+   ]
+  },
+  "ko": {
+   "handle": "@ArcanaEcclesia",
+   "id": "UCQ5fgs2GgMFdWaVmGdp0zBg",
+   "videos": [
+    {
+     "id": "ohzDGJ1ZOuw",
+     "title": "입술로는 공경하는데, 주님은 왜 마음이 멀다고 하실까? #shorts #신앙 #성경 #교회비의",
+     "published": "2026-11-30",
+     "desc": "입술로는 주님을 공경하는데, 주님은 왜 마음이 멀리 떠났다고 하실까요? 내 예배는 입술에 머물러 있을까요, 삶으로 이어지고 있을까요?\n마가복음 7장, 이사야의 말씀을 인용하신 주님의 대답 속에서 입술의 고백과 마음의 예배가 어떻게 다른지 풀어 봅니다.\n\n📖 보다 깊은 가르침을 원하시는 분께, 라정채 목자의 사복음서 영적 해설서 『교회비의(敎會秘義) Arcana Ecclesia』를 권합니다.\n\n#교회비의 #마가복음 #말씀의속뜻 #영적해석 #스베덴보리 #신앙"
+    },
+    {
+     "id": "yjL7Ko-UC_k",
+     "title": "주님은 오늘도 내 영혼의 병을 고치실까? | 마태복음 4장 23~25절 속뜻",
+     "published": "2026-11-29",
+     "desc": "주님은 갈릴리를 두루 다니시며 가르치시고, 천국 복음을 선포하시고, 모든 병과 약한 것을 고치셨습니다.\n이 세 절은 이천 년 전 이야기로 끝나지 않고, 오늘 내 영혼이 치유되어 다시 태어나는 순서를 보여 줍니다.\n\n순서\n0:00 여는 질문\n0:55 갈릴리, 말씀에서 배운 참된 앎\n1:45 회당, 가르침이 없으면 싸울 무기도 없습니다\n2:53 천국 복음, 죽어서 가는 곳의 소식일까?\n3:43 병과 약한 것, 의사가 아니라 제사장에게\n4:47 데려오는 일과 고치시는 일\n6:27 많은 무리, 마음의 모든 자리가 주님을 따를 때\n7:42 "
+    },
+    {
+     "id": "IRG0LZVQs3U",
+     "title": "손을 안 씻고 먹으면, 정말 하나님 앞에 더러워질까? #shorts #신앙 #성경 #교회비의",
+     "published": "2026-11-29",
+     "desc": "손을 씻지 않고 먹으면, 정말 하나님 앞에 더러워질까요? 혹시 나는 그릇만 닦고 마음은 그대로 두고 있지 않을까요?\n마가복음 7장, 손을 씻지 않고 빵을 먹은 제자들을 꾸짖은 바리새인들의 이야기 속에 감추어진, 참된 정결의 속뜻을 풀어 봅니다.\n\n📖 보다 깊은 가르침을 원하시는 분께, 라정채 목자의 사복음서 영적 해설서 『교회비의(敎會秘義) Arcana Ecclesia』를 권합니다.\n\n#교회비의 #마가복음 #말씀의속뜻 #영적해석 #스베덴보리 #신앙"
+    },
+    {
+     "id": "8pw2bWAZXC4",
+     "title": "하늘의 하나님이, 왜 사람의 몸을 입으셨을까? #shorts #신앙 #성경 #교회비의",
+     "published": "2026-11-29",
+     "desc": "끝이 없으신 하나님이 왜 굳이 사람의 몸을 입고 이 땅에 오셔야 했을까요? 요한복음 1장 14절 \"말씀이 육신이 되어 우리 가운데 거하시매\"의 속뜻에서, 무한하신 분이 유한한 사람에게 다가오시는 길과 오늘도 말씀 속에 머무시는 주님을 풀어 봅니다. 헬라어 '거하다'의 뿌리는 '스케네(장막)'입니다.\n\n📖 보다 깊은 가르침을 원하시는 분께, 라정채 목자의 사복음서 영적 해설서 『교회비의(教會秘義) Arcana Ecclesia』를 권합니다. 이 영상은 요한복음 1장 9237항의 내용입니다.\n\n#교회비의 #요한복음1장 #성육신 #말씀이육"
+    },
+    {
+     "id": "j-JikxwI9i0",
+     "title": "하나님은 왜 선악과를 만드셨어요? | 교회비의 어린이 만화 · 성경 질문 ①",
+     "published": "2026-11-28",
+     "desc": "먹지 말라고 하실 거면, 하나님은 왜 처음부터 선악과를 만드셨을까요?\n별이와 하늘이는 꿈속에서 천사 새벽이와 함께 에덴 동산에 가서, 두 나무와 뱀, 그리고 끝까지 돌보시는 주님의 사랑을 만납니다.\n스베덴보리의 영적인 해설을 바탕으로, 아이와 부모님이 함께 보기 좋게 만든 그림책 만화입니다.\n\n📖 차례\n00:00 여는 인사\n00:11 성경 질문 ① 하나님은 왜 선악과를 만드셨어요?\n00:47 꿈속의 에덴 동산\n01:06 사랑은 스스로 고를 때 진짜예요\n02:04 선악과 열매는 무슨 뜻일까요?\n02:29 생명나무\n02:52 뱀은 무엇"
+    },
+    {
+     "id": "vwGBsZHJehQ",
+     "title": "바람은 거세지는데, 주님은 어디 계실까? #shorts #신앙 #성경 #교회비의",
+     "published": "2026-11-28",
+     "desc": "기도해도 바람이 그치지 않고 밤은 깊어만 갈 때, 주님은 어디 계실까요?\n마가복음 6장, 밤 사경에 바다 위로 걸어오신 주님과 \"담대하라, 내니, 두려워 말라\"는 말씀의 속뜻으로, 시험 속에서도 나를 보고 계시는 주님을 풀어 봅니다.\n\n📖 보다 깊은 가르침을 원하시는 분께, 라정채 목자의 사복음서 영적 해설서 『교회비의(敎會秘義) Arcana Ecclesia』를 권합니다.\n\n#교회비의 #마가복음 #말씀의속뜻 #영적해석 #스베덴보리 #신앙"
+    },
+    {
+     "id": "2uAwEPj45Q8",
+     "title": "가진 게 이것뿐인데, 무엇을 나눌 수 있을까? #shorts #신앙 #성경 #교회비의",
+     "published": "2026-11-27",
+     "desc": "내가 가진 것은 이렇게 작은데, 무엇을 나눌 수 있을까요?\n마가복음 6장, \"너희가 먹을 것을 주라\"는 말씀과 빵 다섯 개와 물고기 두 마리의 속뜻으로, 작은 것이 열두 바구니로 채워지는 길을 풀어 봅니다.\n\n📖 보다 깊은 가르침을 원하시는 분께, 라정채 목자의 사복음서 영적 해설서 『교회비의(敎會秘義) Arcana Ecclesia』를 권합니다.\n\n#교회비의 #마가복음 #말씀의속뜻 #영적해석 #스베덴보리 #신앙"
+    },
+    {
+     "id": "9s2NvNde5Zw",
+     "title": "열심히 섬겼는데, 왜 마음은 텅 빈 것 같을까? #shorts #신앙 #성경 #교회비의",
+     "published": "2026-11-26",
+     "desc": "교회 일도, 봉사도 열심히 했는데, 왜 마음은 텅 빈 것 같을까요?\n마가복음 6장, \"너희는 따로 한적한 곳에 와서 잠시 쉬어라\"는 말씀의 속뜻으로, 주님이 우리를 광야로 부르시는 이유와 참된 쉼을 풀어 봅니다.\n\n📖 보다 깊은 가르침을 원하시는 분께, 라정채 목자의 사복음서 영적 해설서 『교회비의(敎會秘義) Arcana Ecclesia』를 권합니다.\n\n#교회비의 #마가복음 #말씀의속뜻 #영적해석 #스베덴보리 #신앙"
+    },
+    {
+     "id": "B7lbpL1qTEo",
+     "title": "옳은 줄 알면서, 왜 끝내 돌아서지 못할까? #shorts #신앙 #성경 #교회비의",
+     "published": "2026-11-25",
+     "desc": "옳은 줄 알면서도, 왜 끝내 그 자리에서 돌아서지 못할까요?\n마가복음 6장, 요한의 말을 달게 들으면서도 끝내 요한의 목을 벤 헤롯의 속뜻으로, 내 안에서 진리가 잘려 나가는 순간과 아직 남아 있는 희망을 풀어 봅니다.\n\n📖 보다 깊은 가르침을 원하시는 분께, 라정채 목자의 사복음서 영적 해설서 『교회비의(敎會秘義) Arcana Ecclesia』를 권합니다.\n\n#교회비의 #마가복음 #말씀의속뜻 #영적해석 #스베덴보리 #신앙"
+    },
+    {
+     "id": "c1sBXh8ShHs",
+     "title": "교회에 다니면 하나님의 자녀일까? #shorts #요한복음 #교회비의",
+     "published": "2026-11-25",
+     "desc": "📖 요한복음 1장 12~13절 · 말씀의 속뜻\n\"그를 영접하는 자 곧 그의 이름을 믿는 자들에게는 하나님의 자식이 되는 권세를 주셨으니.\" '권세(엑수시아)'의 뿌리 '엑세스티'에 담긴 뜻으로, 자녀라는 이름표가 아니라 자녀로 살아갈 자유와 능력, 그리고 주님께로부터 다시 태어나는 길을 풀어 봅니다.\n📖 보다 깊은 가르침을 원하시는 분께, 라정채 목자의 사복음서 영적 해설서 『교회비의(教會秘義) Arcana Ecclesia』를 권합니다. 이 영상은 요한복음 1장 9232~9236항의 내용입니다.\n#교회비의 #요한복음 #말씀의속뜻 #"
+    },
+    {
+     "id": "n1nPdh3vxzg",
+     "title": "받아 주지 않으면 먼지를 털라니, 주님은 냉정하신 걸까? #shorts #신앙 #성경 #교회비의",
+     "published": "2026-11-24",
+     "desc": "너희를 영접하지 않거든 발의 먼지를 털어 버리라니, 주님은 정말 냉정하신 분일까요?\n마가복음 6장, 발 아래 먼지를 떨어 버리라는 말씀의 속뜻으로, 그 말씀이 사실은 다른 사람이 아니라 내 마음의 집을 향하고 있음을 풀어 봅니다.\n\n📖 보다 깊은 가르침을 원하시는 분께, 라정채 목자의 사복음서 영적 해설서 『교회비의(敎會秘義) Arcana Ecclesia』를 권합니다.\n\n#교회비의 #마가복음 #말씀의속뜻 #영적해석 #스베덴보리 #신앙"
+    },
+    {
+     "id": "bEZGyr98dO0",
+     "title": "가진 것이 없는데, 정말 주님 일을 할 수 있을까? #shorts #신앙 #성경 #교회비의",
+     "published": "2026-11-23",
+     "desc": "가진 것도, 아는 것도 부족한 나, 정말 주님의 일을 할 수 있을까요?\n마가복음 6장, \"지팡이 외에는 아무것도 가지지 말라\"는 말씀의 속뜻으로, 빈 그릇에 채워지는 주님의 능력을 풀어 봅니다.\n\n📖 보다 깊은 가르침을 원하시는 분께, 라정채 목자의 사복음서 영적 해설서 『교회비의(敎會秘義) Arcana Ecclesia』를 권합니다.\n\n#교회비의 #마가복음 #말씀의속뜻 #영적해석 #스베덴보리 #신앙"
+    }
+   ]
+  },
+  "en": {
+   "handle": "@ArcanaEcclesia-y8j",
+   "id": "UCkVKA5dryk76IIPP1xhE3Kw",
+   "videos": [
+    {
+     "id": "-2CYRhNWGRQ",
+     "title": "You Honor Him with Your Lips, but Where Is Your Heart? #shorts #bible #Swedenborg",
+     "published": "2026-11-30",
+     "desc": "We honor the Lord with our lips, so why does He say our hearts are far from Him? Does my worship stop at my lips, or does it reach my life?\nIn Mark 7, the Lord answers with the words of Isaiah, and shows the difference between a confession of the lips and the worship of the heart.\n\n📖 For those who s"
+    },
+    {
+     "id": "A80Ip-BFSIE",
+     "title": "Unwashed Hands, an Unclean Soul? #shorts #bible #Swedenborg",
+     "published": "2026-11-29",
+     "desc": "If you eat without washing your hands, are you truly unclean before God? Or am I scrubbing the vessels while leaving my heart untouched?\nThe Pharisees who found fault with the disciples in Mark 7 reveal the hidden meaning of true cleansing.\n\n📖 For those who seek a deeper teaching, we recommend Arcan"
+    },
+    {
+     "id": "lct-HAmqNnU",
+     "title": "The Wind Keeps Rising, So Where Is the Lord? #shorts #bible #Swedenborg",
+     "published": "2026-11-28",
+     "desc": "When I pray and the wind does not stop, and the night only grows darker, where is the Lord?\nThe Lord walking on the sea in the fourth watch of the night in Mark 6, and His words, \"Take heart, it is I, do not be afraid,\" reveal the Lord who watches over us in every temptation.\n\n📖 For those who seek a"
+    },
+    {
+     "id": "3NDn0m6egJU",
+     "title": "I Have So Little, What Can I Possibly Share? #shorts #bible #Swedenborg",
+     "published": "2026-11-27",
+     "desc": "What I have is so small. What can I possibly share?\nThe Lord's words in Mark 6, \"You give them something to eat,\" and the five loaves and two fish reveal how something small is filled up into twelve baskets.\n\n📖 For those who seek a deeper teaching, we recommend Arcana Ecclesia (교회비의), a spiritual co"
+    },
+    {
+     "id": "o0pVYkgpI_E",
+     "title": "I Served So Hard, So Why Do I Feel So Empty? #shorts #bible #Swedenborg",
+     "published": "2026-11-26",
+     "desc": "I served so faithfully, so why does my heart feel so empty?\nThe Lord's words in Mark 6, \"Come away by yourselves to a desolate place and rest a while,\" reveal why He calls us into the wilderness, and what true rest is.\n\n📖 For those who seek a deeper teaching, we recommend Arcana Ecclesia (교회비의), a s"
+    },
+    {
+     "id": "7VuHFcRWM8M",
+     "title": "I Know It's Right, So Why Can't I Turn Back? #shorts #bible #Swedenborg",
+     "published": "2026-11-25",
+     "desc": "I know what is right, so why can I still not turn back?\nKing Herod in Mark 6, who gladly heard John yet had him beheaded, reveals the moment truth is cut off within us, and the hope that still remains.\n\n📖 For those who seek a deeper teaching, we recommend Arcana Ecclesia (교회비의), a spiritual commenta"
+    },
+    {
+     "id": "l9EEARNL7kM",
+     "title": "Shake Off the Dust If They Reject You, Is the Lord Being Cold? #shorts #bible #Swedenborg",
+     "published": "2026-11-24",
+     "desc": "If they will not receive you, shake the dust off your feet. Is the Lord really that cold?\nThe command in Mark 6 to shake off the dust reveals that these words are aimed not at other people, but at the house of my own heart.\n\n📖 For those who seek a deeper teaching, we recommend Arcana Ecclesia (교회비의)"
+    },
+    {
+     "id": "mc7GeRmRMyo",
+     "title": "I Have So Little, Can I Really Do the Lord's Work? #shorts #bible #Swedenborg",
+     "published": "2026-11-23",
+     "desc": "I have so little, and know so little. Can I really do the Lord's work?\nThe command in Mark 6 to take nothing for the journey but a staff reveals the power of the Lord that fills an empty vessel.\n\n📖 For those who seek a deeper teaching, we recommend Arcana Ecclesia (교회비의), a spiritual commentary on t"
+    },
+    {
+     "id": "tw-ELDSi0e0",
+     "title": "The Almighty Lord, So Why Could He Do Nothing in His Hometown? #shorts #bible #Swedenborg",
+     "published": "2026-11-22",
+     "desc": "Why could the almighty Lord do no mighty work in His own hometown? Could that hometown be my own all-too-familiar heart?\nThe people of Nazareth in Mark 6, who said \"Is not this the carpenter, the son of Mary?\", reveal what really blocks grace in us.\n\n📖 For those who seek a deeper teaching, we recomm"
+    },
+    {
+     "id": "GBqxAXYJt7Q",
+     "title": "She Had Died, So Why Did Jesus Say She Was Only Sleeping? #shorts #bible #Swedenborg",
+     "published": "2026-11-21",
+     "desc": "Everyone was weeping because she had died. So why did Jesus say, \"She is not dead, but sleeping\"? Is there hope even for a heart that feels it is over?\nThe hidden meaning of \"Talitha koum\" in Mark 5.\n\n📖 For those who seek a deeper teaching, we recommend Arcana Ecclesia (교회비의), a spiritual commentary"
+    },
+    {
+     "id": "XEVBg1uDqR4",
+     "title": "A Whole Crowd Pressed on Him, So Why Was Only One Healed? #shorts #bible #Swedenborg",
+     "published": "2026-11-20",
+     "desc": "A whole crowd was pressing around Jesus, so why was only one woman healed? Am I merely near the Lord, or truly touching Him?\nThe hidden meaning of \"Who touched My clothes?\" in Mark 5.\n\n📖 For those who seek a deeper teaching, we recommend Arcana Ecclesia (교회비의), a spiritual commentary on the four Gos"
+    },
+    {
+     "id": "smIDz-lBD1k",
+     "title": "I Tried So Hard, So Why Did It Only Get Worse? #shorts #bible #Swedenborg",
+     "published": "2026-11-19",
+     "desc": "You tried so hard to set your faith right. So why does it only seem to get worse?\nThe woman who suffered twelve years and was only made worse by many physicians, Mark 5, shows where true healing begins.\n\n📖 For those who seek a deeper teaching, we recommend Arcana Ecclesia (교회비의), a spiritual comment"
+    }
+   ]
   }
+ }
 }
