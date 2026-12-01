@@ -66,7 +66,7 @@
           return '<li><a href="' + esc(r.d.u) + '"><span class="pl-t">' + esc(r.d.t) + '</span><span class="pl-m">' + esc(r.d.c) + (r.d.s ? ' · ' + esc(r.d.s) : '') + (r.d.d ? ' · ' + esc(r.d.d) : '') + '</span></a></li>';
         }).join('');
       };
-      if (data) go(); else { info.textContent = '찾는 중…'; fetch('/search.json').then(function (r) { return r.json(); }).then(function (j) { data = j; go(); }); }
+      if (data) go(); else { info.textContent = '찾는 중…'; fetch((document.documentElement.getAttribute('data-base') || '') + '/search.json').then(function (r) { return r.json(); }).then(function (j) { data = j; go(); }); }
     };
     form.addEventListener('submit', function (e) { e.preventDefault(); run(); });
     var q0 = new URLSearchParams(location.search).get('q');

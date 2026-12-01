@@ -43,6 +43,9 @@ jobs:
           fi
       - name: 홈페이지 만들기
         run: python build.py
+        env:
+          # 진짜 주소(www.ecclesias.org)를 연결하면 이 줄을 지웁니다.
+          SITE_BASE: /ecclesias
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

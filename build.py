@@ -18,7 +18,10 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "_site"
+import os
 import sys
+# 임시 주소(ecclesia-org.github.io/ecclesias/)에서 볼 때만 쓰는 앞머리. 진짜 주소(www.ecclesias.org)에서는 비워 둡니다.
+BASE = os.environ.get("SITE_BASE", "").rstrip("/")
 sys.path.insert(0, str(ROOT / "scripts"))
 from sermon_parse import BOOKS, BOOK_SLUG, verse_start  # noqa: E402
 
@@ -165,7 +168,25 @@ def main():
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {site['domain']}/sitemap.xml\n", encoding="utf-8")
     (OUT / "CNAME").write_text(site["domain"].replace("https://", "") + "\n", encoding="utf-8")
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
+    if BASE:
+        add_base()
     print(f"완료: 글 {len(posts)}편, 영해설교 {len(sermons)}편, 파일 {sum(1 for _ in OUT.rglob('*') if _.is_file())}개")
+
+
+def add_base():
+    """모든 링크 앞에 임시 주소의 앞머리(/ecclesias)를 붙입니다."""
+    for f in OUT.rglob("*.html"):
+        t = f.read_text(encoding="utf-8")
+        t = re.sub(r'(href|src|action)="/(?!/)', rf'\1="{BASE}/', t)
+        t = t.replace("'/posts/'", f"'{BASE}/posts/'").replace("'/sermons/'", f"'{BASE}/sermons/'").replace("to = '/'", f"to = '{BASE}/'")
+        t = re.sub(r"(:|to = )'/(library|swedenborg|about)/", rf"\1'{BASE}/\2/", t)
+        t = t.replace("<html lang=\"ko\">", f"<html lang=\"ko\" data-base=\"{BASE}\">")
+        f.write_text(t, encoding="utf-8")
+    sj = OUT / "search.json"
+    data = json.loads(sj.read_text(encoding="utf-8"))
+    for d in data:
+        d["u"] = BASE + d["u"]
+    sj.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 
 if __name__ == "__main__":
