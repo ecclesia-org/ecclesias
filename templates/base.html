@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}{{ site.name }}{% endblock %}</title>
+<meta name="description" content="{% block description %}스베덴보리의 영적 해설에 기초한 성경 영해 — 영해설교, 사복음서 영해해설서 『교회비의』, 말씀 자료실{% endblock %}">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ self.title() }}">
+<meta property="og:description" content="{{ self.description() }}">
+<meta property="og:image" content="{{ site.domain }}{% block ogimage %}/assets/books/vol-3.jpg{% endblock %}">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=1">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로 가기</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="logo" href="/">
+      <span class="logo-en">ARCANA ECCLESIA</span>
+      <span class="logo-ko">{{ site.name }}</span>
+    </a>
+    <div class="menu">
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="mainnav"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>메뉴</span></button>
+      <nav aria-label="주 메뉴" id="mainnav">
+        <a href="/about/"{% if page_path.startswith('/about') %} aria-current="page"{% endif %}>선교회 소개</a>
+        <a href="/sermons/"{% if page_path.startswith('/sermons') %} aria-current="page"{% endif %}>영해설교</a>
+        <a href="/books/"{% if page_path.startswith('/books') %} aria-current="page"{% endif %}>교회비의</a>
+        <a href="/swedenborg/"{% if page_path.startswith('/swedenborg') %} aria-current="page"{% endif %}>스베덴보리</a>
+        <a href="/library/"{% if page_path.startswith('/library') or page_path.startswith('/posts') %} aria-current="page"{% endif %}>말씀 자료실</a>
+        <a href="/search/" class="nav-search" aria-label="검색"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg> 찾기</a>
+        <a href="/en/" class="nav-en">English</a>
+      </nav>
+    </div>
+  </div>
+</header>
+<main id="main">
+{% block main %}{% endblock %}
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-col">
+      <span class="foot-name">{{ site.name }}</span>
+      <span>{{ site.name_en }} · Arcana Ecclesia</span>
+      <span>{{ site.address }}</span>
+      <span>{{ site.phone }} · {{ site.email }}</span>
+    </div>
+    <div class="foot-col">
+      <span class="foot-h">예배 및 성경공부</span>
+      {% for w in site.worship %}<span>{{ w }}</span>{% endfor %}
+    </div>
+    <div class="foot-col">
+      <span class="foot-h">선교후원</span>
+      <span>{{ site.donation }}</span>
+    </div>
+    <div class="foot-col">
+      <span class="foot-h">유튜브 채널</span>
+      {% for k in ['sermon','ko','en'] %}<a href="{{ site.channels[k].url }}" rel="noopener">{{ site.channels[k].name }}</a>{% endfor %}
+    </div>
+  </div>
+  <div class="wrap foot-copy">© {{ year }} {{ site.name }}. All rights reserved.</div>
+</footer>
+<script src="/assets/app.js?v=1" defer></script>
+</body>
+</html>

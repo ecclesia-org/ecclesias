@@ -1,0 +1,50 @@
+# 『교회비의』 권별 정보 — 비어 있는 칸은 홈페이지에 나타나지 않습니다.
+# 새 권이 나오면 아래에 한 덩어리를 더 붙이고 published: true 로 바꾸면 됩니다.
+total: 20
+volumes:
+  - vol: 1
+    published: true
+    range: 마태복음 1~4장
+    sections: 1~589항
+    date: 2026년 5월
+    cover: /assets/books/vol-1.jpg
+    pages: ""
+    price: ""
+    isbn: ""
+    intro: ""
+    author_intro: ""
+    praise: []
+    toc: ""
+  - vol: 2
+    published: true
+    range: 마태복음 5~6장
+    subtitle: 산상수훈
+    sections: 590~1100항
+    date: 2026년 7월
+    cover: /assets/books/vol-2.jpg
+    pages: ""
+    price: ""
+    isbn: ""
+    intro: ""
+    author_intro: ""
+    praise: []
+    toc: ""
+  - vol: 3
+    published: true
+    range: 마태복음 7~10장
+    sections: 1101~1676항
+    date: 2026년 10월
+    cover: /assets/books/vol-3.jpg
+    pages: ""
+    price: ""
+    isbn: ""
+    intro: ""
+    author_intro: ""
+    praise: []
+    toc: ""
+  - vol: 4
+    published: false
+    range: 마태복음 이어서
+  - vol: 20
+    published: false
+    range: 색인 · 용어해설집

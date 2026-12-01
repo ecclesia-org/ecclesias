@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}말씀 자료실 · {{ site.name }}{% endblock %}
+{% block main %}
+<section class="pagehead"><div class="wrap">
+  <span class="eyebrow">말씀 자료실</span>
+  <h1>천계비의와 교회비의, 영상 대본에서 가려 뽑은 말씀</h1>
+  <p>분류를 고르시거나, 찾기에서 낱말로 찾아보십시오.</p>
+</div></section>
+<section class="wrap sec">
+  {% include "_catcards.html" %}
+</section>
+{% endblock %}

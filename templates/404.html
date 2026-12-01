@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}페이지를 찾는 중 · {{ site.name }}{% endblock %}
+{% block main %}
+<section class="pagehead"><div class="wrap">
+  <h1 id="nf-title">페이지를 찾는 중입니다…</h1>
+  <p id="nf-text">홈페이지가 새로 바뀌었습니다. 예전 주소로 오셨다면 새 주소로 안내해 드립니다.</p>
+  <div class="btns"><a class="btn btn-gold" href="/">처음 화면으로</a><a class="btn btn-line" href="/search/">찾기</a></div>
+</div></section>
+<script>
+(function () {
+  var p = location.pathname, s = location.search, m, idx = null;
+  var boards = {board1:'/library/swedenborg-works/', board2:'/library/swedenborg-works/', board3:'/library/swedenborg-works/',
+    board4:'/swedenborg/', board5:'/library/news/', board6:'/library/news/', rwdboard:'/library/swedenborg-works/', photo:'/library/swedenborg-works/'};
+  var videos = {ma_youtube:'genesis', myboard1:'exodus', myboard2:'revelation', myboard3:'ten-commandments', myboard4:'lords-prayer',
+    myboard5:'matthew', myboard6:'mark', myboard7:'luke', myboard8:'john', myboard9:'doctrine'};
+  var pages = {page1:'/about/#mission', page2:'/about/#faith', page3:'/about/#commandments', page4:'/about/#worship'};
+  var to = null;
+  if ((m = s.match(/[?&]idx=(\d+)/))) idx = m[1];
+  if ((m = p.match(/^\/bbs\/(\w+)\/(\d+)/))) idx = m[2];
+  if (idx) to = '/posts/' + idx + '/';
+  else if ((m = p.match(/^\/bbs\/(\w+)/)) && boards[m[1]]) to = boards[m[1]];
+  else if ((m = s.match(/board_code=(\w+)/)) && boards[m[1]]) to = boards[m[1]];
+  else if ((m = p.match(/^\/myboard\/(\w+)/)) && videos[m[1]]) to = '/sermons/' + videos[m[1]] + '/';
+  else if ((m = p.match(/^\/page\/(\w+)/)) && pages[m[1]]) to = pages[m[1]];
+  else if (/^\/(main|index\.html?)$/.test(p)) to = '/';
+  if (to) { location.replace(to); return; }
+  document.getElementById('nf-title').textContent = '찾으시는 페이지가 없습니다';
+  document.getElementById('nf-text').textContent = '주소가 바뀌었거나 없어진 페이지입니다. 처음 화면이나 찾기에서 다시 찾아 주세요.';
+})();
+</script>
+{% endblock %}

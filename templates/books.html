@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% from "_macros.html" import cover %}
+{% block title %}『교회비의』 사복음서 영해해설서 · {{ site.name }}{% endblock %}
+{% block description %}『교회비의(Arcana Ecclesia)』 — 마태·마가·누가·요한복음 전권을 영적인 뜻으로 풀어 쓴 20권의 해설서{% endblock %}
+{% block main %}
+<section class="band band-top">
+  <div class="wrap band-in">
+    <div class="band-text">
+      <span class="eyebrow eyebrow-dark">ARCANA ECCLESIA</span>
+      <h1 class="h1-dark">사복음서 영해해설서<br>『교회비의』 전 20권</h1>
+      {% include "_book_intro.html" %}
+      {% if intro_post %}<a class="btn btn-navy" href="{{ intro_post.url }}">공식 소개문과 독자 Q&amp;A 읽기</a>{% endif %}
+    </div>
+    <div class="band-books">
+      <span class="small-h">출간된 책 <span class="muted">· 표지를 누르면 보도자료가 열립니다</span></span>
+      <div class="covers covers-lg">{% for v in published %}{{ cover(v) }}{% endfor %}</div>
+      {% include "_strip.html" %}
+      <div class="stores"><span class="stores-h">구입할 수 있는 곳</span>
+        <div class="chips">{% for s in site.stores %}<a class="chip" href="{{ s.url }}" rel="noopener">{{ s.name }}</a>{% endfor %}</div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="wrap sec">
+  <div class="sec-head"><h2>『교회비의』를 더 알아보기</h2><a href="/library/arcana/">교회비의 자료실 →</a></div>
+  <ul class="plist">
+  {% for c in cats if c.slug == 'arcana' %}{% for p in c.posts[:8] %}<li><a href="{{ p.url }}"><span class="pl-t">{{ p.title }}</span><span class="pl-m">{{ p.date }}</span></a></li>{% endfor %}{% endfor %}
+  </ul>
+</section>
+{% endblock %}

@@ -1,0 +1,81 @@
+{% extends "base.html" %}
+{% from "_macros.html" import video, cover %}
+{% block main %}
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-main">
+      <span class="eyebrow">스베덴보리의 영적 해설에 기초한 성경 영해</span>
+      <h1>말씀의 속뜻을 찾는<br>단 한 분의 구도자를 위하여</h1>
+      <p>창세기에서 계시록까지 {{ total_sermons|num }}편의 영해설교와 사복음서 영해해설서 『교회비의』를 한자리에서 만나십시오.</p>
+      <div class="btns">
+        <a class="btn btn-gold" href="/sermons/">영해설교 보기</a>
+        <a class="btn btn-line" href="/books/">『교회비의』 소개</a>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div><b>{{ total_sermons|num }}<small>편</small></b><span>영해설교 영상</span></div>
+      <div><b>20<small>권</small></b><span>사복음서 영해해설서 『교회비의』</span></div>
+      <div><b>{{ total_posts|num }}<small>편</small></b><span>천계비의 등에서 가려 뽑은 말씀 자료</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <div class="sec-head"><h2>새로 올라온 영상</h2><span>세 채널의 새 영상이 이곳에 저절로 올라옵니다</span></div>
+  <div class="grid3">
+  {% for ch in channels %}
+    <div class="chcard">
+      {% if ch.video %}{{ video(ch.video) }}{% endif %}
+      <div class="ch-meta"><span class="vlabel">{{ ch.tag }}</span><a class="ch-name" href="{{ ch.url }}" rel="noopener">{{ ch.name }} 채널 →</a></div>
+    </div>
+  {% endfor %}
+  </div>
+</section>
+
+<section class="wrap sec">
+  <div class="sec-head"><h2>영해설교 · 성경 권별로 보기</h2><span>말씀을 고르시면 그 책의 설교가 장 순서대로 이어집니다</span></div>
+  <div class="bookgrid">
+  {% for b in book_list %}
+    <a class="bookbox" href="{{ b.url }}"><b>{{ b.name }}</b><span>{{ b.count|num }}편</span></a>
+  {% endfor %}
+  </div>
+  <form class="searchbar" action="/search/" role="search">
+    <label for="q">설교·자료 찾기</label>
+    <input id="q" name="q" type="search" placeholder="예: 가나의 혼인잔치, 산상수훈, 중생">
+    <button type="submit" class="btn btn-navy">찾기</button>
+  </form>
+</section>
+
+<section class="band" id="books">
+  <div class="wrap band-in">
+    <div class="band-text">
+      <span class="eyebrow eyebrow-dark">ARCANA ECCLESIA</span>
+      <h2>사복음서 영해해설서<br>『교회비의』 전 20권</h2>
+      {% include "_book_intro.html" %}
+      <div class="stores"><span class="stores-h">구입할 수 있는 곳</span>
+        <div class="chips">{% for s in site.stores %}<a class="chip" href="{{ s.url }}" rel="noopener">{{ s.name }}</a>{% endfor %}</div>
+      </div>
+    </div>
+    <div class="band-books">
+      <span class="small-h">출간된 책 <span class="muted">· 표지를 누르면 보도자료가 열립니다</span></span>
+      <div class="covers">{% for v in published %}{{ cover(v) }}{% endfor %}</div>
+      {% include "_strip.html" %}
+    </div>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <div class="sec-head"><h2>말씀 자료실</h2><span>천계비의와 교회비의, 영상 대본에서 가려 뽑은 말씀</span></div>
+  {% include "_catcards.html" %}
+</section>
+
+<section class="wrap sec">
+  <div class="grid3">
+    <div class="infocard"><h3>예배 및 성경공부</h3><p>{% for w in site.worship %}{{ w }}<br>{% endfor %}</p><a href="/about/#worship">안내 보기 →</a></div>
+    <div class="infocard"><h3>오시는 길 · 신앙상담</h3><p>{{ site.address }}<br>{{ site.phone }}<br>{{ site.email }}</p><a href="https://map.naver.com/p/search/{{ site.map_query|urlencode }}" rel="noopener">지도 보기 →</a></div>
+    <div class="infocard"><h3>알림</h3>
+      <ul class="mini">{% for p in cats[4].posts[:4] %}<li><a href="{{ p.url }}"><span>{{ p.title }}</span><span class="muted">{{ p.date }}</span></a></li>{% endfor %}</ul>
+      <a href="/library/news/">모든 소식 →</a></div>
+  </div>
+</section>
+{% endblock %}

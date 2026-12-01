@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% from "_macros.html" import postlist %}
+{% block title %}{{ cat.name }} · 말씀 자료실 · {{ site.name }}{% endblock %}
+{% block description %}{{ cat.desc }}{% endblock %}
+{% block main %}
+<section class="pagehead"><div class="wrap">
+  <a class="crumb" href="/library/">← 말씀 자료실</a>
+  <h1>{{ cat.name }}</h1>
+  <p>{{ cat.desc }}</p>
+</div></section>
+<section class="wrap sec">
+  {% if cat.posts %}
+  <div class="chips filter" role="group" aria-label="세부 분류">
+    <button type="button" class="chip on" data-filter="">전체 {{ cat.posts|length|num }}</button>
+    {% for s, n in cat.sub_counts if n %}<button type="button" class="chip" data-filter="{{ s }}">{{ s }} {{ n|num }}</button>{% endfor %}
+  </div>
+  {{ postlist(cat.posts, true) }}
+  {% else %}
+  <div class="empty">
+    <b>곧 첫 자료가 올라옵니다</b>
+    <span>{{ cat.subs|join(' · ') }}</span>
+  </div>
+  {% endif %}
+</section>
+{% endblock %}

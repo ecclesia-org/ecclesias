@@ -1,0 +1,14 @@
+<div class="catgrid">
+{% for c in cats %}
+  <a class="catcard" href="{{ c.url }}">
+    <div class="cat-top"><b>{{ c.name }}</b><span class="cat-n">{% if c.posts %}{{ c.posts|length|num }}편{% else %}새 자료 준비 중{% endif %}</span></div>
+    <span class="cat-desc">{{ c.desc }}</span>
+    <span class="cat-subs">{{ c.subs|join(' · ') }}</span>
+  </a>
+{% endfor %}
+</div>
+<div class="bible-find">
+  <b>성경 말씀으로 찾기</b>
+  <span>책과 장을 고르시면 그 장의 영해설교와 관련 자료가 한자리에 모입니다</span>
+  <a class="btn btn-navy" href="/sermons/">성경 책·장 고르기</a>
+</div>

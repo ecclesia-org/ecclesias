@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% block title %}『교회비의』 제{{ vol.vol }}권 {{ vol.range }} · {{ site.name }}{% endblock %}
+{% block description %}『교회비의』 제{{ vol.vol }}권 — {{ vol.range }}{% if vol.subtitle %} ({{ vol.subtitle }}){% endif %}. 사복음서 영해해설서 보도자료{% endblock %}
+{% block ogimage %}{{ vol.cover }}{% endblock %}
+{% block main %}
+<div class="wrap sec">
+  <a class="crumb" href="/books/">← 『교회비의』 전체 보기</a>
+  <div class="bookdetail">
+    <div class="bd-cover">
+      <img src="{{ vol.cover }}" alt="『교회비의』 제{{ vol.vol }}권 표지">
+      <a class="btn btn-navy btn-block" href="#buy">이 책 구입하기</a>
+    </div>
+    <div class="bd-main">
+      <span class="eyebrow">사복음서 영해해설서 · 보도자료</span>
+      <h1>교회비의 제{{ vol.vol }}권</h1>
+      <p class="bd-sub">{{ vol.range }}{% if vol.subtitle %} · {{ vol.subtitle }}{% endif %}</p>
+
+      <div class="facts">
+        <h2>판권 정보</h2>
+        <dl>
+          <div><dt>지은이</dt><dd>라정채</dd></div>
+          <div><dt>펴낸곳</dt><dd>아르카나 엑클레시아</dd></div>
+          {% if vol.date %}<div><dt>펴낸 날</dt><dd>{{ vol.date }}</dd></div>{% endif %}
+          {% if vol.sections %}<div><dt>수록 항</dt><dd>{{ vol.sections }}</dd></div>{% endif %}
+          <div><dt>판형</dt><dd>150×220mm</dd></div>
+          {% if vol.pages %}<div><dt>쪽수</dt><dd>{{ vol.pages }}</dd></div>{% endif %}
+          {% if vol.price %}<div><dt>정가</dt><dd>{{ vol.price }}</dd></div>{% endif %}
+          {% if vol.isbn %}<div><dt>ISBN</dt><dd>{{ vol.isbn }}</dd></div>{% endif %}
+        </dl>
+      </div>
+
+      {% set has_press = vol.intro or vol.author_intro or vol.praise or vol.toc %}
+      {% if has_press %}
+      <nav class="chips" aria-label="보도자료 차례">
+        {% if vol.intro %}<a class="chip" href="#intro">책 소개</a>{% endif %}
+        {% if vol.author_intro %}<a class="chip" href="#author">지은이</a>{% endif %}
+        {% if vol.praise %}<a class="chip" href="#praise">추천사</a>{% endif %}
+        {% if vol.toc %}<a class="chip" href="#toc">차례</a>{% endif %}
+        <a class="chip" href="#buy">구입처</a>
+      </nav>
+      {% endif %}
+      {% if vol.intro %}<section id="intro" class="press"><h2>책 소개</h2>{{ vol.intro|safe }}</section>{% endif %}
+      {% if vol.author_intro %}<section id="author" class="press"><h2>지은이 소개</h2>{{ vol.author_intro|safe }}</section>{% endif %}
+      {% if vol.praise %}<section id="praise" class="press"><h2>추천사</h2>{% for r in vol.praise %}<blockquote>{{ r.text|safe }}<cite>— {{ r.by }}</cite></blockquote>{% endfor %}</section>{% endif %}
+      {% if vol.toc %}<section id="toc" class="press"><h2>차례</h2>{{ vol.toc|safe }}</section>{% endif %}
+      {% if not has_press %}<p class="note">책 소개·지은이 소개·추천사·차례는 곧 이 자리에 올라옵니다.</p>{% endif %}
+
+      <section id="buy" class="press"><h2>구입할 수 있는 곳</h2>
+        <div class="chips">{% for s in site.stores %}<a class="chip" href="{{ s.url }}" rel="noopener">{{ s.name }}</a>{% endfor %}</div>
+      </section>
+
+      {% if related %}<section class="press"><h2>이 책에 관한 글</h2>
+        <ul class="plist">{% for p in related %}<li><a href="{{ p.url }}"><span class="pl-t">{{ p.title }}</span><span class="pl-m">{{ p.date }}</span></a></li>{% endfor %}</ul>
+      </section>{% endif %}
+    </div>
+  </div>
+</div>
+{% endblock %}

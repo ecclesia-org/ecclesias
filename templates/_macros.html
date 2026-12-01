@@ -1,0 +1,28 @@
+{% macro video(v, label='', small=false) -%}
+<div class="vcard{% if small %} vcard-sm{% endif %}" id="v-{{ v.id }}">
+  <button type="button" class="vplay" data-yt="{{ v.id }}" aria-label="영상 재생: {{ v.title|notags }}">
+    <img src="https://i.ytimg.com/vi/{{ v.id }}/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">
+    <span class="vplay-ico" aria-hidden="true"><svg width="44" height="44" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="rgba(28,37,56,.78)"/><path d="M20 15l13 9-13 9z" fill="#fff"/></svg></span>
+  </button>
+  <div class="vmeta">
+    {% if label %}<span class="vlabel">{{ label }}</span>{% endif %}
+    <a class="vtitle" href="https://www.youtube.com/watch?v={{ v.id }}" rel="noopener">{{ v.title|notags }}</a>
+  </div>
+</div>
+{%- endmacro %}
+
+{% macro postlist(items, show_cat=false, cats=None) -%}
+<ul class="plist">
+{% for p in items %}
+  <li data-sub="{{ p.sub }}"><a href="{{ p.url }}"><span class="pl-t">{{ p.title }}</span><span class="pl-m">{% if show_cat %}{{ p.sub }} · {% endif %}{{ p.date }}</span></a></li>
+{% endfor %}
+</ul>
+{%- endmacro %}
+
+{% macro cover(v, size='') -%}
+<a class="cover {{ size }}" href="/books/vol-{{ v.vol }}/">
+  <img src="{{ v.cover }}" alt="『교회비의』 제{{ v.vol }}권 표지" loading="lazy">
+  <span class="cover-t">제{{ v.vol }}권 · {{ v.range }}</span>
+  <span class="cover-m">{{ v.date }} · 보도자료 보기 →</span>
+</a>
+{%- endmacro %}

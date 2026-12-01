@@ -1,0 +1,5 @@
+<div class="strip-wrap">
+  <span class="small-h">전 20권 출간 현황</span>
+  <div class="strip">{% for v in strip %}<span class="sq{% if v.published %} on{% endif %}" title="제{{ v.vol }}권{% if v.range %} · {{ v.range }}{% endif %}">{{ v.vol }}</span>{% endfor %}</div>
+  <div class="legend"><span><i class="lg on"></i>출간됨</span><span><i class="lg"></i>출간 예정 (제20권 색인·용어해설집)</span></div>
+</div>

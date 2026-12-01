@@ -1,0 +1,59 @@
+# 홈페이지 기본 정보 — 연락처·예배 시간 등이 바뀌면 여기만 고치면 됩니다.
+name: 새 예루살렘 선교회
+name_en: New Jerusalem Mission
+domain: https://www.ecclesias.org
+phone: 010-3362-5673
+email: nebaero@naver.com
+address: 경기도 안산시 상록구 샘골로7길 30, 201호
+map_query: 경기도 안산시 상록구 샘골로7길 30
+worship:
+  - 주일예배 11:00–12:00
+  - 수요 성경공부 11:00–12:00
+donation: 신한은행 110-308-449574 라정채
+channels:
+  sermon:
+    name: 새 예루살렘 선교회 TV
+    tag: 1시간 영해설교
+    url: https://www.youtube.com/@ecclesia7733
+  ko:
+    name: 교회비의
+    tag: 쉽게 풀어 쓴 한글 영상
+    url: https://www.youtube.com/@ArcanaEcclesia
+  en:
+    name: Arcana Ecclesia
+    tag: English channel
+    url: https://www.youtube.com/@ArcanaEcclesia-y8j
+stores:
+  - name: 교보문고
+    url: https://search.kyobobook.co.kr/search?keyword=%EA%B5%90%ED%9A%8C%EB%B9%84%EC%9D%98
+  - name: 영풍문고
+    url: https://www.ypbooks.co.kr/search.yp?query=%EA%B5%90%ED%9A%8C%EB%B9%84%EC%9D%98
+  - name: 예스24
+    url: https://www.yes24.com/Product/Search?query=%EA%B5%90%ED%9A%8C%EB%B9%84%EC%9D%98
+  - name: 알라딘
+    url: https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=All&SearchWord=%EA%B5%90%ED%9A%8C%EB%B9%84%EC%9D%98
+  - name: 쿠팡
+    url: https://www.coupang.com/np/search?q=%EA%B5%90%ED%9A%8C%EB%B9%84%EC%9D%98
+
+# 말씀 자료실 분류 — 세부 칸(subs)은 글의 sub 값과 같아야 합니다.
+categories:
+  - slug: swedenborg-works
+    name: 천계비의 · 스베덴보리 저작
+    desc: 천계비의를 비롯한 스베덴보리 저작에서 가려 뽑은 말씀
+    subs: [천계비의 발췌, 하나님의 모양과 형상, 말씀에 대한 바른 이해, 영적인 표징과 표의, 새 예루살렘 사대교리, 새 교회 교리해설, 스베덴보리 생애와 신학사상]
+  - slug: arcana
+    name: 교회비의
+    desc: 사복음서 영해해설서 『교회비의』에서 가려 뽑은 해설
+    subs: [마태복음, 마가복음, 누가복음, 요한복음, 표징어 해설, 책 소개·평가]
+  - slug: scripts
+    name: 영상 대본
+    desc: 유튜브 롱폼과 쇼츠로 전한 말씀을 글로 다시 읽기
+    subs: [롱폼 대본, 쇼츠 대본, English Scripts]
+  - slug: easy
+    name: 쉽게 풀어 읽는 말씀
+    desc: 제미나이와 노트북LM으로 쉽게 풀어 낸 해설과 오디오
+    subs: [오디오 해설, 요약 노트, 묻고 답하기]
+  - slug: news
+    name: 선교회 소식
+    desc: 정기모임, 예배 안내, 새 책 출간 소식
+    subs: [알림, 출간 소식]

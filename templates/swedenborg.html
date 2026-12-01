@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% from "_macros.html" import postlist %}
+{% block title %}임마누엘 스베덴보리 · {{ site.name }}{% endblock %}
+{% block main %}
+<section class="pagehead"><div class="wrap">
+  <span class="eyebrow">EMANUEL SWEDENBORG · 1688–1772</span>
+  <h1>임마누엘 스베덴보리 생애와 신학사상</h1>
+  <p>성경 말씀의 속뜻을 밝힌 스베덴보리의 생애와 그의 신학사상, 저서에 관한 글입니다.</p>
+</div></section>
+<section class="wrap sec">
+  {{ postlist(items) }}
+  <div class="bible-find">
+    <b>스베덴보리 저작에서 가려 뽑은 말씀</b>
+    <span>천계비의, 새 예루살렘 사대교리 등에서 가려 뽑은 글을 모아 두었습니다</span>
+    <a class="btn btn-navy" href="/library/swedenborg-works/">천계비의 · 스베덴보리 저작 보기</a>
+  </div>
+</section>
+{% endblock %}

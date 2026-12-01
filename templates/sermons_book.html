@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% from "_macros.html" import video, postlist %}
+{% block title %}{{ book.name }} 영해설교 · {{ site.name }}{% endblock %}
+{% block description %}{{ book.name }} 영해설교 {{ book.count }}편 — 스베덴보리의 영적 해설에 기초한 성경 영해{% endblock %}
+{% block main %}
+<section class="pagehead"><div class="wrap">
+  <a class="crumb" href="/sermons/">← 영해설교 전체</a>
+  <h1>{{ book.name }} 영해설교</h1>
+  <p>{{ book.count|num }}편{% if book.chaptered %} · 장 순서대로 정리했습니다{% endif %}. 그림을 누르면 이 자리에서 바로 재생됩니다.</p>
+</div></section>
+<div class="wrap sec">
+  {% if book.chaptered %}
+  <nav class="chapnav" aria-label="장 바로 가기">
+    {% for g in book.groups %}<a href="#ch-{{ g.chapter or 'etc' }}">{{ g.chapter ~ '장' if g.chapter else '기타' }}</a>{% endfor %}
+  </nav>
+  {% endif %}
+  {% for g in book.groups %}
+  <section class="chap" id="ch-{{ g.chapter or 'etc' }}">
+    {% if book.chaptered %}<h2>{{ book.name }} {{ g.chapter ~ '장' if g.chapter else '기타' }}</h2>{% endif %}
+    <div class="vgrid">{% for v in g.videos %}{{ video(v, v.label) }}{% endfor %}</div>
+    {% if g.posts %}<div class="related"><span class="small-h">이 장에 관한 자료</span>{{ postlist(g.posts, true) }}</div>{% endif %}
+  </section>
+  {% endfor %}
+</div>
+{% endblock %}

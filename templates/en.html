@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% from "_macros.html" import video %}
+{% block title %}Arcana Ecclesia · New Jerusalem Mission{% endblock %}
+{% block description %}Arcana Ecclesia — a spiritual commentary on the four Gospels in 20 volumes, grounded in Swedenborg's spiritual interpretation of Scripture.{% endblock %}
+{% block main %}
+<section class="pagehead" lang="en"><div class="wrap">
+  <span class="eyebrow">ENGLISH</span>
+  <h1>Arcana Ecclesia</h1>
+  <p>New Jerusalem Mission (새 예루살렘 선교회) in Ansan, Korea, studies the inner, spiritual sense of the Word in the light of Emanuel Swedenborg's writings.</p>
+</div></section>
+<section class="wrap sec" lang="en">
+  <div class="grid2">
+    <div class="infocard">
+      <h3>The book series</h3>
+      <p><i>Arcana Ecclesia</i> (Korean: 교회비의) is a spiritual commentary on the four Gospels — Matthew, Mark, Luke and John — planned in 20 volumes. It reads the Gospels as the story of the Lord's glorification and of our own regeneration. Volumes 1–3 (Matthew 1–10) were published in Korean in 2026.</p>
+      <a href="/books/">See the volumes (Korean) →</a>
+    </div>
+    <div class="infocard">
+      <h3>The English channel</h3>
+      <p>Short videos in English that open one Gospel passage at a time, drawn from the commentary.</p>
+      <a href="{{ site.channels.en.url }}" rel="noopener">Visit the Arcana Ecclesia channel →</a>
+    </div>
+  </div>
+</section>
+<section class="wrap sec" lang="en">
+  <div class="sec-head"><h2>Latest videos</h2></div>
+  <div class="vgrid">{% for v in channels[2].videos[:8] %}{{ video(v) }}{% endfor %}</div>
+</section>
+{% endblock %}

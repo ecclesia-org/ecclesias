@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}{{ post.title }} · {{ site.name }}{% endblock %}
+{% block description %}{{ post.excerpt }}{% endblock %}
+{% block main %}
+<article class="wrap-narrow sec post">
+  <a class="crumb" href="{{ cat.url }}">← {{ cat.name }}</a>
+  <header class="post-head">
+    <span class="eyebrow">{{ cat.name }}{% if post.sub %} · {{ post.sub }}{% endif %}</span>
+    <h1>{{ post.title }}</h1>
+    <span class="muted">{{ post.date }}{% if post.scripture %} · {{ post.scripture }}장{% endif %}</span>
+  </header>
+  {% if post.youtube %}<div class="post-video"><iframe src="https://www.youtube-nocookie.com/embed/{{ post.youtube }}" title="{{ post.title }}" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>{% endif %}
+  {% if post.audio %}<audio class="post-audio" controls preload="none" src="{{ post.audio }}"></audio>{% endif %}
+  <div class="post-body">{{ post.body|safe }}</div>
+  <nav class="post-nav" aria-label="이전·다음 글">
+    {% if older %}<a href="{{ older.url }}"><span class="muted">← 이전 글</span>{{ older.title }}</a>{% else %}<span></span>{% endif %}
+    {% if newer %}<a href="{{ newer.url }}" class="next"><span class="muted">다음 글 →</span>{{ newer.title }}</a>{% endif %}
+  </nav>
+</article>
+{% endblock %}

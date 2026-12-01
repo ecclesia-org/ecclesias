@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}찾기 · {{ site.name }}{% endblock %}
+{% block main %}
+<section class="pagehead"><div class="wrap">
+  <span class="eyebrow">찾기</span>
+  <h1>설교와 자료 찾기</h1>
+  <form class="searchbar" role="search" id="sform">
+    <label for="q">찾을 낱말</label>
+    <input id="q" name="q" type="search" placeholder="예: 마태복음 5장, 중생, 가나의 혼인잔치" autofocus>
+    <button type="submit" class="btn btn-gold">찾기</button>
+  </form>
+</div></section>
+<section class="wrap sec">
+  <p id="sinfo" class="muted" aria-live="polite">낱말을 넣고 찾기를 누르세요. 영해설교 {{ total_sermons|num }}편과 말씀 자료 {{ total_posts|num }}편에서 찾습니다.</p>
+  <ul class="plist" id="sresults"></ul>
+</section>
+{% endblock %}

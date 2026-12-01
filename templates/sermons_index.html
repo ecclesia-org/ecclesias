@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% from "_macros.html" import video %}
+{% block title %}영해설교 · {{ site.name }}{% endblock %}
+{% block main %}
+<section class="pagehead"><div class="wrap">
+  <span class="eyebrow">미디어 영해설교</span>
+  <h1>영해설교 · 성경 권별로 보기</h1>
+  <p>1시간 분량의 영해설교 {{ total_sermons|num }}편을 성경 책과 장 순서로 정리했습니다. 책을 고르시면 장별로 이어집니다.</p>
+</div></section>
+<section class="wrap sec">
+  <div class="bookgrid">
+  {% for b in book_list %}
+    <a class="bookbox" href="{{ b.url }}"><b>{{ b.name }}</b><span>{{ b.count|num }}편{% if b.chaptered %} · {{ b.groups|selectattr('chapter')|list|length }}개 장{% endif %}</span></a>
+  {% endfor %}
+  </div>
+  <form class="searchbar" action="/search/" role="search">
+    <label for="q">설교 찾기</label>
+    <input id="q" name="q" type="search" placeholder="예: 마태복음 5장, 가나의 혼인잔치">
+    <button type="submit" class="btn btn-navy">찾기</button>
+  </form>
+</section>
+<section class="wrap sec">
+  <div class="sec-head"><h2>새 예루살렘 선교회 TV 최근 영상</h2><a href="{{ channels[0].url }}" rel="noopener">채널 바로 가기 →</a></div>
+  <div class="vgrid">{% for v in channels[0].videos[:6] %}{{ video(v) }}{% endfor %}</div>
+</section>
+{% endblock %}

@@ -1,0 +1,75 @@
+// 새 예루살렘 선교회 — 영상 바로 재생, 자료실 거르기, 찾기
+(function () {
+  // 영상 그림을 누르면 그 자리에서 재생
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('.vplay');
+    if (!b) return;
+    var id = b.getAttribute('data-yt');
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0';
+    f.title = b.getAttribute('aria-label') || '영상';
+    f.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture';
+    f.allowFullscreen = true;
+    b.replaceWith(f);
+  });
+
+  // 자료실 세부 칸 거르기
+  var filter = document.querySelector('.filter');
+  if (filter) {
+    filter.addEventListener('click', function (e) {
+      var c = e.target.closest('[data-filter]');
+      if (!c) return;
+      var v = c.getAttribute('data-filter');
+      filter.querySelectorAll('.chip').forEach(function (x) { x.classList.toggle('on', x === c); });
+      document.querySelectorAll('.plist li').forEach(function (li) { li.hidden = v && li.getAttribute('data-sub') !== v; });
+    });
+  }
+
+  // 휴대폰 메뉴 열고 닫기
+  var menu = document.querySelector('.menu'), mbtn = document.querySelector('.menu-btn');
+  if (mbtn) mbtn.addEventListener('click', function () {
+    var open = menu.classList.toggle('open');
+    mbtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  document.addEventListener('click', function (e) {
+    if (menu && menu.classList.contains('open') && !menu.contains(e.target)) { menu.classList.remove('open'); mbtn.setAttribute('aria-expanded', 'false'); }
+  });
+
+  // 찾기
+  var form = document.getElementById('sform');
+  if (form) {
+    var input = document.getElementById('q'), info = document.getElementById('sinfo'), list = document.getElementById('sresults'), data = null;
+    var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); };
+    var norm = function (s) { return String(s).toLowerCase().replace(/\s+/g, ''); };
+    var run = function () {
+      var q = input.value.trim();
+      if (!q) return;
+      history.replaceState(null, '', '?q=' + encodeURIComponent(q));
+      var go = function () {
+        // "마태복음 5장" 처럼 책과 장으로 찾으면 그 장만 정확히 (25장은 빼고)
+        var sm = q.match(/^\s*(\S+?)\s*(\d+)\s*장/), chRe = null, book = null;
+        if (sm) { book = norm(sm[1]); chRe = new RegExp('(^|[^0-9])' + sm[2] + '\\s*장'); }
+        var words = (sm ? q.replace(sm[0], ' ') : q).split(/\s+/).map(norm).filter(Boolean);
+        var res = data.map(function (d) {
+          if (chRe && (norm(d.t + d.s).indexOf(book) < 0 || !chRe.test(d.t))) return null;
+          var t = norm(d.t), x = norm(d.x + d.s), score = 0;
+          for (var i = 0; i < words.length; i++) {
+            var w = words[i];
+            if (t.indexOf(w) >= 0) score += 3; else if (x.indexOf(w) >= 0) score += 1; else return null;
+          }
+          if (t.indexOf(norm(q)) >= 0) score += 5;
+          if (chRe) score += 10;
+          return {d: d, s: score};
+        }).filter(Boolean).sort(function (a, b) { return b.s - a.s; }).slice(0, 200);
+        info.textContent = '"' + q + '" — ' + res.length + (res.length === 200 ? '편 이상' : '편') + ' 찾았습니다.';
+        list.innerHTML = res.map(function (r) {
+          return '<li><a href="' + esc(r.d.u) + '"><span class="pl-t">' + esc(r.d.t) + '</span><span class="pl-m">' + esc(r.d.c) + (r.d.s ? ' · ' + esc(r.d.s) : '') + (r.d.d ? ' · ' + esc(r.d.d) : '') + '</span></a></li>';
+        }).join('');
+      };
+      if (data) go(); else { info.textContent = '찾는 중…'; fetch('/search.json').then(function (r) { return r.json(); }).then(function (j) { data = j; go(); }); }
+    };
+    form.addEventListener('submit', function (e) { e.preventDefault(); run(); });
+    var q0 = new URLSearchParams(location.search).get('q');
+    if (q0) { input.value = q0; run(); }
+  }
+})();
