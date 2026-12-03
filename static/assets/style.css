@@ -293,5 +293,5 @@ h1,h2,h3{font-family:var(--serif);line-height:1.35;margin:0}
 .app-install{scroll-margin:80px}
 /* 유튜브 채널 이름: 1,100편과 같은 금색 */
 .foot a.foot-ch{color:var(--gold);font-weight:700}.foot a.foot-ch:hover{color:#E8CB8A}
-.chcard .ch-name{display:inline-block;align-self:flex-start;margin-top:6px;background:var(--navy);color:var(--gold);padding:8px 16px;border-radius:6px}
-.chcard .ch-name:hover{color:#E8CB8A;text-decoration:none}
+.chcard .ch-name{color:var(--gold)}
+.chcard .ch-name:hover{color:#B8954E}
