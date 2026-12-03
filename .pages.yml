@@ -60,9 +60,12 @@ content:
             - { value: 롱폼 대본, label: "영상 대본 › 롱폼 대본" }
             - { value: 쇼츠 대본, label: "영상 대본 › 쇼츠 대본" }
             - { value: English Scripts, label: "영상 대본 › English Scripts" }
-            - { value: 오디오 해설, label: "쉽게 풀어 읽는 말씀 › 오디오 해설" }
+            - { value: 쉬운 해설, label: "쉽게 풀어 읽는 말씀 › 쉬운 해설" }
             - { value: 요약 노트, label: "쉽게 풀어 읽는 말씀 › 요약 노트" }
+            - { value: 학습 가이드, label: "쉽게 풀어 읽는 말씀 › 학습 가이드" }
             - { value: 묻고 답하기, label: "쉽게 풀어 읽는 말씀 › 묻고 답하기" }
+            - { value: English Notes, label: "쉽게 풀어 읽는 말씀 › English Notes" }
+            - { value: 오디오 해설, label: "쉽게 풀어 읽는 말씀 › 오디오 해설" }
             - { value: 알림, label: "선교회 소식 › 알림" }
             - { value: 출간 소식, label: "선교회 소식 › 출간 소식" }
       - name: scripture

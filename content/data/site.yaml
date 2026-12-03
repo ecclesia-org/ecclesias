@@ -51,8 +51,8 @@ categories:
     subs: [롱폼 대본, 쇼츠 대본, English Scripts]
   - slug: easy
     name: 쉽게 풀어 읽는 말씀
-    desc: 제미나이와 노트북LM으로 쉽게 풀어 낸 해설과 오디오
-    subs: [오디오 해설, 요약 노트, 묻고 답하기]
+    desc: 노트북LM으로 쉽게 풀어 낸 해설, 요약, 학습 가이드와 묻고 답하기
+    subs: [쉬운 해설, 요약 노트, 학습 가이드, 묻고 답하기, English Notes, 오디오 해설]
   - slug: news
     name: 선교회 소식
     desc: 정기모임, 예배 안내, 새 책 출간 소식
