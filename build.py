@@ -139,16 +139,6 @@ def main():
     for v in published:
         related = [p for p in posts if re.search(rf"제\s*{v["vol"]}\s*권|{v["vol"]}권", p["title"]) and p["category"] in ("news", "arcana")]
         render("book.html", f"/books/vol-{v["vol"]}/", vol=v, related=related)
-    render("library_index.html", "/library/")
-    for c in site["categories"]:
-        render("library_cat.html", c["url"], cat=c)
-    for i, p in enumerate(posts):
-        same = [q for q in posts if q["category"] == p["category"] and q.get("sub") == p.get("sub")]
-        k = same.index(p)
-        render("post.html", p["url"], post=p, cat=cats.get(p["category"]),
-               newer=same[k - 1] if k > 0 else None, older=same[k + 1] if k + 1 < len(same) else None)
-    render("swedenborg.html", "/swedenborg/",
-           items=[p for p in posts if p.get("sub") == "스베덴보리 생애와 신학사상"])
     # ── 표징어 사전 ──
     CHO = "ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ"
     MERGE = {"ㄲ": "ㄱ", "ㄸ": "ㄷ", "ㅃ": "ㅂ", "ㅆ": "ㅅ", "ㅉ": "ㅈ"}
@@ -169,10 +159,27 @@ def main():
             if its: groups.append({"kind": k, "items": its})
         words.append(dict(word=w["word"], ini=ini, summary=w.get("summary") or w["items"][0]["mean"], url=f"/words/{w['word'].replace(' ', '-')}/", groups=groups, count=len(w["items"])))
     words.sort(key=lambda x: x["word"])
+    # 교회비의 글 속 “표징어”를 사전으로 잇기
+    wurl = {w["word"]: w["url"] for w in words}
+    if wurl:
+        pat = re.compile("“(" + "|".join(sorted(map(re.escape, wurl), key=len, reverse=True)) + ")(?=[(”])")
+        for p in posts:
+            if p["category"] == "arcana" and p["id"].startswith("arcana-"):
+                p["body"] = pat.sub(lambda m: f'“<a class="wd-link" href="{wurl[m.group(1)]}">{m.group(1)}</a>', p["body"])
     for i, w in enumerate(words):
         render("word.html", w["url"], w=w, prev=words[i - 1] if i else None, next=words[i + 1] if i + 1 < len(words) else None)
     inis = [c for c in "ㄱㄴㄷㄹㅁㅂㅅㅇㅈㅊㅋㅌㅍㅎ" if any(w["ini"] == c for w in words)]
     render("words.html", "/words/", words=words, inis=inis, source=words_data.get("source", ""))
+    render("library_index.html", "/library/")
+    for c in site["categories"]:
+        render("library_cat.html", c["url"], cat=c)
+    for i, p in enumerate(posts):
+        same = [q for q in posts if q["category"] == p["category"] and q.get("sub") == p.get("sub")]
+        k = same.index(p)
+        render("post.html", p["url"], post=p, cat=cats.get(p["category"]),
+               newer=same[k - 1] if k > 0 else None, older=same[k + 1] if k + 1 < len(same) else None)
+    render("swedenborg.html", "/swedenborg/",
+           items=[p for p in posts if p.get("sub") == "스베덴보리 생애와 신학사상"])
     render("about.html", "/about/")
     render("en.html", "/en/")
     render("search.html", "/search/")

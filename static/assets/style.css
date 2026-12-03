@@ -250,3 +250,5 @@ h1,h2,h3{font-family:var(--serif);line-height:1.35;margin:0}
 .wd-more{display:flex;flex-wrap:wrap;gap:16px;margin:24px 0}
 .wd-more a{color:var(--gold-ink);font-weight:700}
 .wd-pn{display:flex;justify-content:space-between;margin-top:20px;font-size:16px}
+.post-body a.wd-link{color:inherit;text-decoration:underline dotted var(--gold);text-underline-offset:4px}
+.post-body a.wd-link:hover{color:var(--gold-ink)}
