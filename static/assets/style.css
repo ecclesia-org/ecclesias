@@ -272,3 +272,6 @@ h1,h2,h3{font-family:var(--serif);line-height:1.35;margin:0}
 .kakao i{background:#FEE500;color:#3C1E1E}.facebook i{background:#1877F2}.instagram i{background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af)}
 .band i{background:#06C755}.xx i{background:#111}.sms i{background:#4b5563}.copy i{background:var(--gold)}.more i{background:#94a3b8}
 .share-url{margin:14px 0 0;font-size:13px;color:var(--mute);word-break:break-all;text-align:center}
+.share-grid{align-items:start}
+.sh{justify-content:flex-start;align-self:start;min-width:0;margin:0}
+.sh span{white-space:nowrap;font-size:13.5px}
