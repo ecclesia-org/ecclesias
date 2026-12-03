@@ -128,37 +128,45 @@
   });
 })();
 
-/* 링크 공유: 핸드폰은 공유 창(카카오톡 등), 컴퓨터는 주소 복사 */
+/* 링크 공유: 카카오톡·페이스북·인스타그램·밴드·X·문자·주소 복사 */
 (function () {
-  var btn = document.querySelector('.share-btn');
-  var toast = document.querySelector('.toast');
-  if (!btn) return;
-  function say(msg) {
-    if (!toast) return;
-    toast.textContent = msg; toast.hidden = false;
-    clearTimeout(say.t); say.t = setTimeout(function () { toast.hidden = true; }, 2600);
+  var btn = document.querySelector('.share-btn'), panel = document.querySelector('.share-panel'), toast = document.querySelector('.toast');
+  if (!btn || !panel) return;
+  var touch = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
+  function say(msg) { if (!toast) return; toast.textContent = msg; toast.hidden = false; clearTimeout(say.t); say.t = setTimeout(function () { toast.hidden = true; }, 3200); }
+  function url() { var c = document.querySelector('link[rel="canonical"]'); return c ? c.href : location.href.split('#')[0]; }
+  function title() { var m = document.querySelector('meta[property="og:title"]'); return m ? m.content : document.title; }
+  function copy(msg) {
+    var u = url();
+    function ok() { say(msg || '주소가 복사되었습니다. 원하는 곳에 붙여 넣으세요.'); }
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(u).then(ok, fallback);
+    fallback();
+    function fallback() { var t = document.createElement('textarea'); t.value = u; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); ok(); } catch (e) { prompt('아래 주소를 복사하세요', u); } document.body.removeChild(t); }
   }
-  function canonical() {
-    var c = document.querySelector('link[rel="canonical"]');
-    return c ? c.href : location.href.split('#')[0];
+  function nativeShare(fallbackMsg) {
+    if (navigator.share) { navigator.share({ title: title(), url: url() }).catch(function () {}); return; }
+    copy(fallbackMsg);
   }
-  function copy(url) {
-    if (navigator.clipboard && window.isSecureContext) {
-      return navigator.clipboard.writeText(url).then(function () { say('주소가 복사되었습니다. 카카오톡 등에 붙여 넣으세요.'); });
-    }
-    var t = document.createElement('textarea'); t.value = url; document.body.appendChild(t); t.select();
-    try { document.execCommand('copy'); say('주소가 복사되었습니다. 카카오톡 등에 붙여 넣으세요.'); } catch (e) { prompt('아래 주소를 복사하세요', url); }
-    document.body.removeChild(t);
-    return Promise.resolve();
-  }
-  btn.addEventListener('click', function () {
-    var url = canonical();
-    var title = document.title;
-    var touch = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
-    if (navigator.share && touch) {
-      navigator.share({ title: title, url: url }).catch(function () {});
-    } else {
-      copy(url);
-    }
+  function open_(u) { window.open(u, '_blank', 'noopener,width=620,height=640'); }
+  function show() { panel.querySelector('.share-url').textContent = url(); panel.hidden = false; panel.querySelector('.sh').focus(); }
+  function hide() { panel.hidden = true; btn.focus(); }
+  btn.addEventListener('click', show);
+  panel.addEventListener('click', function (e) { if (e.target === panel || e.target.closest('.share-x')) hide(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !panel.hidden) hide(); });
+  panel.querySelectorAll('.sh').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var u = encodeURIComponent(url()), t = encodeURIComponent(title());
+      switch (b.dataset.s) {
+        case 'kakao': if (touch) nativeShare('주소가 복사되었습니다. 카카오톡 대화방에 붙여 넣으세요.'); else copy('주소가 복사되었습니다. 카카오톡 대화방에 붙여 넣으세요.'); break;
+        case 'facebook': open_('https://www.facebook.com/sharer/sharer.php?u=' + u); break;
+        case 'instagram': if (touch && navigator.share) nativeShare(); else copy('주소가 복사되었습니다. 인스타그램은 링크 공유 단추를 따로 주지 않아, 게시물·DM·프로필에 붙여 넣으셔야 합니다.'); break;
+        case 'band': open_('https://band.us/plugin/share?body=' + encodeURIComponent(title() + '\n' + url()) + '&route=' + encodeURIComponent(location.host)); break;
+        case 'x': open_('https://twitter.com/intent/tweet?text=' + t + '&url=' + u); break;
+        case 'sms': location.href = 'sms:?&body=' + encodeURIComponent(title() + ' ' + url()); break;
+        case 'copy': copy(); break;
+        default: nativeShare();
+      }
+    });
   });
+  if (!touch) { var s = panel.querySelector('[data-s="sms"]'); if (s) s.hidden = true; }
 })();

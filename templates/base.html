@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/style.css?v=5">
 </head>
 <body>
 <a class="skip" href="#main">본문으로 바로 가기</a>
@@ -80,7 +80,23 @@
   </div>
   <div class="wrap foot-copy">© {{ year }} {{ site.name }}. All rights reserved.</div>
 </footer>
-<script src="/assets/app.js?v=2" defer></script>
+<script src="/assets/app.js?v=3" defer></script>
+<div class="share-panel" hidden>
+  <div class="share-box" role="dialog" aria-modal="true" aria-labelledby="share-h">
+    <div class="share-head"><b id="share-h">이 페이지 공유하기</b><button type="button" class="share-x" aria-label="닫기">✕</button></div>
+    <div class="share-grid">
+      <button type="button" data-s="kakao" class="sh kakao"><i>K</i><span>카카오톡</span></button>
+      <button type="button" data-s="facebook" class="sh facebook"><i>f</i><span>페이스북</span></button>
+      <button type="button" data-s="instagram" class="sh instagram"><i>◎</i><span>인스타그램</span></button>
+      <button type="button" data-s="band" class="sh band"><i>B</i><span>밴드</span></button>
+      <button type="button" data-s="x" class="sh xx"><i>X</i><span>X(트위터)</span></button>
+      <button type="button" data-s="sms" class="sh sms"><i>✉</i><span>문자</span></button>
+      <button type="button" data-s="copy" class="sh copy"><i>🔗</i><span>주소 복사</span></button>
+      <button type="button" data-s="more" class="sh more"><i>⋯</i><span>다른 앱</span></button>
+    </div>
+    <p class="share-url"></p>
+  </div>
+</div>
 <div class="toast" role="status" aria-live="polite" hidden></div>
 </body>
 </html>

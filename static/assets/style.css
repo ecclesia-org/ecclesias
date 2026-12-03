@@ -257,3 +257,18 @@ h1,h2,h3{font-family:var(--serif);line-height:1.35;margin:0}
 .share-btn:hover,.share-btn:focus-visible{background:var(--gold);color:var(--navy)}
 @media (max-width:640px){.share-btn{padding:7px 11px;font-size:14px;margin-right:6px}}
 .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);z-index:999;background:#1C2538;color:#fff;border:1px solid var(--gold);padding:12px 20px;border-radius:10px;font-size:16px;box-shadow:0 6px 20px rgba(0,0,0,.25);max-width:90vw;text-align:center}
+/* 공유 창 */
+.share-panel{position:fixed;inset:0;z-index:998;background:rgba(10,16,30,.55);display:flex;align-items:center;justify-content:center;padding:16px}
+.share-panel[hidden]{display:none}
+.share-box{background:#fff;border-radius:16px;max-width:460px;width:100%;padding:20px 20px 16px;box-shadow:0 12px 40px rgba(0,0,0,.3)}
+.share-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.share-head b{font-size:20px;color:var(--navy)}
+.share-x{border:0;background:transparent;font-size:22px;cursor:pointer;color:#666;padding:4px 8px}
+.share-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.sh{display:flex;flex-direction:column;align-items:center;gap:6px;border:0;background:transparent;cursor:pointer;font:inherit;font-size:14px;color:var(--ink);padding:6px 0}
+.sh[hidden]{display:none}
+.sh i{display:flex;align-items:center;justify-content:center;width:54px;height:54px;border-radius:50%;font-style:normal;font-weight:800;font-size:22px;color:#fff}
+.sh:hover i,.sh:focus-visible i{transform:scale(1.07)}
+.kakao i{background:#FEE500;color:#3C1E1E}.facebook i{background:#1877F2}.instagram i{background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af)}
+.band i{background:#06C755}.xx i{background:#111}.sms i{background:#4b5563}.copy i{background:var(--gold)}.more i{background:#94a3b8}
+.share-url{margin:14px 0 0;font-size:13px;color:var(--mute);word-break:break-all;text-align:center}
