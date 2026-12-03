@@ -152,6 +152,7 @@ def main():
     render("en.html", "/en/")
     render("search.html", "/search/")
     render("404.html", "/404.html")
+    render("offline.html", "/offline/")
 
     # 검색용 자료
     idx = [{"t": p["title"], "u": p["url"], "c": cats[p["category"]]["name"], "s": p.get("sub", ""),

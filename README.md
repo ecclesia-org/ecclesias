@@ -70,6 +70,12 @@ pip install -r requirements.txt
 python build.py
 ```
 
+## 핸드폰 앱 (홈 화면 설치)
+
+홈페이지는 앱으로 설치할 수 있습니다(PWA). `static/manifest.webmanifest`(이름·색·아이콘), `static/sw.js`(인터넷이 끊겨도 본 화면 열기),
+`static/assets/icons/`(아이콘). 안드로이드 크롬에서는 「앱 설치」 안내가 뜨고, 아이폰은 사파리 공유 → 「홈 화면에 추가」.
+화면 모양(style.css, app.js)을 바꾸면 `sw.js`의 VERSION과 base.html의 `?v=` 숫자를 함께 올려야 앱에도 새 모양이 바로 반영됩니다.
+
 ## 옛 주소
 
 옛 홈페이지 주소(`/bbs/board1/2648`, `/bbs_shop/read.htm?…idx=2648`, `/myboard/…`, `/page/page1`)로

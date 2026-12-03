@@ -209,3 +209,14 @@ h1,h2,h3{font-family:var(--serif);line-height:1.35;margin:0}
   .plist li a{flex-direction:column;gap:2px}
   .post-body{font-size:17px}
 }
+
+/* 앱 설치 안내 */
+.app-install{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:20px;padding-bottom:20px;border-top:1px solid #3A4562}
+.app-install[hidden]{display:none}
+.app-install div{display:flex;flex-direction:column}
+.app-install b{color:#F4EFE4;font-size:16px}
+.app-install span{font-size:14px}
+.app-banner{background:var(--gold);color:var(--navy);font-size:15px}
+.app-banner .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;padding-top:10px;padding-bottom:10px}
+.app-banner button{font-family:inherit;font-size:15px;font-weight:700;padding:9px 18px;border-radius:4px;border:0;background:var(--navy);color:#fff;cursor:pointer}
+.app-banner .x{background:transparent;color:var(--navy);font-weight:400;padding:9px 8px}

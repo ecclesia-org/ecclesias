@@ -72,4 +72,58 @@
     var q0 = new URLSearchParams(location.search).get('q');
     if (q0) { input.value = q0; run(); }
   }
+
+  // ── 앱(홈 화면 설치) ──────────────────────────────
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+    navigator.serviceWorker.register('/sw.js').catch(function () {});
+  }
+  var box = document.getElementById('app-install'), btn = document.getElementById('app-install-btn'),
+      txt = document.getElementById('app-install-text'), deferred = null;
+  var standalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+  var isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent);
+  var isMobile = /android|iphone|ipad|ipod/i.test(navigator.userAgent);
+  var dismissed = false;
+  try { dismissed = localStorage.getItem('appBannerClosed') === '1'; } catch (e) {}
+
+  function showBanner(label, onClick) {
+    if (dismissed || standalone || !isMobile || document.querySelector('.app-banner')) return;
+    var b = document.createElement('div');
+    b.className = 'app-banner';
+    b.innerHTML = '<div class="wrap"><span>' + label + '</span><span><button type="button" class="go">앱 설치</button><button type="button" class="x" aria-label="닫기">닫기</button></span></div>';
+    document.body.insertBefore(b, document.body.firstChild);
+    b.querySelector('.go').addEventListener('click', onClick);
+    b.querySelector('.x').addEventListener('click', function () {
+      b.remove();
+      try { localStorage.setItem('appBannerClosed', '1'); } catch (e) {}
+    });
+  }
+  function install() {
+    if (deferred) {
+      deferred.prompt();
+      deferred.userChoice.finally(function () { deferred = null; });
+    } else if (isIOS) {
+      alertBox();
+    }
+  }
+  function alertBox() {
+    txt.textContent = '아이폰: 사파리 아래쪽의 공유 단추(네모에 위 화살표)를 누르고 「홈 화면에 추가」를 고르세요.';
+    box.hidden = false;
+    box.scrollIntoView({behavior: 'smooth'});
+  }
+  window.addEventListener('beforeinstallprompt', function (e) {
+    e.preventDefault();
+    deferred = e;
+    if (box && !standalone) { box.hidden = false; }
+    showBanner('「새 예루살렘 선교회」를 핸드폰 앱으로 설치할 수 있습니다', install);
+  });
+  if (btn) btn.addEventListener('click', install);
+  if (isIOS && !standalone && box) {
+    box.hidden = false;
+    txt.textContent = '아이폰: 사파리 아래쪽의 공유 단추(네모에 위 화살표)를 누르고 「홈 화면에 추가」를 고르세요.';
+    btn.hidden = true;
+  }
+  window.addEventListener('appinstalled', function () {
+    if (box) box.hidden = true;
+    var b = document.querySelector('.app-banner'); if (b) b.remove();
+  });
 })();

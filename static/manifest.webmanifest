@@ -1,0 +1,25 @@
+{
+  "name": "새 예루살렘 선교회",
+  "short_name": "새예루살렘",
+  "description": "스베덴보리의 영적 해설에 기초한 성경 영해 — 영해설교, 『교회비의』, 말씀 자료실",
+  "lang": "ko",
+  "id": "/",
+  "start_url": "/?source=app",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1C2538",
+  "theme_color": "#1C2538",
+  "icons": [
+    {"src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "/assets/icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+    {"src": "/assets/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "영해설교", "url": "/sermons/", "icons": [{"src": "/assets/icons/icon-192.png", "sizes": "192x192"}]},
+    {"name": "교회비의", "url": "/books/", "icons": [{"src": "/assets/icons/icon-192.png", "sizes": "192x192"}]},
+    {"name": "말씀 자료실", "url": "/library/", "icons": [{"src": "/assets/icons/icon-192.png", "sizes": "192x192"}]},
+    {"name": "찾기", "url": "/search/", "icons": [{"src": "/assets/icons/icon-192.png", "sizes": "192x192"}]}
+  ]
+}
