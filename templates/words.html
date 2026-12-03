@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}표징어 사전 · {{ site.name }}{% endblock %}
+{% block description %}성경 낱말에 감추어진 영적인 뜻 — 『교회비의』가 밝힌 표징어 풀이{% endblock %}
+{% block main %}
+<section class="pagehead"><div class="wrap">
+  <h1>표징어 사전</h1>
+  <p>성경의 낱말 하나하나에는 영적인 뜻이 간직되어 있습니다. 『교회비의』가 밝힌 풀이를 낱말별로 모았습니다.</p>
+</div></section>
+<section class="wrap sec">
+  <div class="wd-search">
+    <input id="wq" type="search" placeholder="낱말 찾기 (예: 광야, 빵, 아버지)" aria-label="표징어 찾기" autocomplete="off">
+  </div>
+  <nav class="wd-ini" aria-label="가나다 차례">{% for c in inis %}<a href="#ini-{{ c }}">{{ c }}</a>{% endfor %}</nav>
+  {% for c in inis %}
+  <div class="wd-group" id="ini-{{ c }}">
+    <h2>{{ c }}</h2>
+    <ul class="wd-list">
+      {% for w in words if w.ini == c %}
+      <li data-w="{{ w.word }}"><a href="{{ w.url }}"><b>{{ w.word }}</b><span>{{ w.groups[0]['items'][0].mean }}</span><em>{{ w.count }}가지 풀이</em></a></li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endfor %}
+  <p class="wd-none" hidden>찾는 낱말이 아직 사전에 없습니다. <a href="/search/">홈페이지 전체에서 찾기 →</a></p>
+  <p class="wd-src">출처: {{ source }}. 풀이 뒤의 숫자는 『교회비의』 항 번호입니다. 표징어는 확인을 거쳐 계속 늘어납니다.</p>
+</section>
+<script>
+(function(){var q=document.getElementById('wq'),items=[].slice.call(document.querySelectorAll('.wd-list li')),groups=[].slice.call(document.querySelectorAll('.wd-group')),none=document.querySelector('.wd-none');
+q.addEventListener('input',function(){var v=q.value.trim(),any=false;items.forEach(function(li){var ok=!v||li.dataset.w.indexOf(v)>=0;li.hidden=!ok;if(ok)any=true;});groups.forEach(function(g){g.hidden=!g.querySelector('li:not([hidden])');});none.hidden=any;});
+q.addEventListener('keydown',function(e){if(e.key==='Enter'){var f=document.querySelector('.wd-list li:not([hidden]) a');if(f)location.href=f.href;}});})();
+</script>
+{% endblock %}

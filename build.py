@@ -29,6 +29,7 @@ site = yaml.safe_load(open(ROOT / "content/data/site.yaml", encoding="utf-8"))
 books = yaml.safe_load(open(ROOT / "content/data/books.yaml", encoding="utf-8"))
 sermons = json.load(open(ROOT / "content/data/sermons.json", encoding="utf-8"))["sermons"]
 latest = json.load(open(ROOT / "content/data/latest.json", encoding="utf-8"))
+words_data = json.load(open(ROOT / "content/data/words.json", encoding="utf-8")) if (ROOT / "content/data/words.json").exists() else {"words": []}
 
 env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape(["html"]))
 env.filters["num"] = lambda n: f"{n:,}"
@@ -148,6 +149,30 @@ def main():
                newer=same[k - 1] if k > 0 else None, older=same[k + 1] if k + 1 < len(same) else None)
     render("swedenborg.html", "/swedenborg/",
            items=[p for p in posts if p.get("sub") == "스베덴보리 생애와 신학사상"])
+    # ── 표징어 사전 ──
+    CHO = "ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ"
+    MERGE = {"ㄲ": "ㄱ", "ㄸ": "ㄷ", "ㅃ": "ㅂ", "ㅆ": "ㅅ", "ㅉ": "ㅈ"}
+    post_by_hang = {}
+    for p in posts:
+        m = re.match(r"arcana-v(\d)-(\d+)$", p["id"])
+        if m: post_by_hang[int(m.group(2))] = p["url"]
+    def vol_of(n): return 1 if n <= 589 else 2 if n <= 1100 else 3
+    ORDER = ["최고의 뜻", "속뜻", "일반", "반대의 뜻"]
+    words = []
+    for w in words_data["words"]:
+        c = w["word"][0]
+        ini = MERGE.get(CHO[(ord(c) - 0xAC00) // 588], CHO[(ord(c) - 0xAC00) // 588]) if "가" <= c <= "힣" else "#"
+        groups = []
+        for k in ORDER:
+            its = [dict(i, links=[{"n": n, "u": post_by_hang.get(n, f"/books/vol-{vol_of(n)}/"), "post": n in post_by_hang} for n in i["hang"]])
+                   for i in w["items"] if i["kind"] == k]
+            if its: groups.append({"kind": k, "items": its})
+        words.append(dict(word=w["word"], ini=ini, url=f"/words/{w['word'].replace(' ', '-')}/", groups=groups, count=len(w["items"])))
+    words.sort(key=lambda x: x["word"])
+    for i, w in enumerate(words):
+        render("word.html", w["url"], w=w, prev=words[i - 1] if i else None, next=words[i + 1] if i + 1 < len(words) else None)
+    inis = [c for c in "ㄱㄴㄷㄹㅁㅂㅅㅇㅈㅊㅋㅌㅍㅎ" if any(w["ini"] == c for w in words)]
+    render("words.html", "/words/", words=words, inis=inis, source=words_data.get("source", ""))
     render("about.html", "/about/")
     render("en.html", "/en/")
     render("search.html", "/search/")
@@ -159,13 +184,15 @@ def main():
             "d": p["date"], "x": strip_tags(p["body"])[:400]} for p in posts]
     idx += [{"t": s["title"], "u": f"/sermons/{s['slug']}/#v-{s['id']}", "c": "영해설교", "s": s["book"],
              "d": "", "x": s["desc"][:200]} for s in sermons]
+    idx += [{"t": f"{w['word']} (표징어)", "u": w["url"], "c": "표징어 사전", "s": "", "d": "",
+             "x": " / ".join(i["mean"] for g in w["groups"] for i in g["items"])[:300]} for w in words]
     (OUT / "search.json").write_text(json.dumps(idx, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     # 옛 주소 → 새 주소 (404 화면에서 사용)
     (OUT / "redirects.json").write_text(json.dumps({"posts": [p["id"] for p in posts]}, separators=(",", ":")), encoding="utf-8")
 
     urls = ["/", "/sermons/", "/books/", "/library/", "/swedenborg/", "/about/", "/en/"]
     urls += [b["url"] for b in book_list] + [c["url"] for c in site["categories"]]
-    urls += [f"/books/vol-{v["vol"]}/" for v in published] + [p["url"] for p in posts]
+    urls += [f"/books/vol-{v["vol"]}/" for v in published] + [p["url"] for p in posts] + ["/words/"] + [w["url"] for w in words]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sm += [f"<url><loc>{site['domain']}{u}</loc></url>" for u in urls]
     sm.append("</urlset>")

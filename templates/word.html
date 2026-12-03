@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}{{ w.word }} — 표징어 사전 · {{ site.name }}{% endblock %}
+{% block description %}“{{ w.word }}”의 영적인 뜻: {{ w.groups[0]['items'][0].mean }}{% endblock %}
+{% block main %}
+<section class="pagehead"><div class="wrap">
+  <a class="crumb" href="/words/">← 표징어 사전</a>
+  <h1 class="wd-title">{{ w.word }}</h1>
+  <p>『교회비의』에 나오는 “{{ w.word }}”의 영적인 뜻 · {{ w.count }}가지 풀이</p>
+</div></section>
+<section class="wrap sec wd-entry">
+  {% for g in w.groups %}
+  <div class="wd-kind">
+    <h2><span class="wd-tag k{{ {'최고의 뜻':0,'속뜻':1,'일반':2,'반대의 뜻':3}[g.kind] }}">{{ g.kind }}</span></h2>
+    <ol>
+      {% for i in g['items'] %}
+      <li>
+        <p class="wd-mean">{{ i.mean }}</p>
+        {% if i.sent %}<p class="wd-sent">{{ i.sent }}</p>{% endif %}
+        <p class="wd-meta">{% for l in i.links %}<a href="{{ l.u }}"{% if not l.post %} title="『교회비의』 소개"{% endif %}>{{ l.n }}항</a>{% if not loop.last %} · {% endif %}{% endfor %}{% if i.ref %}<span class="wd-ref">{{ i.ref }}</span>{% endif %}</p>
+      </li>
+      {% endfor %}
+    </ol>
+  </div>
+  {% endfor %}
+  <div class="wd-more">
+    <a href="/search/?q={{ w.word|urlencode }}">“{{ w.word }}”이 나오는 영해설교·자료 찾기 →</a>
+    <a href="/books/">『교회비의』에서 더 깊이 읽기 →</a>
+  </div>
+  <nav class="wd-pn">{% if prev %}<a href="{{ prev.url }}">← {{ prev.word }}</a>{% else %}<span></span>{% endif %}{% if next %}<a href="{{ next.url }}">{{ next.word }} →</a>{% endif %}</nav>
+</section>
+{% endblock %}

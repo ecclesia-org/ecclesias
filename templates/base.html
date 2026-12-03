@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=1">
+<link rel="stylesheet" href="/assets/style.css?v=2">
 </head>
 <body>
 <a class="skip" href="#main">본문으로 바로 가기</a>
@@ -35,6 +35,7 @@
         <a href="/about/"{% if page_path.startswith('/about') %} aria-current="page"{% endif %}>선교회 소개</a>
         <a href="/sermons/"{% if page_path.startswith('/sermons') %} aria-current="page"{% endif %}>영해설교</a>
         <a href="/books/"{% if page_path.startswith('/books') %} aria-current="page"{% endif %}>교회비의</a>
+        <a href="/words/"{% if page_path.startswith('/words') %} aria-current="page"{% endif %}>표징어 사전</a>
         <a href="/swedenborg/"{% if page_path.startswith('/swedenborg') %} aria-current="page"{% endif %}>스베덴보리</a>
         <a href="/library/"{% if page_path.startswith('/library') or page_path.startswith('/posts') %} aria-current="page"{% endif %}>말씀 자료실</a>
         <a href="/search/" class="nav-search" aria-label="검색"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg> 찾기</a>
