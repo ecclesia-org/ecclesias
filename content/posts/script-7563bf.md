@@ -1,0 +1,14 @@
+---
+title: "I Am Not the Christ — The Hidden Arcana in John's Confession"
+date: '2026-07-15'
+category: scripts
+sub: English Scripts
+youtube: https://youtu.be/CXa2BBc-ciY
+---
+<p>I am not the Christ. Do you know the secret hidden in this confession of John the Baptist?</p>
+<p>Beloved brothers and sisters, John the Baptist and Christ are the very figures who signify the relationship between the literal sense of the Word and its inner spiritual truths.</p>
+<p>First, John the Baptist signifies the Lord as the literal Word. When John said, I am not the Christ, but I am sent before Him, it means that the literal Word in itself is not Divine truth, but exists as a Divine form whose purpose is to bear witness to the essential truths belonging to the Divine law. The literal Word signified by John the Baptist is like a wide, well-prepared courtyard, made ready so that the inner spiritual truths from the Lord may unfold. It is the natural truths, suited to the rationality of the natural man, that help him enter the beginning of regeneration.</p>
+<p>Second, Christ means the Lord as Divine truth belonging to Divine good, dwelling in the Divine at the highest. In the original tongue, Christ is the same as Messiah, meaning the anointed one, and the oil signifies the good belonging to love, and in the supreme sense, Divine love. Christ is the life treasured within the literal Word, the actual origin and soul of its inner spiritual truths. The actual working that purifies a person from evil and falsity and causes him to be born again as a wholly new spiritual man comes only from the Lord&#x27;s Divine truth, signified by Christ.</p>
+<p>Third, the relationship between these two is the relationship between the body and the soul. The teachings of the literal Word in themselves are dead, like a body separated from its soul. But when the inner spiritual truths signified by Christ flow into the literal sense and are joined with it, then at last that person is reborn as a living spiritual natural man. Therefore, whoever stands in true faith advances through John, the practice of the literal Word, toward Christ, toward regeneration and salvation by Divine truth.</p>
+<p>Beloved brothers and sisters, the letter of the Word in your hands today is the road that leads you to the bridegroom. When you walk that road faithfully, the Lord&#x27;s life dwelling within the letter will flow into you, and you will taste the joy of being born again as a new person.</p>
+<p>Arcana Ecclesia Volume 1, unfolding the arcana of the four Gospels, awaits you at Kyobo Book Centre, Youngpoong Bookstore, Yes24, Aladin, and Coupang. And on July 20th, Volume 2, containing the arcana of the Sermon on the Mount, will be published. Please join us with a like and a subscription, and above all, share this video. Your sharing is a holy ministry, guiding a soul in search of truth toward the Lord.</p>
