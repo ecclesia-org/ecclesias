@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% block title %}{{ post.title }} · {{ site.name }}{% endblock %}
 {% block description %}{{ post.excerpt }}{% endblock %}
+{% block ogimage %}{% if post.youtube %}https://i.ytimg.com/vi/{{ post.youtube }}/hqdefault.jpg{% elif post.id.startswith('arcana-v') %}{{ site.domain }}/assets/books/vol-{{ post.id[8] }}.jpg{% else %}{{ site.domain }}/assets/og-default.png{% endif %}{% endblock %}
 {% block main %}
 <article class="wrap-narrow sec post">
   <a class="crumb" href="{{ cat.url }}">← {{ cat.name }}</a>

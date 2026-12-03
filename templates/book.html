@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% block title %}『교회비의』 제{{ vol.vol }}권 {{ vol.range }} · {{ site.name }}{% endblock %}
 {% block description %}『교회비의』 제{{ vol.vol }}권 — {{ vol.range }}{% if vol.subtitle %} ({{ vol.subtitle }}){% endif %}. 사복음서 영해해설서 보도자료{% endblock %}
-{% block ogimage %}{{ vol.cover }}{% endblock %}
+{% block ogimage %}{{ site.domain }}{{ vol.cover }}{% endblock %}
 {% block main %}
 <div class="wrap sec">
   <a class="crumb" href="/books/">← 『교회비의』 전체 보기</a>

@@ -127,3 +127,38 @@
     var b = document.querySelector('.app-banner'); if (b) b.remove();
   });
 })();
+
+/* 링크 공유: 핸드폰은 공유 창(카카오톡 등), 컴퓨터는 주소 복사 */
+(function () {
+  var btn = document.querySelector('.share-btn');
+  var toast = document.querySelector('.toast');
+  if (!btn) return;
+  function say(msg) {
+    if (!toast) return;
+    toast.textContent = msg; toast.hidden = false;
+    clearTimeout(say.t); say.t = setTimeout(function () { toast.hidden = true; }, 2600);
+  }
+  function canonical() {
+    var c = document.querySelector('link[rel="canonical"]');
+    return c ? c.href : location.href.split('#')[0];
+  }
+  function copy(url) {
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(url).then(function () { say('주소가 복사되었습니다. 카카오톡 등에 붙여 넣으세요.'); });
+    }
+    var t = document.createElement('textarea'); t.value = url; document.body.appendChild(t); t.select();
+    try { document.execCommand('copy'); say('주소가 복사되었습니다. 카카오톡 등에 붙여 넣으세요.'); } catch (e) { prompt('아래 주소를 복사하세요', url); }
+    document.body.removeChild(t);
+    return Promise.resolve();
+  }
+  btn.addEventListener('click', function () {
+    var url = canonical();
+    var title = document.title;
+    var touch = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
+    if (navigator.share && touch) {
+      navigator.share({ title: title, url: url }).catch(function () {});
+    } else {
+      copy(url);
+    }
+  });
+})();

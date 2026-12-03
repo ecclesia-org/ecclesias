@@ -8,7 +8,12 @@
 <meta property="og:site_name" content="{{ site.name }}">
 <meta property="og:title" content="{{ self.title() }}">
 <meta property="og:description" content="{{ self.description() }}">
-<meta property="og:image" content="{{ site.domain }}{% block ogimage %}/assets/books/vol-3.jpg{% endblock %}">
+<meta property="og:type" content="{% if page_path.startswith('/posts/') %}article{% else %}website{% endif %}">
+<meta property="og:url" content="{{ site.domain }}{{ page_path }}">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="{% block ogimage %}{{ site.domain }}/assets/og-default.png{% endblock %}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="{{ site.domain }}{{ page_path }}">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="/manifest.webmanifest">
 <meta name="theme-color" content="#1C2538">
@@ -19,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=3">
+<link rel="stylesheet" href="/assets/style.css?v=4">
 </head>
 <body>
 <a class="skip" href="#main">본문으로 바로 가기</a>
@@ -29,6 +34,7 @@
       <span class="logo-en">ARCANA ECCLESIA</span>
       <span class="logo-ko">{{ site.name }}</span>
     </a>
+    <button type="button" class="share-btn" aria-label="이 페이지 링크 공유"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4L12 18.4"/></svg><span>링크 공유</span></button>
     <div class="menu">
       <button type="button" class="menu-btn" aria-expanded="false" aria-controls="mainnav"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>메뉴</span></button>
       <nav aria-label="주 메뉴" id="mainnav">
@@ -74,6 +80,7 @@
   </div>
   <div class="wrap foot-copy">© {{ year }} {{ site.name }}. All rights reserved.</div>
 </footer>
-<script src="/assets/app.js?v=1" defer></script>
+<script src="/assets/app.js?v=2" defer></script>
+<div class="toast" role="status" aria-live="polite" hidden></div>
 </body>
 </html>
