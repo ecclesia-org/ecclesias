@@ -16,7 +16,7 @@
     <h2>{{ c }}</h2>
     <ul class="wd-list">
       {% for w in words if w.ini == c %}
-      <li data-w="{{ w.word }}"><a href="{{ w.url }}"><b>{{ w.word }}</b><span>{{ w.groups[0]['items'][0].mean }}</span><em>{{ w.count }}가지 풀이</em></a></li>
+      <li data-w="{{ w.word }}"><a href="{{ w.url }}"><b>{{ w.word }}</b><span>{{ w.summary }}</span><em>{{ w.count }}가지 풀이</em></a></li>
       {% endfor %}
     </ul>
   </div>

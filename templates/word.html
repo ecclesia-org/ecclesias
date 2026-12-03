@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block title %}{{ w.word }} — 표징어 사전 · {{ site.name }}{% endblock %}
-{% block description %}“{{ w.word }}”의 영적인 뜻: {{ w.groups[0]['items'][0].mean }}{% endblock %}
+{% block description %}“{{ w.word }}”의 영적인 뜻: {{ w.summary }}{% endblock %}
 {% block main %}
 <section class="pagehead"><div class="wrap">
   <a class="crumb" href="/words/">← 표징어 사전</a>

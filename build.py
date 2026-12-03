@@ -167,7 +167,7 @@ def main():
             its = [dict(i, links=[{"n": n, "u": post_by_hang.get(n, f"/books/vol-{vol_of(n)}/"), "post": n in post_by_hang} for n in i["hang"]])
                    for i in w["items"] if i["kind"] == k]
             if its: groups.append({"kind": k, "items": its})
-        words.append(dict(word=w["word"], ini=ini, url=f"/words/{w['word'].replace(' ', '-')}/", groups=groups, count=len(w["items"])))
+        words.append(dict(word=w["word"], ini=ini, summary=w.get("summary") or w["items"][0]["mean"], url=f"/words/{w['word'].replace(' ', '-')}/", groups=groups, count=len(w["items"])))
     words.sort(key=lambda x: x["word"])
     for i, w in enumerate(words):
         render("word.html", w["url"], w=w, prev=words[i - 1] if i else None, next=words[i + 1] if i + 1 < len(words) else None)
