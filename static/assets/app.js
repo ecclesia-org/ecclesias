@@ -97,18 +97,29 @@
       try { localStorage.setItem('appBannerClosed', '1'); } catch (e) {}
     });
   }
+  var ua = navigator.userAgent;
+  var isKakao = /KAKAOTALK/i.test(ua), isSamsung = /SamsungBrowser/i.test(ua), isAndroid = /android/i.test(ua);
+  function guide() {
+    if (isKakao && isAndroid) {
+      location.href = 'kakaotalk://web/openExternal?url=' + encodeURIComponent(location.origin + '/');
+      return '카카오톡 안에서는 설치가 되지 않아 크롬으로 엽니다. 크롬에서 다시 「앱 설치」를 눌러 주세요.';
+    }
+    if (isKakao) return '카카오톡 안에서는 설치가 되지 않습니다. 오른쪽 아래 공유 단추에서 「Safari로 열기」를 고른 뒤, 사파리 공유 단추 → 「홈 화면에 추가」를 누르세요.';
+    if (isIOS) return '아이폰: 사파리 아래쪽의 공유 단추(네모에 위 화살표)를 누르고 「홈 화면에 추가」를 고르세요.';
+    if (isSamsung) return '삼성 인터넷: 아래쪽 ≡ 메뉴 → 「현재 페이지 추가」 → 「홈 화면」을 고르세요.';
+    if (isAndroid) return '크롬 오른쪽 위 ⋮ 단추를 누르고 「앱 설치」 또는 「홈 화면에 추가」를 고르세요. (이미 설치되어 있으면 바탕화면의 「새예루살렘」 아이콘을 누르시면 됩니다)';
+    return '핸드폰에서 이 홈페이지를 열면 앱으로 설치할 수 있습니다. 컴퓨터 크롬에서는 주소창 오른쪽의 설치 아이콘을 누르세요.';
+  }
   function install() {
     if (deferred) {
       deferred.prompt();
       deferred.userChoice.finally(function () { deferred = null; });
-    } else if (isIOS) {
-      alertBox();
+      return;
     }
-  }
-  function alertBox() {
-    txt.textContent = '아이폰: 사파리 아래쪽의 공유 단추(네모에 위 화살표)를 누르고 「홈 화면에 추가」를 고르세요.';
+    if (!box) return;
+    txt.textContent = guide();
     box.hidden = false;
-    box.scrollIntoView({behavior: 'smooth'});
+    box.scrollIntoView({behavior: 'smooth', block: 'center'});
   }
   window.addEventListener('beforeinstallprompt', function (e) {
     e.preventDefault();
@@ -117,10 +128,16 @@
     showBanner('「새 예루살렘 선교회」를 핸드폰 앱으로 설치할 수 있습니다', install);
   });
   if (btn) btn.addEventListener('click', install);
-  if (isIOS && !standalone && box) {
-    box.hidden = false;
-    txt.textContent = '아이폰: 사파리 아래쪽의 공유 단추(네모에 위 화살표)를 누르고 「홈 화면에 추가」를 고르세요.';
-    btn.hidden = true;
+  if (isMobile && !standalone && box) box.hidden = false;
+  var navApp = document.querySelector('.nav-app');
+  if (navApp) {
+    if (standalone || !isMobile) navApp.remove();
+    else navApp.addEventListener('click', function (e) {
+      e.preventDefault();
+      var mb = document.querySelector('.menu-btn'), nav = document.getElementById('mainnav');
+      if (mb && mb.getAttribute('aria-expanded') === 'true') mb.click();
+      install();
+    });
   }
   window.addEventListener('appinstalled', function () {
     if (box) box.hidden = true;
