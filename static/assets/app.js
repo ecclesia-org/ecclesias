@@ -128,7 +128,7 @@
   });
 })();
 
-/* 링크 공유: 카카오톡·페이스북·인스타그램·밴드·X·문자·주소 복사 */
+/* 링크 공유: 카카오톡·페이스북·인스타그램·밴드·X·메시지·주소 복사 */
 (function () {
   var btn = document.querySelector('.share-btn'), panel = document.querySelector('.share-panel'), toast = document.querySelector('.toast');
   if (!btn || !panel) return;
@@ -162,11 +162,10 @@
         case 'instagram': if (touch && navigator.share) nativeShare(); else copy('주소가 복사되었습니다. 인스타그램은 링크 공유 단추를 따로 주지 않아, 게시물·DM·프로필에 붙여 넣으셔야 합니다.'); break;
         case 'band': open_('https://band.us/plugin/share?body=' + encodeURIComponent(title() + '\n' + url()) + '&route=' + encodeURIComponent(location.host)); break;
         case 'x': open_('https://twitter.com/intent/tweet?text=' + t + '&url=' + u); break;
-        case 'sms': location.href = 'sms:?&body=' + encodeURIComponent(title() + ' ' + url()); break;
+        case 'sms': if (touch) location.href = 'sms:?&body=' + encodeURIComponent(title() + ' ' + url()); else copy('주소가 복사되었습니다. 메시지 창에 붙여 넣으세요.'); break;
         case 'copy': copy(); break;
         default: nativeShare();
       }
     });
   });
-  if (!touch) { var s = panel.querySelector('[data-s="sms"]'); if (s) s.hidden = true; }
 })();
