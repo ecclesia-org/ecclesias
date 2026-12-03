@@ -11,7 +11,9 @@
 <meta property="og:type" content="{% if page_path.startswith('/posts/') %}article{% else %}website{% endif %}">
 <meta property="og:url" content="{{ site.domain }}{{ page_path }}">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:image" content="{% block ogimage %}{{ site.domain }}/assets/og-default.png{% endblock %}">
+<meta property="og:image" content="{% block ogimage %}{{ site.domain }}/assets/og-main.jpg{% endblock %}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="{{ site.domain }}{{ page_path }}">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
