@@ -311,7 +311,8 @@ def main():
             "## 주요 자료",
             f"- [표징어 사전]({d}/words/): 성경 낱말(표징어)의 영적인 뜻 풀이 {len(words)}개 — 최고의 뜻·속뜻·반대의 뜻",
             f"- [영해설교]({d}/sermons/): 창세기·출애굽기·사복음서·계시록 등 1시간 영해설교 {len(sermons)}편",
-            f"- [교회비의]({d}/books/): 사복음서 영적 해설서 — 출간된 권 소개",
+            f"- [교회비의]({d}/books/): 사복음서 영적 해설서 — 지금까지 {len(published)}권 출간 ("
+            + ", ".join(f"제{v['vol']}권 {v.get('range', '')}" + (f" {v['date']}" if v.get('date') else "") for v in published) + ")",
             f"- [말씀 자료실]({d}/library/): 교회비의 맛보기, 영상 대본, 쉽게 풀어 읽는 말씀, 스베덴보리 저작 발췌 (글 {len(posts)}편)",
             f"- [스베덴보리]({d}/swedenborg/): 스베덴보리의 생애와 신학사상",
             f"- [선교회 소개]({d}/about/)", f"- [English]({d}/en/)", "",
