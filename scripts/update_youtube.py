@@ -71,7 +71,8 @@ def merge_sermons(videos):
 
 def is_pastor_short(v, extra):
     t = v["title"]
-    return v["id"] in extra or ("#shorts" in t and "#요한복음" in t)
+    # 선교회 TV 아바타 쇼츠 제목 형식: 「질문? #shorts #<복음서> #교회비의」 (책 쇼츠는 #신앙 #성경)
+    return v["id"] in extra or ("#shorts" in t and re.search(r"#(마태|마가|누가|요한)복음", t) is not None)
 
 
 def merge_pastor(videos):
