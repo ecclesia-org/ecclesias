@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "_macros.html" import video, cover %}
+{% from "_macros.html" import video, cover, feed %}
 {% block main %}
 <section class="hero">
   <div class="wrap hero-in">
@@ -20,12 +20,19 @@
   </div>
 </section>
 
+{% if pastor %}
+<section class="wrap sec pastor-sec">
+  <div class="sec-head"><h2>목자님 쇼츠 동영상</h2><span>라정채 목자님이 전하는 짧은 말씀 · 옆으로 넘기면 다음 영상이 이어집니다</span></div>
+  <div class="pastor-feed">{{ feed(pastor, '목자님 쇼츠', true) }}</div>
+</section>
+{% endif %}
+
 <section class="wrap sec">
-  <div class="sec-head"><h2>새로 올라온 영상</h2><span>세 채널의 새 영상이 이곳에 저절로 올라옵니다</span></div>
+  <div class="sec-head"><h2>새로 올라온 영상</h2><span>세 채널의 새 영상이 저절로 올라옵니다 · 옆으로 넘기면 다음 영상이 이어집니다</span></div>
   <div class="grid3">
   {% for ch in channels %}
     <div class="chcard">
-      {% if ch.video %}{{ video(ch.video) }}{% endif %}
+      {% if ch.videos %}{{ feed(ch.videos, ch.name) }}{% endif %}
       <div class="ch-meta"><span class="vlabel">{{ ch.tag }}</span><a class="ch-name" href="{{ ch.url }}" rel="noopener">{{ ch.name }} 채널 →</a></div>
     </div>
   {% endfor %}

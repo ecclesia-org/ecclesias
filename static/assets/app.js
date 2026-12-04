@@ -1,16 +1,77 @@
 // 새 예루살렘 선교회 — 영상 바로 재생, 자료실 거르기, 찾기
 (function () {
   // 영상 그림을 누르면 그 자리에서 재생
-  document.addEventListener('click', function (e) {
-    var b = e.target.closest('.vplay');
-    if (!b) return;
-    var id = b.getAttribute('data-yt');
+  function embed(b) {
+    var id = b.getAttribute('data-yt'), inFeed = !!b.closest('[data-feed]');
     var f = document.createElement('iframe');
-    f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0';
+    f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1' + (inFeed ? '&enablejsapi=1' : '');
     f.title = b.getAttribute('aria-label') || '영상';
     f.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture';
     f.allowFullscreen = true;
+    if (inFeed) {
+      f._btn = b;
+      f.addEventListener('load', function () {
+        try { f.contentWindow.postMessage(JSON.stringify({event: 'listening', id: id}), '*'); } catch (e) {}
+      });
+    }
     b.replaceWith(f);
+    return f;
+  }
+  // 넘기는 묶음 안에서 재생 중인 영상을 멈추고 다시 그림으로
+  function stopFeeds(scope) {
+    (scope || document).querySelectorAll('[data-feed] iframe').forEach(function (f) { if (f._btn) f.replaceWith(f._btn); });
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('.vplay');
+    if (!b) return;
+    var feed = b.closest('[data-feed]');
+    if (feed) { stopFeeds(); if (feed._activate) feed._activate(); }
+    embed(b);
+  });
+
+  // 옆으로 넘기면 다음 영상이 올라와 이어서 재생
+  document.querySelectorAll('[data-feed]').forEach(function (feed) {
+    var track = feed.querySelector('.vf-track'), slides = [].slice.call(track.children);
+    var count = feed.querySelector('.vf-count b'), prev = feed.querySelector('.vf-prev'), next = feed.querySelector('.vf-next');
+    var cur = 0, active = false, timer = null;
+    function idx() { return Math.round(track.scrollLeft / Math.max(1, track.clientWidth)); }
+    function go(i) {
+      i = Math.max(0, Math.min(slides.length - 1, i));
+      track.scrollTo({left: i * track.clientWidth, behavior: 'smooth'});
+    }
+    function update() {
+      var i = idx();
+      if (i === cur) return;
+      cur = i;
+      if (count) count.textContent = i + 1;
+      if (prev) prev.disabled = i === 0;
+      if (next) next.disabled = i === slides.length - 1;
+      stopFeeds(feed);
+      if (active) {
+        var b = slides[i].querySelector('.vplay');
+        if (b) { stopFeeds(); embed(b); }
+      }
+    }
+    track.addEventListener('scroll', function () { clearTimeout(timer); timer = setTimeout(update, 140); }, {passive: true});
+    ['pointerdown', 'touchstart', 'wheel', 'keydown'].forEach(function (ev) {
+      track.addEventListener(ev, function () { active = true; }, {passive: true});
+    });
+    if (prev) { prev.disabled = true; prev.addEventListener('click', function () { active = true; go(cur - 1); }); }
+    if (next) next.addEventListener('click', function () { active = true; go(cur + 1); });
+    feed._activate = function () { active = true; };
+    feed._next = function () { if (cur < slides.length - 1) go(cur + 1); };
+  });
+  // 영상이 끝나면 다음 영상으로
+  window.addEventListener('message', function (e) {
+    if (!/(^|\.)youtube(-nocookie)?\.com$/.test((e.origin || '').replace(/^https?:\/\//, ''))) return;
+    var d; try { d = typeof e.data === 'string' ? JSON.parse(e.data) : e.data; } catch (x) { return; }
+    if (!d) return;
+    var ended = (d.event === 'onStateChange' && d.info === 0) || (d.event === 'infoDelivery' && d.info && d.info.playerState === 0);
+    if (!ended) return;
+    var frames = document.querySelectorAll('[data-feed] iframe');
+    for (var i = 0; i < frames.length; i++) {
+      if (frames[i].contentWindow === e.source) { var feed = frames[i].closest('[data-feed]'); if (feed && feed._next) feed._next(); break; }
+    }
   });
 
   // 자료실 세부 칸 거르기

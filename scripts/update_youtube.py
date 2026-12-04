@@ -20,6 +20,7 @@ from sermon_parse import parse_title, is_sermon_title, BOOK_SLUG  # noqa: E402
 
 LATEST = ROOT / "content/data/latest.json"
 SERMONS = ROOT / "content/data/sermons.json"
+PASTOR = ROOT / "content/data/pastor_shorts.json"
 UA = {"User-Agent": "Mozilla/5.0 (ecclesias.org site updater)"}
 
 
@@ -68,6 +69,29 @@ def merge_sermons(videos):
     return added
 
 
+def is_pastor_short(v, extra):
+    t = v["title"]
+    return v["id"] in extra or ("#shorts" in t and "#요한복음" in t)
+
+
+def merge_pastor(videos):
+    """목자님 아바타 쇼츠를 모아 둡니다 (오래된 것도 지우지 않고 쌓음)."""
+    data = json.load(open(PASTOR, encoding="utf-8"))
+    extra = set(data.get("extra_ids", []))
+    have = {v["id"] for v in data["videos"]}
+    added = 0
+    for v in videos:
+        if v["id"] in have or not is_pastor_short(v, extra):
+            continue
+        data["videos"].append({"id": v["id"], "title": v["title"], "published": v["published"]})
+        have.add(v["id"])
+        added += 1
+    if added:
+        data["videos"].sort(key=lambda v: v["published"], reverse=True)
+        json.dump(data, open(PASTOR, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return added
+
+
 def main():
     latest = json.load(open(LATEST, encoding="utf-8"))
     if "--offline" not in sys.argv:
@@ -82,7 +106,8 @@ def main():
         latest["updated"] = date.today().isoformat()
         json.dump(latest, open(LATEST, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     added = merge_sermons(latest["channels"]["sermon"]["videos"])
-    print(f"최근 영상 정리 완료, 새 영해설교 {added}편 추가")
+    padded = merge_pastor(latest["channels"]["sermon"]["videos"])
+    print(f"최근 영상 정리 완료, 새 영해설교 {added}편, 목자님 쇼츠 {padded}편 추가")
 
 
 if __name__ == "__main__":

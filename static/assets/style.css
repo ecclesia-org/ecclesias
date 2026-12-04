@@ -303,3 +303,23 @@ html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-r
 .press blockquote p:last-of-type{margin-bottom:0}
 .press .toc-list{margin:0;padding-left:1.1em}
 .press .toc-list li{margin:0 0 .8em;line-height:1.8}
+/* 옆으로 넘기는 영상 묶음 (첫 화면) */
+.vfeed{display:flex;flex-direction:column;gap:10px;min-width:0}
+.vf-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;overscroll-behavior-x:contain;outline:none}
+.vf-track::-webkit-scrollbar{display:none}
+.vf-slide{flex:0 0 100%;min-width:0;scroll-snap-align:center;scroll-snap-stop:always;display:flex;flex-direction:column;gap:10px}
+.vf-frame{position:relative;width:100%;aspect-ratio:16/9;background:var(--navy);border-radius:8px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.vfeed-tall .vf-frame{aspect-ratio:9/16;width:min(100%,calc(70vh * 9 / 16));margin:0 auto}
+.vf-frame .vplay{height:100%;aspect-ratio:auto;border-radius:0}
+.vfeed-tall .vf-frame:not(.is-short) .vplay{height:auto;aspect-ratio:16/9}
+.vf-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vfeed-tall .vf-slide .vtitle{width:min(100%,calc(70vh * 9 / 16));margin:0 auto}
+.vf-nav{display:flex;align-items:center;justify-content:center;gap:16px}
+.vf-btn{width:42px;height:42px;border-radius:50%;border:1px solid var(--line2);background:#fff;color:var(--navy);font-size:26px;line-height:1;padding:0 0 3px;cursor:pointer}
+.vf-btn:hover:not(:disabled){background:var(--gold);border-color:var(--gold)}
+.vf-btn:disabled{opacity:.35;cursor:default}
+.vf-count{font-size:14px;color:var(--mute);min-width:60px;text-align:center}
+.vf-count b{color:var(--navy)}
+.pastor-feed{max-width:440px;margin:0 auto}
+.pastor-feed .vfeed-tall .vf-frame,.pastor-feed .vfeed-tall .vf-slide .vtitle{width:min(100%,calc(78vh * 9 / 16))}
+.pastor-feed .vtitle{font-size:17px;font-weight:700;text-align:center}

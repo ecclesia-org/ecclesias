@@ -26,3 +26,31 @@
   <span class="cover-m">{{ v.date }} · 보도자료 보기 →</span>
 </a>
 {%- endmacro %}
+
+
+{# 옆으로 넘기는 영상 묶음 — 넘기면 다음 영상이 이어서 재생됩니다 #}
+{% macro feed(videos, name='', tall=false) -%}
+{%- set ns = namespace(s=tall) -%}{%- for v in videos %}{% if '#short' in v.title %}{% set ns.s = true %}{% endif %}{% endfor -%}
+<div class="vfeed{% if ns.s %} vfeed-tall{% endif %}" data-feed>
+  <div class="vf-track" tabindex="0" aria-label="{{ name }} 영상 — 옆으로 넘기면 다음 영상">
+  {%- for v in videos %}
+    <div class="vf-slide" data-i="{{ loop.index0 }}">
+      <div class="vf-frame{% if '#short' in v.title %} is-short{% endif %}">
+        <button type="button" class="vplay" data-yt="{{ v.id }}" aria-label="영상 재생: {{ v.title|notags }}">
+          <img src="https://i.ytimg.com/vi/{{ v.id }}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+          <span class="vplay-ico" aria-hidden="true"><svg width="52" height="52" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="rgba(28,37,56,.78)"/><path d="M20 15l13 9-13 9z" fill="#fff"/></svg></span>
+        </button>
+      </div>
+      <a class="vtitle" href="https://www.youtube.com/watch?v={{ v.id }}" rel="noopener">{{ v.title|notags }}</a>
+    </div>
+  {%- endfor %}
+  </div>
+  {%- if videos|length > 1 %}
+  <div class="vf-nav">
+    <button type="button" class="vf-btn vf-prev" aria-label="이전 영상">‹</button>
+    <span class="vf-count"><b>1</b> / {{ videos|length }}</span>
+    <button type="button" class="vf-btn vf-next" aria-label="다음 영상">›</button>
+  </div>
+  {%- endif %}
+</div>
+{%- endmacro %}

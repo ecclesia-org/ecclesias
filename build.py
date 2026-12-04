@@ -29,6 +29,7 @@ site = yaml.safe_load(open(ROOT / "content/data/site.yaml", encoding="utf-8"))
 books = yaml.safe_load(open(ROOT / "content/data/books.yaml", encoding="utf-8"))
 sermons = json.load(open(ROOT / "content/data/sermons.json", encoding="utf-8"))["sermons"]
 latest = json.load(open(ROOT / "content/data/latest.json", encoding="utf-8"))
+pastor = json.load(open(ROOT / "content/data/pastor_shorts.json", encoding="utf-8"))["videos"]
 words_data = json.load(open(ROOT / "content/data/words.json", encoding="utf-8")) if (ROOT / "content/data/words.json").exists() else {"words": []}
 
 env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape(["html"]))
@@ -115,7 +116,7 @@ published = [v for v in books["volumes"] if v.get("published")]
 
 common = dict(site=site, cats=site["categories"], year=date.today().year,
               total_posts=len(posts), total_sermons=len(sermons), book_list=book_list,
-              published=published, strip=strip, channels=home_channels)
+              published=published, strip=strip, channels=home_channels, pastor=pastor)
 
 
 def render(tpl, path, **kw):
