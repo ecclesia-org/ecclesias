@@ -298,3 +298,8 @@ h1,h2,h3{font-family:var(--serif);line-height:1.35;margin:0}
 
 /* 글자 선명하게 */
 html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+.press p{margin:0 0 .9em;line-height:1.85}
+.press .press-head{font-weight:700;color:var(--navy,#1b2a4a);font-family:var(--serif)}
+.press blockquote p:last-of-type{margin-bottom:0}
+.press .toc-list{margin:0;padding-left:1.1em}
+.press .toc-list li{margin:0 0 .8em;line-height:1.8}
