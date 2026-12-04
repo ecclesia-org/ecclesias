@@ -29,7 +29,14 @@ site = yaml.safe_load(open(ROOT / "content/data/site.yaml", encoding="utf-8"))
 books = yaml.safe_load(open(ROOT / "content/data/books.yaml", encoding="utf-8"))
 sermons = json.load(open(ROOT / "content/data/sermons.json", encoding="utf-8"))["sermons"]
 latest = json.load(open(ROOT / "content/data/latest.json", encoding="utf-8"))
-pastor = json.load(open(ROOT / "content/data/pastor_shorts.json", encoding="utf-8"))["videos"]
+_pdata = json.load(open(ROOT / "content/data/pastor_shorts.json", encoding="utf-8"))
+pastor = _pdata["videos"]
+# 「새로 올라온 영상」에서 뺄 것: 목자님 아바타 쇼츠(선교회 TV·교회비의판 모두)와 1시간 영해설교
+_hide = set(_pdata.get("hide_ids", [])) | set(_pdata.get("extra_ids", [])) | {v["id"] for v in pastor}
+
+
+def _is_avatar(v):
+    return "#shorts" in v["title"] and re.search(r"#(마태|마가|누가|요한)복음", v["title"]) is not None
 words_data = json.load(open(ROOT / "content/data/words.json", encoding="utf-8")) if (ROOT / "content/data/words.json").exists() else {"words": []}
 
 env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape(["html"]))
@@ -102,7 +109,10 @@ for s in sermons:
 home_channels = []
 for key in ("sermon", "ko", "en"):
     ch = dict(site["channels"][key])
-    vids = latest["channels"].get(key, {}).get("videos", [])
+    vids = [v for v in latest["channels"].get(key, {}).get("videos", [])
+            if v["id"] not in _hide and not _is_avatar(v)]
+    if key == "sermon":  # 1시간 영해설교는 「영해설교」 메뉴에 따로 있으므로 쇼츠만
+        vids = [v for v in vids if "#shorts" in v["title"].lower()]
     ch["video"] = vids[0] if vids else None
     ch["videos"] = vids
     home_channels.append(ch)
