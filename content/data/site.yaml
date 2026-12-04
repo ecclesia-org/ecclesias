@@ -10,7 +10,7 @@ worship:
   - 주일예배 11:00–12:00
   - 수요 성경공부 11:00–12:00
 # 방문 통계(GoatCounter) 이름 — 비어 있으면 통계를 붙이지 않습니다. 보는 곳: https://<이름>.goatcounter.com
-goatcounter: ""
+goatcounter: "ecclesias"
 donation: 신한은행 110-308-449574 라정채
 channels:
   sermon:
