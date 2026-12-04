@@ -40,6 +40,7 @@ def _is_avatar(v):
 words_data = json.load(open(ROOT / "content/data/words.json", encoding="utf-8")) if (ROOT / "content/data/words.json").exists() else {"words": []}
 
 env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape(["html"]))
+env.policies["json.dumps_kwargs"] = {"ensure_ascii": False, "sort_keys": False}
 env.filters["num"] = lambda n: f"{n:,}"
 # 영상 제목 끝의 #해시태그는 화면에서 뺍니다
 env.filters["notags"] = lambda t: re.sub(r"\s*#\S+", "", t or "").strip() or t
@@ -137,12 +138,84 @@ def render(tpl, path, **kw):
     out.write_text(env.get_template(tpl).render(**common, page_path=path, **kw), encoding="utf-8")
 
 
+# ── AI·검색엔진용 정보표(JSON-LD) ──────────────────
+ORG = {"@type": "Organization", "@id": f"{site['domain']}/#org", "name": site["name"],
+       "alternateName": [site.get("name_en", ""), "Arcana Ecclesia"], "url": site["domain"] + "/",
+       "logo": f"{site['domain']}/assets/icons/apple-touch-icon.png", "email": site.get("email", ""),
+       "sameAs": [c["url"] for c in site["channels"].values()]}
+AUTHOR = {"@type": "Person", "@id": f"{site['domain']}/#ra", "name": "라정채", "alternateName": "Ra Jeong-chae",
+          "jobTitle": "새 예루살렘 선교회 목자", "worksFor": {"@id": f"{site['domain']}/#org"},
+          "url": f"{site['domain']}/about/"}
+DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+
+def ld(*items):
+    return {"@context": "https://schema.org", "@graph": list(items)}
+
+
+def ld_post(p, cat):
+    url = site["domain"] + p["url"]
+    a = {"@type": "Article", "@id": url + "#article", "headline": p["title"][:110], "url": url,
+         "mainEntityOfPage": url, "inLanguage": "en" if "English" in (p.get("sub") or "") else "ko", "description": p["excerpt"],
+         "articleSection": " · ".join(x for x in [cat["name"] if cat else "", p.get("sub") or ""] if x),
+         "publisher": {"@id": f"{site['domain']}/#org"},
+         "isPartOf": {"@type": "WebSite", "name": site["name"], "url": site["domain"] + "/"}}
+    a["author"] = {"@id": f"{site['domain']}/#org"} if p["category"] == "swedenborg-works" else {"@id": f"{site['domain']}/#ra"}
+    if DATE_RE.match(p["date"]):
+        a["datePublished"] = p["date"]
+    if p.get("scripture"):
+        a["about"] = f"{p['scripture']}장"
+    if p.get("youtube"):
+        a["image"] = f"https://i.ytimg.com/vi/{p['youtube']}/hqdefault.jpg"
+        v = {"@type": "VideoObject", "name": p["title"], "description": p["excerpt"] or p["title"],
+             "thumbnailUrl": a["image"], "embedUrl": f"https://www.youtube.com/embed/{p['youtube']}",
+             "url": f"https://www.youtube.com/watch?v={p['youtube']}"}
+        if DATE_RE.match(p["date"]):
+            v["uploadDate"] = p["date"]
+        a["video"] = v
+    else:
+        a["image"] = f"{site['domain']}/assets/og-main.jpg"
+    return ld(a, ORG, AUTHOR)
+
+
+def ld_word(w):
+    url = site["domain"] + w["url"]
+    return ld({"@type": "DefinedTerm", "@id": url, "name": w["word"], "url": url, "description": w["summary"],
+               "inLanguage": "ko",
+               "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "표징어 사전 — 『교회비의』 영적인 뜻 풀이",
+                                    "url": f"{site['domain']}/words/"}})
+
+
+def ld_book(v):
+    url = f"{site['domain']}/books/vol-{v['vol']}/"
+    b = {"@type": "Book", "@id": url, "name": f"교회비의(敎會秘義) Arcana Ecclesia 제{v['vol']}권 — {v.get('range', '')}".strip(" —"),
+         "url": url, "inLanguage": "ko", "author": {"@id": f"{site['domain']}/#ra"},
+         "publisher": {"@type": "Organization", "name": "아르카나 엑클레시아"},
+         "isPartOf": {"@type": "BookSeries", "name": "교회비의(敎會秘義) Arcana Ecclesia — 사복음서 영적 해설서"},
+         "genre": "성경 영적 해설"}
+    if v.get("cover"):
+        b["image"] = site["domain"] + v["cover"]
+    m = re.match(r"[\d-]{13,17}", str(v.get("isbn", "")))
+    if m:
+        b["isbn"] = m.group(0)
+    return ld(b, AUTHOR, ORG)
+
+
+def ld_home():
+    return ld({"@type": "WebSite", "@id": f"{site['domain']}/#site", "name": site["name"],
+               "alternateName": site.get("name_en", ""), "url": site["domain"] + "/", "inLanguage": "ko",
+               "description": "스베덴보리의 영적 해설에 기초한 성경 영해 — 영해설교, 사복음서 영해해설서 『교회비의』, 말씀 자료실, 표징어 사전",
+               "publisher": {"@id": f"{site['domain']}/#org"},
+               "potentialAction": {"@type": "SearchAction", "target": f"{site['domain']}/search/?q={{search_term_string}}",
+                                   "query-input": "required name=search_term_string"}}, ORG, AUTHOR)
+
+
 def main():
     if OUT.exists():
         shutil.rmtree(OUT)
     shutil.copytree(ROOT / "static", OUT)
 
-    render("index.html", "/")
+    render("index.html", "/", jsonld=ld_home())
     # 공유용 영상 쪽 (/v/영상ID/) — 목자님 쇼츠와 세 채널 최근 영상
     seen = set()
     for v in pastor + [x for ch in home_channels for x in ch["videos"]]:
@@ -156,7 +229,7 @@ def main():
     render("books.html", "/books/", intro_post=next((p for p in posts if "공개 게시용 소개문" in p["title"]), None))
     for v in published:
         related = [p for p in posts if re.search(rf"제\s*{v["vol"]}\s*권|{v["vol"]}권", p["title"]) and p["category"] in ("news", "arcana")]
-        render("book.html", f"/books/vol-{v["vol"]}/", vol=v, related=related)
+        render("book.html", f"/books/vol-{v["vol"]}/", vol=v, related=related, jsonld=ld_book(v))
     # ── 표징어 사전 ──
     CHO = "ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ"
     MERGE = {"ㄲ": "ㄱ", "ㄸ": "ㄷ", "ㅃ": "ㅂ", "ㅆ": "ㅅ", "ㅉ": "ㅈ"}
@@ -185,7 +258,7 @@ def main():
             if p["category"] == "arcana" and p["id"].startswith("arcana-"):
                 p["body"] = pat.sub(lambda m: f'“<a class="wd-link" href="{wurl[m.group(1)]}">{m.group(1)}</a>', p["body"])
     for i, w in enumerate(words):
-        render("word.html", w["url"], w=w, prev=words[i - 1] if i else None, next=words[i + 1] if i + 1 < len(words) else None)
+        render("word.html", w["url"], w=w, jsonld=ld_word(w), prev=words[i - 1] if i else None, next=words[i + 1] if i + 1 < len(words) else None)
     inis = [c for c in "ㄱㄴㄷㄹㅁㅂㅅㅇㅈㅊㅋㅌㅍㅎ" if any(w["ini"] == c for w in words)]
     render("words.html", "/words/", words=words, inis=inis, source=words_data.get("source", ""))
     render("library_index.html", "/library/")
@@ -194,7 +267,7 @@ def main():
     for i, p in enumerate(posts):
         same = [q for q in posts if q["category"] == p["category"] and q.get("sub") == p.get("sub")]
         k = same.index(p)
-        render("post.html", p["url"], post=p, cat=cats.get(p["category"]),
+        render("post.html", p["url"], post=p, cat=cats.get(p["category"]), jsonld=ld_post(p, cats.get(p["category"])),
                newer=same[k - 1] if k > 0 else None, older=same[k + 1] if k + 1 < len(same) else None)
     render("swedenborg.html", "/swedenborg/",
            items=[p for p in posts if p.get("sub") == "스베덴보리 생애와 신학사상"])
@@ -215,14 +288,36 @@ def main():
     # 옛 주소 → 새 주소 (404 화면에서 사용)
     (OUT / "redirects.json").write_text(json.dumps({"posts": [p["id"] for p in posts]}, separators=(",", ":")), encoding="utf-8")
 
-    urls = ["/", "/sermons/", "/books/", "/library/", "/swedenborg/", "/about/", "/en/"]
-    urls += [b["url"] for b in book_list] + [c["url"] for c in site["categories"]]
-    urls += [f"/books/vol-{v["vol"]}/" for v in published] + [p["url"] for p in posts] + ["/words/"] + [w["url"] for w in words]
+    newest = max((p["date"] for p in posts if DATE_RE.match(p["date"])), default="")
+    today = latest.get("updated", "") if DATE_RE.match(str(latest.get("updated", ""))) else newest
+    def cat_last(c):
+        return max((p["date"] for p in c["posts"] if DATE_RE.match(p["date"])), default="")
+    urls = [("/", today), ("/sermons/", ""), ("/books/", ""), ("/library/", newest), ("/swedenborg/", ""), ("/about/", ""), ("/en/", "")]
+    urls += [(b["url"], "") for b in book_list] + [(c["url"], cat_last(c)) for c in site["categories"]]
+    urls += [(f"/books/vol-{v["vol"]}/", "") for v in published]
+    urls += [(p["url"], p["date"] if DATE_RE.match(p["date"]) else "") for p in posts]
+    urls += [("/words/", "")] + [(w["url"], "") for w in words]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    sm += [f"<url><loc>{site['domain']}{u}</loc></url>" for u in urls]
+    sm += [f"<url><loc>{site['domain']}{u}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>" for u, d in urls]
     sm.append("</urlset>")
     (OUT / "sitemap.xml").write_text("\n".join(sm), encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {site['domain']}/sitemap.xml\n", encoding="utf-8")
+    # AI 안내 파일 (llms.txt) — 홈페이지가 무엇을 담고 있는지 AI에게 짧게 알려 줍니다
+    d = site["domain"]
+    llms = [f"# {site['name']} ({site.get('name_en', '')})", "",
+            "> 스베덴보리(Emanuel Swedenborg)의 영적 해설에 기초해 성경의 속뜻(영적인 뜻)을 풀이하는 한국어 사이트입니다. "
+            "라정채 목자의 영해설교 영상, 사복음서 영적 해설서 『교회비의(敎會秘義) Arcana Ecclesia』(전 20권, 아르카나 엑클레시아 출판), "
+            "성경 낱말의 영적인 뜻을 모은 표징어 사전을 담고 있습니다.", "",
+            "## 주요 자료",
+            f"- [표징어 사전]({d}/words/): 성경 낱말(표징어)의 영적인 뜻 풀이 {len(words)}개 — 최고의 뜻·속뜻·반대의 뜻",
+            f"- [영해설교]({d}/sermons/): 창세기·출애굽기·사복음서·계시록 등 1시간 영해설교 {len(sermons)}편",
+            f"- [교회비의]({d}/books/): 사복음서 영적 해설서 — 출간된 권 소개",
+            f"- [말씀 자료실]({d}/library/): 교회비의 맛보기, 영상 대본, 쉽게 풀어 읽는 말씀, 스베덴보리 저작 발췌 (글 {len(posts)}편)",
+            f"- [스베덴보리]({d}/swedenborg/): 스베덴보리의 생애와 신학사상",
+            f"- [선교회 소개]({d}/about/)", f"- [English]({d}/en/)", "",
+            "## 분류별 목록"] + [f"- [{c['name']}]({d}{c['url']}): {len(c['posts'])}편" for c in site["categories"]] + [
+            "", "## Optional", f"- [사이트맵]({d}/sitemap.xml)"]
+    (OUT / "llms.txt").write_text("\n".join(llms) + "\n", encoding="utf-8")
     (OUT / "CNAME").write_text(site["domain"].replace("https://", "") + "\n", encoding="utf-8")
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
     if BASE:
