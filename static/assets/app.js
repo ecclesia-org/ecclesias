@@ -70,7 +70,7 @@
     feed._activate = function () { active = true; };
     feed._next = function () { if (cur < slides.length - 1) go(cur + 1); };
   });
-  // 은혜받았어요(좋아요) · 공유하기 — 한 기기에서 한 번만 기록
+  // 아멘(좋아요) · 공유하기 — 한 기기에서 한 번만 기록
   function liked(id) { try { return localStorage.getItem('amen-' + id) === '1'; } catch (e) { return false; } }
   document.querySelectorAll('.vf-like').forEach(function (b) {
     var id = b.parentNode.getAttribute('data-id');
@@ -84,7 +84,7 @@
       if (liked(id)) return;
       try { localStorage.setItem('amen-' + id, '1'); } catch (x) {}
       b.classList.add('on'); b.setAttribute('aria-pressed', 'true');
-      track('은혜받았어요/' + id, '은혜받았어요: ' + t);
+      track('아멘/' + id, '아멘: ' + t);
     } else {
       track('공유/' + id, '공유: ' + t);
       if (window.__openShare) window.__openShare(location.origin + '/v/' + id + '/', t + ' · 새 예루살렘 선교회');
