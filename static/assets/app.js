@@ -1,5 +1,13 @@
 // 새 예루살렘 선교회 — 영상 바로 재생, 자료실 거르기, 찾기
 (function () {
+  // 방문 통계(GoatCounter) 기록 — 숫자는 화면에 보이지 않고 통계 화면에서만 봅니다
+  function track(path, title) {
+    var go = function () { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({path: path, title: title || path, event: true}); };
+    if (window.goatcounter && window.goatcounter.count) go(); else setTimeout(go, 2500);
+  }
+  window.__track = track;
+  function vtitle(b) { var a = b.closest('.vf-slide'), t = a && a.querySelector('.vf-acts'); return t ? t.getAttribute('data-title') : (b.getAttribute('aria-label') || '').replace(/^영상 재생: /, ''); }
+
   // 영상 그림을 누르면 그 자리에서 재생
   function embed(b) {
     var id = b.getAttribute('data-yt'), inFeed = !!b.closest('[data-feed]');
@@ -15,6 +23,7 @@
       });
     }
     b.replaceWith(f);
+    track('재생/' + id, '재생: ' + vtitle(b));
     return f;
   }
   // 넘기는 묶음 안에서 재생 중인 영상을 멈추고 다시 그림으로
@@ -61,6 +70,27 @@
     feed._activate = function () { active = true; };
     feed._next = function () { if (cur < slides.length - 1) go(cur + 1); };
   });
+  // 은혜받았어요(좋아요) · 공유하기 — 한 기기에서 한 번만 기록
+  function liked(id) { try { return localStorage.getItem('amen-' + id) === '1'; } catch (e) { return false; } }
+  document.querySelectorAll('.vf-like').forEach(function (b) {
+    var id = b.parentNode.getAttribute('data-id');
+    if (liked(id)) { b.classList.add('on'); b.setAttribute('aria-pressed', 'true'); }
+  });
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('.vf-act');
+    if (!b) return;
+    var box = b.parentNode, id = box.getAttribute('data-id'), t = box.getAttribute('data-title');
+    if (b.classList.contains('vf-like')) {
+      if (liked(id)) return;
+      try { localStorage.setItem('amen-' + id, '1'); } catch (x) {}
+      b.classList.add('on'); b.setAttribute('aria-pressed', 'true');
+      track('은혜받았어요/' + id, '은혜받았어요: ' + t);
+    } else {
+      track('공유/' + id, '공유: ' + t);
+      if (window.__openShare) window.__openShare(location.origin + '/v/' + id + '/', t + ' · 새 예루살렘 선교회');
+    }
+  });
+
   // 영상이 끝나면 다음 영상으로
   window.addEventListener('message', function (e) {
     if (!/(^|\.)youtube(-nocookie)?\.com$/.test((e.origin || '').replace(/^https?:\/\//, ''))) return;
@@ -212,8 +242,9 @@
   if (!btn || !panel) return;
   var touch = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
   function say(msg) { if (!toast) return; toast.textContent = msg; toast.hidden = false; clearTimeout(say.t); say.t = setTimeout(function () { toast.hidden = true; }, 3200); }
-  function url() { var c = document.querySelector('link[rel="canonical"]'); return c ? c.href : location.href.split('#')[0]; }
-  function title() { var m = document.querySelector('meta[property="og:title"]'); return m ? m.content : document.title; }
+  var target = null;  // 영상 공유 단추로 열면 그 영상 주소를 공유
+  function url() { if (target) return target.u; var c = document.querySelector('link[rel="canonical"]'); return c ? c.href : location.href.split('#')[0]; }
+  function title() { if (target) return target.t; var m = document.querySelector('meta[property="og:title"]'); return m ? m.content : document.title; }
   function copy(msg) {
     var u = url();
     function ok() { say(msg || '주소가 복사되었습니다. 원하는 곳에 붙여 넣으세요.'); }
@@ -226,9 +257,10 @@
     copy(fallbackMsg);
   }
   function open_(u) { window.open(u, '_blank', 'noopener,width=620,height=640'); }
-  function show() { panel.querySelector('.share-url').textContent = url(); panel.hidden = false; panel.querySelector('.sh').focus(); }
-  function hide() { panel.hidden = true; btn.focus(); }
-  btn.addEventListener('click', show);
+  function show() { panel.querySelector('.share-h, #share-h').textContent = target ? '이 영상 공유하기' : '이 페이지 공유하기'; panel.querySelector('.share-url').textContent = url(); panel.hidden = false; panel.querySelector('.sh').focus(); }
+  function hide() { panel.hidden = true; target = null; btn.focus(); }
+  btn.addEventListener('click', function () { target = null; show(); });
+  window.__openShare = function (u, t) { target = {u: u, t: t}; show(); };
   panel.addEventListener('click', function (e) { if (e.target === panel || e.target.closest('.share-x')) hide(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !panel.hidden) hide(); });
   panel.querySelectorAll('.sh').forEach(function (b) {

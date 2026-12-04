@@ -16,6 +16,7 @@
     myboard5:'matthew', myboard6:'mark', myboard7:'luke', myboard8:'john', myboard9:'doctrine'};
   var pages = {page1:'/about/#mission', page2:'/about/#faith', page3:'/about/#commandments', page4:'/about/#worship'};
   var to = null;
+  if ((m = p.match(/^\/v\/([\w-]{11})\/?$/))) { location.replace('https://www.youtube.com/shorts/' + m[1]); return; }
   if ((m = s.match(/[?&]idx=(\d+)/))) idx = m[1];
   if ((m = p.match(/^\/bbs\/(\w+)\/(\d+)/))) idx = m[2];
   if (idx) to = '/posts/' + idx + '/';

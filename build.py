@@ -133,6 +133,13 @@ def main():
     shutil.copytree(ROOT / "static", OUT)
 
     render("index.html", "/")
+    # 공유용 영상 쪽 (/v/영상ID/) — 목자님 쇼츠와 세 채널 최근 영상
+    seen = set()
+    for v in pastor + [x for ch in home_channels for x in ch["videos"]]:
+        if v["id"] in seen:
+            continue
+        seen.add(v["id"])
+        render("video_page.html", f"/v/{v['id']}/", v=v)
     render("sermons_index.html", "/sermons/")
     for b in book_list:
         render("sermons_book.html", b["url"], book=b)

@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% from "_macros.html" import feed %}
+{% block title %}{{ v.title|notags }} · {{ site.name }}{% endblock %}
+{% block description %}{{ v.title|notags }} — 라정채 목자 · 새 예루살렘 선교회. 말씀의 속뜻을 짧은 영상으로 만나 보십시오.{% endblock %}
+{% block ogimage %}https://i.ytimg.com/vi/{{ v.id }}/hqdefault.jpg{% endblock %}
+{% block main %}
+<section class="wrap sec vpage">
+  <div class="pastor-feed">{{ feed([v], v.title|notags, true) }}</div>
+  <div class="btns vpage-btns">
+    <a class="btn btn-navy" href="/#pastor">목자님 쇼츠 더 보기</a>
+    <a class="btn btn-line-dark" href="/">홈페이지 처음 화면</a>
+  </div>
+</section>
+{% endblock %}

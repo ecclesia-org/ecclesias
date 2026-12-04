@@ -42,6 +42,10 @@
         </button>
       </div>
       <a class="vtitle" href="https://www.youtube.com/watch?v={{ v.id }}" rel="noopener">{{ v.title|notags }}</a>
+      <div class="vf-acts" data-id="{{ v.id }}" data-title="{{ v.title|notags }}">
+        <button type="button" class="vf-act vf-like" aria-pressed="false"><span aria-hidden="true">🙏</span> <span class="lbl">은혜받았어요</span></button>
+        <button type="button" class="vf-act vf-share"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg> <span>공유하기</span></button>
+      </div>
     </div>
   {%- endfor %}
   </div>

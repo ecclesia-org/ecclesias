@@ -323,3 +323,10 @@ html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-r
 .pastor-feed{max-width:440px;margin:0 auto}
 .pastor-feed .vfeed-tall .vf-frame,.pastor-feed .vfeed-tall .vf-slide .vtitle{width:min(100%,calc(78vh * 9 / 16))}
 .pastor-feed .vtitle{font-size:17px;font-weight:700;text-align:center}
+.vf-acts{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.vf-act{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;border:1px solid var(--line2);background:#fff;color:var(--ink);font:inherit;font-size:14px;font-weight:500;cursor:pointer}
+.vf-act:hover{border-color:var(--gold);color:var(--gold-ink)}
+.vf-like.on{background:var(--gold);border-color:var(--gold);color:var(--navy);cursor:default}
+.vf-like.on .lbl::after{content:" ✓"}
+.btn-line-dark{border-color:var(--line2);color:var(--navy)}.btn-line-dark:hover{border-color:var(--navy)}
+.vpage-btns{justify-content:center;margin-top:24px}
