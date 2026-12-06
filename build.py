@@ -106,6 +106,62 @@ for name, slug, _ in BOOKS:
 for s in sermons:
     s["label"] = (f"{s['chapter']}장 {s['verses']}절" if s["verses"] else f"{s['chapter']}장") if s["chapter"] and s["book"] not in ("십계명", "주기도문") else ""
 
+# ── 설교 MP3 (인터넷 아카이브에 보관, content/data/sermon_mp3.json) ──
+from urllib.parse import quote as _q
+_mp3p = ROOT / "content/data/sermon_mp3.json"
+mp3data = json.load(open(_mp3p, encoding="utf-8")) if _mp3p.exists() else {"items": []}
+
+def _vnorm(v):
+    return re.sub(r"\s+", "", str(v or "")).replace("~", "-")
+
+def mp3_parse(name):
+    """파일 이름에서 장·절을 읽습니다. 예) 마가복음영해설교13장24-27.mp3, 십계명영해설교 특강.3.mp3"""
+    stem = re.sub(r"\.mp3$", "", name, flags=re.I)
+    m = re.search(r"(\d+)\s*장\s*([\d]+(?:\s*[-~]\s*\d+)?)?", stem)
+    if m:
+        return int(m.group(1)), _vnorm(m.group(2) or "")
+    m = re.search(r"\.(\d+)$", stem)
+    if m:
+        return int(m.group(1)), ""
+    return None, ""
+
+mp3_by_book = {}
+for it in mp3data.get("items", []):
+    if it.get("status") != "done":      # 올리기가 끝나 확인된 것만 홈페이지에 보입니다
+        continue
+    for f in it.get("files", []):
+        ch, vs = mp3_parse(f)
+        mp3_by_book.setdefault(it["book"], []).append({
+            "name": f, "chapter": ch, "verses": vs,
+            "url": f"https://archive.org/download/{it['identifier']}/{_q(f)}",
+            "item": f"https://archive.org/details/{it['identifier']}"})
+_mp3_index = {(b, f["chapter"], f["verses"]): f for b, fs in mp3_by_book.items() for f in fs}
+for s in sermons:
+    f = _mp3_index.get((s["book"], s["chapter"], _vnorm(s["verses"])))
+    if f:
+        s["mp3"] = f["url"]
+
+mp3_books = []
+for name, slug, _ in BOOKS:
+    fs = mp3_by_book.get(name)
+    if not fs:
+        continue
+    fs.sort(key=lambda f: (f["chapter"] is None, f["chapter"] or 0, verse_start(f["verses"]), f["name"]))
+    chaptered = name not in ("십계명", "주기도문", "새 교회 교리해설")
+    groups = []
+    for f in fs:
+        if chaptered and f["chapter"]:
+            f["label"] = f"{name} {f['chapter']}장" + (f" {f['verses']}절" if f["verses"] else "")
+        else:
+            f["label"] = f"{name} 영해설교 {f['chapter']}" if f["chapter"] else re.sub(r"\.mp3$", "", f["name"])
+        key = f["chapter"] if chaptered else None
+        if not groups or groups[-1]["chapter"] != key:
+            groups.append({"chapter": key, "files": []})
+        groups[-1]["files"].append(f)
+    mp3_books.append({"name": name, "slug": slug, "count": len(fs), "groups": groups,
+                      "chaptered": chaptered, "url": f"/mp3/{slug}/", "item": fs[0]["item"]})
+total_mp3 = sum(b["count"] for b in mp3_books)
+
 # ── 최신 영상 ───────────────────────────────────────
 home_channels = []
 for key in ("sermon", "ko", "en"):
@@ -127,7 +183,8 @@ published = [v for v in books["volumes"] if v.get("published")]
 
 common = dict(site=site, cats=site["categories"], year=date.today().year,
               total_posts=len(posts), total_sermons=len(sermons), book_list=book_list,
-              published=published, strip=strip, channels=home_channels, pastor=pastor)
+              published=published, strip=strip, channels=home_channels, pastor=pastor,
+              mp3_books=mp3_books, total_mp3=total_mp3)
 
 
 def render(tpl, path, **kw):
@@ -224,6 +281,9 @@ def main():
         seen.add(v["id"])
         render("video_page.html", f"/v/{v['id']}/", v=v)
     render("sermons_index.html", "/sermons/")
+    render("mp3_index.html", "/mp3/")
+    for b in mp3_books:
+        render("mp3_book.html", b["url"], book=b)
     for b in book_list:
         render("sermons_book.html", b["url"], book=b)
     render("books.html", "/books/", intro_post=next((p for p in posts if "공개 게시용 소개문" in p["title"]), None))
@@ -292,7 +352,7 @@ def main():
     today = latest.get("updated", "") if DATE_RE.match(str(latest.get("updated", ""))) else newest
     def cat_last(c):
         return max((p["date"] for p in c["posts"] if DATE_RE.match(p["date"])), default="")
-    urls = [("/", today), ("/sermons/", ""), ("/books/", ""), ("/library/", newest), ("/swedenborg/", ""), ("/about/", ""), ("/en/", "")]
+    urls = [("/", today), ("/sermons/", ""), ("/mp3/", ""), ("/books/", ""), ("/library/", newest), ("/swedenborg/", ""), ("/about/", ""), ("/en/", "")]
     urls += [(b["url"], "") for b in book_list] + [(c["url"], cat_last(c)) for c in site["categories"]]
     urls += [(f"/books/vol-{v["vol"]}/", "") for v in published]
     urls += [(p["url"], p["date"] if DATE_RE.match(p["date"]) else "") for p in posts]

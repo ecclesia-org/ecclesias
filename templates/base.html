@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=16">
+<link rel="stylesheet" href="/assets/style.css?v=17">
 </head>
 <body>
 <a class="skip" href="#main">본문으로 바로 가기</a>
@@ -47,6 +47,7 @@
       <nav aria-label="주 메뉴" id="mainnav">
         <a href="/about/"{% if page_path.startswith('/about') %} aria-current="page"{% endif %}>선교회 소개</a>
         <a href="/sermons/"{% if page_path.startswith('/sermons') %} aria-current="page"{% endif %}>영해설교</a>
+        <a href="/mp3/"{% if page_path.startswith('/mp3') %} aria-current="page"{% endif %}>설교 MP3</a>
         <a href="/books/"{% if page_path.startswith('/books') %} aria-current="page"{% endif %}>교회비의</a>
         <a href="/words/"{% if page_path.startswith('/words') %} aria-current="page"{% endif %}>표징어 사전</a>
         <a href="/swedenborg/"{% if page_path.startswith('/swedenborg') %} aria-current="page"{% endif %}>스베덴보리</a>

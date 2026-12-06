@@ -7,6 +7,7 @@
   <div class="vmeta">
     {% if label %}<span class="vlabel">{{ label }}</span>{% endif %}
     <a class="vtitle" href="https://www.youtube.com/watch?v={{ v.id }}" rel="noopener">{{ v.title|notags }}</a>
+    {% if v.mp3 %}<a class="vmp3" href="{{ v.mp3 }}" rel="noopener">🎧 MP3 듣기·받기</a>{% endif %}
   </div>
 </div>
 {%- endmacro %}

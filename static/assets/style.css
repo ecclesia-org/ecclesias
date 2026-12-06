@@ -330,3 +330,12 @@ html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-r
 .vf-like.on .lbl::after{content:" ✓"}
 .btn-line-dark{border-color:var(--line2);color:var(--navy)}.btn-line-dark:hover{border-color:var(--navy)}
 .vpage-btns{justify-content:center;margin-top:24px}
+/* 설교 MP3 */
+.mp3list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.mp3list li{background:#fff;border:1px solid var(--line);border-radius:6px;padding:12px 14px;display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.mp3-t{font-weight:600;flex:1 1 180px}
+.mp3list audio{flex:1 1 260px;height:36px;max-width:100%}
+.mp3-dl{font-size:14px;border:1px solid var(--navy);border-radius:4px;padding:5px 12px;color:var(--navy);white-space:nowrap}
+.mp3-dl:hover{background:var(--navy);color:#fff;text-decoration:none}
+.mp3-note{margin-top:18px;font-size:14px;color:var(--mute)}
+.vmp3{display:inline-block;margin-top:6px;font-size:13px;color:var(--navy)}

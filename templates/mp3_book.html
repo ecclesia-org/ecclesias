@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}{{ book.name }} 설교 MP3 · {{ site.name }}{% endblock %}
+{% block description %}{{ book.name }} 영해설교 MP3 {{ book.count }}편 — 핸드폰에서 바로 듣고 내려받기{% endblock %}
+{% block main %}
+<section class="pagehead"><div class="wrap">
+  <a class="crumb" href="/mp3/">← 설교 MP3 전체</a>
+  <h1>{{ book.name }} 설교 MP3</h1>
+  <p>{{ book.count|num }}편 · 「▶」를 누르면 바로 들리고, 「받기」를 누르면 핸드폰에 내려받을 수 있습니다(파일이 열리면 ⋮ 또는 공유 단추에서 「다운로드」).</p>
+</div></section>
+<div class="wrap sec">
+  {% if book.chaptered and book.groups|length > 1 %}
+  <nav class="chapnav" aria-label="장 바로 가기">
+    {% for g in book.groups %}<a href="#ch-{{ g.chapter or 'etc' }}">{{ g.chapter ~ '장' if g.chapter else '기타' }}</a>{% endfor %}
+  </nav>
+  {% endif %}
+  {% for g in book.groups %}
+  <section class="chap" id="ch-{{ g.chapter or 'etc' }}">
+    {% if book.chaptered %}<h2>{{ book.name }} {{ g.chapter ~ '장' if g.chapter else '기타' }}</h2>{% endif %}
+    <ul class="mp3list">
+    {% for f in g.files %}
+      <li>
+        <span class="mp3-t">{{ f.label }}</span>
+        <audio controls preload="none" src="{{ f.url }}"></audio>
+        <a class="mp3-dl" href="{{ f.url }}" download rel="noopener">받기</a>
+      </li>
+    {% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+  <p class="mp3-note">파일은 인터넷 아카이브에 보관되어 있습니다 · <a href="{{ book.item }}" rel="noopener">보관 장소 보기</a> · <a href="/sermons/{{ book.slug }}/">영상으로 보기 →</a></p>
+</div>
+{% endblock %}

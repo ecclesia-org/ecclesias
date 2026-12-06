@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}설교 MP3 · {{ site.name }}{% endblock %}
+{% block description %}새 예루살렘 선교회 영해설교 MP3 — 핸드폰에서 바로 듣고 내려받기{% endblock %}
+{% block main %}
+<section class="pagehead"><div class="wrap">
+  <span class="eyebrow">듣는 말씀</span>
+  <h1>설교 MP3</h1>
+  <p>영해설교를 소리로만 들으실 수 있도록 MP3로 모았습니다. 책을 고르시면 장 순서대로 나옵니다. 「▶」로 바로 듣고, 「받기」로 핸드폰에 내려받을 수 있습니다.</p>
+</div></section>
+<section class="wrap sec">
+  {% if mp3_books %}
+  <div class="bookgrid">
+  {% for b in mp3_books %}
+    <a class="bookbox" href="{{ b.url }}"><b>{{ b.name }}</b><span>MP3 {{ b.count|num }}편</span></a>
+  {% endfor %}
+  </div>
+  <p class="mp3-note">지금까지 {{ total_mp3|num }}편을 올렸습니다. 나머지 설교도 차례로 올리고 있습니다. 파일은 비영리 디지털 도서관인 인터넷 아카이브(archive.org)에 보관되어 있습니다.</p>
+  {% else %}
+  <p>설교 MP3를 차례로 올리고 있습니다. 곧 이곳에서 들으실 수 있습니다.</p>
+  {% endif %}
+  <p class="mp3-note"><a href="/sermons/">영상으로 보시려면 영해설교 →</a></p>
+</section>
+{% endblock %}
