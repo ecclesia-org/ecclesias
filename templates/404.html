@@ -17,6 +17,15 @@
   var pages = {page1:'/about/#mission', page2:'/about/#faith', page3:'/about/#commandments', page4:'/about/#worship'};
   var to = null;
   if ((m = p.match(/^\/v\/([\w-]{11})\/?$/))) { location.replace('https://www.youtube.com/shorts/' + m[1]); return; }
+  // 옛 게시판의 「추천·글쓰기·댓글」 같은 실행 주소(…_ok.php)는 사람이 아니라 자동 프로그램(봇)이 두드립니다.
+  // 새 글로 넘기지 않고, 방문 통계(고트카운터)에도 세지 않습니다.
+  if (/_ok\.php$/i.test(p)) {
+    window.goatcounter = window.goatcounter || {};
+    window.goatcounter.no_onload = true;
+    document.getElementById('nf-title').textContent = '찾으시는 페이지가 없습니다';
+    document.getElementById('nf-text').textContent = '예전 홈페이지의 기능 주소입니다. 처음 화면이나 찾기에서 말씀을 찾아 주세요.';
+    return;
+  }
   if ((m = s.match(/[?&]idx=(\d+)/))) idx = m[1];
   if ((m = p.match(/^\/bbs\/(\w+)\/(\d+)/))) idx = m[2];
   if (idx) to = '/posts/' + idx + '/';
