@@ -80,9 +80,10 @@ def merge_pastor(videos):
     data = json.load(open(PASTOR, encoding="utf-8"))
     extra = set(data.get("extra_ids", []))
     have = {v["id"] for v in data["videos"]}
+    hide = set(data.get("hide_ids", []))  # 예전 교회비의판 사본(같은 영상)은 모으지 않음
     added = 0
     for v in videos:
-        if v["id"] in have or not is_pastor_short(v, extra):
+        if v["id"] in have or v["id"] in hide or not is_pastor_short(v, extra):
             continue
         data["videos"].append({"id": v["id"], "title": v["title"], "published": v["published"]})
         have.add(v["id"])
@@ -107,7 +108,8 @@ def main():
         latest["updated"] = date.today().isoformat()
         json.dump(latest, open(LATEST, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     added = merge_sermons(latest["channels"]["sermon"]["videos"])
-    padded = merge_pastor(latest["channels"]["sermon"]["videos"])
+    # 목자님 아바타 쇼츠: 선교회 TV(요한복음)와 교회비의 채널(마태복음, 2026-12-08부터 채널마다 다른 영상)
+    padded = merge_pastor(latest["channels"]["sermon"]["videos"] + latest["channels"].get("ko", {}).get("videos", []))
     print(f"최근 영상 정리 완료, 새 영해설교 {added}편, 목자님 쇼츠 {padded}편 추가")
 
 
