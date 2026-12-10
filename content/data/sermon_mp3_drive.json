@@ -812,11 +812,6 @@
    "folder_id": "14GYKkjRuQ7TIsz9cbCa6KBvtv5ceSCH2",
    "files": [
     {
-     "name": "누가복음영해설교2장48-52.mp3",
-     "id": "122xojzDHOtIZtyALNbqAcvZvjJ0j8Ti4",
-     "mb": 47.0
-    },
-    {
      "name": "마가복음영해설교10장1-5.mp3",
      "id": "1RdaYfx3pTHprJvqvEzMxAcevoqlymEY2",
      "mb": 49.6
@@ -1460,6 +1455,11 @@
      "name": "누가복음영해설교2장8-14.mp3",
      "id": "1X1-7ucSpYGFOTIkasiTwnOnr-0yqd3Yr",
      "mb": 47.8
+    },
+    {
+     "name": "누가복음영해설교2장48-52.mp3",
+     "id": "122xojzDHOtIZtyALNbqAcvZvjJ0j8Ti4",
+     "mb": 47.0
     }
    ]
   },

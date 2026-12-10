@@ -148,8 +148,19 @@ else:
                 "url": f"https://archive.org/download/{it['identifier']}/{_q(f)}",
                 "item": f"https://archive.org/details/{it['identifier']}"})
 _mp3_index = {(b, f["chapter"], f["verses"]): f for b, fs in mp3_by_book.items() for f in fs}
+def _v1(v):
+    m = re.match(r"\d+", _vnorm(v))
+    return m.group(0) if m else ""
+# 새로 올린 영상(source: youtube)은 절 범위가 조금 달라도(예: 영상 제목 4-7절, 파일 이름 4-8) 같은 장·같은 첫 절이면 하나로 잇습니다.
+_mp3_first = {}
+for b, fs in mp3_by_book.items():
+    for f in fs:
+        _mp3_first.setdefault((b, f["chapter"], _v1(f["verses"])), []).append(f)
 for s in sermons:
     f = _mp3_index.get((s["book"], s["chapter"], _vnorm(s["verses"])))
+    if not f and s.get("source") == "youtube" and _v1(s["verses"]):
+        c = _mp3_first.get((s["book"], s["chapter"], _v1(s["verses"])), [])
+        f = c[0] if len(c) == 1 else None
     if f:
         s["mp3"] = f"/mp3/{BOOK_SLUG[s['book']]}/#f-{f['id']}"
 
