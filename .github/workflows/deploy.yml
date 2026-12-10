@@ -1,6 +1,7 @@
 # 홈페이지 자동 게시
 # - 글을 올리거나 고치면(push) 바로 홈페이지에 반영
-# - 날마다 두 번(한국 시간 오전 6시 40분, 오후 6시 40분) 유튜브 새 영상을 가져와 반영
+# - 날마다 두 번(한국 시간 오전 6시 40분, 오후 6시 40분) 유튜브 새 영상과
+#   구글 드라이브 「유튜브동영상mp3」에 새로 넣은 설교 MP3를 가져와 반영
 name: 홈페이지 게시
 
 on:
@@ -32,13 +33,16 @@ jobs:
       - name: 유튜브 새 영상 가져오기
         run: python scripts/update_youtube.py
         continue-on-error: true
+      - name: 드라이브 새 설교 MP3 가져오기
+        run: python scripts/sync_mp3_drive.py fetch write
+        continue-on-error: true
       - name: 바뀐 영상 목록 저장
         run: |
           if [ -n "$(git status --porcelain content/data)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add content/data
-            git commit -m "유튜브 새 영상 반영"
+            git commit -m "유튜브 새 영상·설교 MP3 반영"
             git push
           fi
       - name: 홈페이지 만들기
