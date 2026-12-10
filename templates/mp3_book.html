@@ -5,7 +5,7 @@
 <section class="pagehead"><div class="wrap">
   <a class="crumb" href="/mp3/">← 설교 MP3 전체</a>
   <h1>{{ book.name }} 설교 MP3</h1>
-  <p>{{ book.count|num }}편 · 「▶」를 누르면 바로 들리고, 「받기」를 누르면 핸드폰에 내려받을 수 있습니다(파일이 열리면 ⋮ 또는 공유 단추에서 「다운로드」).</p>
+  <p>{{ book.count|num }}편 · 「▶」를 누르면 바로 들리고, 「받기」를 누르면 핸드폰에 내려받을 수 있습니다. 한 편이 30~90MB쯤 되니, 내려받기는 와이파이에서 하시기를 권합니다.</p>
 </div></section>
 <div class="wrap sec">
   {% if book.chaptered and book.groups|length > 1 %}
@@ -18,15 +18,15 @@
     {% if book.chaptered %}<h2>{{ book.name }} {{ g.chapter ~ '장' if g.chapter else '기타' }}</h2>{% endif %}
     <ul class="mp3list">
     {% for f in g.files %}
-      <li>
+      <li id="f-{{ f.id }}">
         <span class="mp3-t">{{ f.label }}</span>
         <audio controls preload="none" src="{{ f.url }}"></audio>
-        <a class="mp3-dl" href="{{ f.url }}" download rel="noopener">받기</a>
+        <a class="mp3-dl" href="{{ f.url }}" download rel="noopener">받기{% if f.mb %} <small>{{ f.mb|round|int }}MB</small>{% endif %}</a>
       </li>
     {% endfor %}
     </ul>
   </section>
   {% endfor %}
-  <p class="mp3-note">파일은 인터넷 아카이브에 보관되어 있습니다 · <a href="{{ book.item }}" rel="noopener">보관 장소 보기</a> · <a href="/sermons/{{ book.slug }}/">영상으로 보기 →</a></p>
+  <p class="mp3-note">파일은 선교회 구글 드라이브에 보관되어 있습니다 · <a href="{{ book.item }}" rel="noopener">드라이브 폴더 보기</a> · <a href="/sermons/{{ book.slug }}/">영상으로 보기 →</a></p>
 </div>
 {% endblock %}

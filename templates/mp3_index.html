@@ -14,7 +14,7 @@
     <a class="bookbox" href="{{ b.url }}"><b>{{ b.name }}</b><span>MP3 {{ b.count|num }}편</span></a>
   {% endfor %}
   </div>
-  <p class="mp3-note">지금까지 {{ total_mp3|num }}편을 올렸습니다. 나머지 설교도 차례로 올리고 있습니다. 파일은 비영리 디지털 도서관인 인터넷 아카이브(archive.org)에 보관되어 있습니다.</p>
+  <p class="mp3-note">모두 {{ total_mp3|num }}편입니다. 파일은 선교회 구글 드라이브에 보관되어 있습니다.</p>
   {% else %}
   <p>설교 MP3를 차례로 올리고 있습니다. 곧 이곳에서 들으실 수 있습니다.</p>
   {% endif %}

@@ -106,7 +106,7 @@ for name, slug, _ in BOOKS:
 for s in sermons:
     s["label"] = (f"{s['chapter']}장 {s['verses']}절" if s["verses"] else f"{s['chapter']}장") if s["chapter"] and s["book"] not in ("십계명", "주기도문") else ""
 
-# ── 설교 MP3 (인터넷 아카이브에 보관, content/data/sermon_mp3.json) ──
+# ── 설교 MP3 (구글 드라이브 content/data/sermon_mp3_drive.json, 없으면 인터넷 아카이브 sermon_mp3.json) ──
 from urllib.parse import quote as _q
 _mp3p = ROOT / "content/data/sermon_mp3.json"
 mp3data = json.load(open(_mp3p, encoding="utf-8")) if _mp3p.exists() else {"items": []}
@@ -126,20 +126,32 @@ def mp3_parse(name):
     return None, ""
 
 mp3_by_book = {}
-for it in mp3data.get("items", []):
-    if it.get("status") != "done":      # 올리기가 끝나 확인된 것만 홈페이지에 보입니다
-        continue
-    for f in it.get("files", []):
-        ch, vs = mp3_parse(f)
-        mp3_by_book.setdefault(it["book"], []).append({
-            "name": f, "chapter": ch, "verses": vs,
-            "url": f"https://archive.org/download/{it['identifier']}/{_q(f)}",
-            "item": f"https://archive.org/details/{it['identifier']}"})
+_drvp = ROOT / "content/data/sermon_mp3_drive.json"
+if _drvp.exists():
+    # 구글 드라이브(선교회 TV 계정 「유튜브동영상mp3」 폴더, 링크 공개)에 보관한 설교 MP3
+    _drv = json.load(open(_drvp, encoding="utf-8"))
+    for book, b in _drv.get("books", {}).items():
+        for f in b.get("files", []):
+            ch, vs = mp3_parse(f["name"])
+            mp3_by_book.setdefault(book, []).append({
+                "name": f["name"], "chapter": ch, "verses": vs, "id": f["id"], "mb": f.get("mb"),
+                "url": f"https://drive.usercontent.google.com/download?id={f['id']}&export=download",
+                "item": f"https://drive.google.com/drive/folders/{b['folder_id']}"})
+else:
+    for it in mp3data.get("items", []):
+        if it.get("status") != "done":      # 올리기가 끝나 확인된 것만 홈페이지에 보입니다
+            continue
+        for f in it.get("files", []):
+            ch, vs = mp3_parse(f)
+            mp3_by_book.setdefault(it["book"], []).append({
+                "name": f, "chapter": ch, "verses": vs, "id": re.sub(r"\W+", "-", f),
+                "url": f"https://archive.org/download/{it['identifier']}/{_q(f)}",
+                "item": f"https://archive.org/details/{it['identifier']}"})
 _mp3_index = {(b, f["chapter"], f["verses"]): f for b, fs in mp3_by_book.items() for f in fs}
 for s in sermons:
     f = _mp3_index.get((s["book"], s["chapter"], _vnorm(s["verses"])))
     if f:
-        s["mp3"] = f["url"]
+        s["mp3"] = f"/mp3/{BOOK_SLUG[s['book']]}/#f-{f['id']}"
 
 mp3_books = []
 for name, slug, _ in BOOKS:

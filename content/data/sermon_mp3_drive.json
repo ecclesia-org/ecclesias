@@ -1,0 +1,5087 @@
+{
+ "about": "설교 MP3 — 구글 드라이브(선교회 TV 계정 nebaero2010@gmail.com)의 「유튜브동영상mp3」 폴더에 보관하고(2026-12-09 올림, 2026-12-10 「링크가 있는 모든 사용자 보기」로 공개) 홈페이지 /mp3/ 와 영해설교 영상 옆 「MP3 듣기·받기」로 연결합니다. 원본은 목자님 바탕화면 「유튜브동영상mp3」 폴더. 새 설교 MP3를 드라이브 폴더에 넣으면 이 파일에 이름·id를 더합니다. 이 파일이 있으면 build.py 는 인터넷 아카이브 기록(sermon_mp3.json) 대신 이것을 씁니다.",
+ "root_folder": "https://drive.google.com/drive/folders/1ACWL9-xhcwthf-ZYeN8rfVgGlGyLX6Vs",
+ "excluded": [
+  {
+   "name": "창세기영해설교26장26-35(1).mp3",
+   "why": "0.6MB짜리 덜 된 겹친 파일(같은 설교의 온전한 파일이 따로 있음)"
+  }
+ ],
+ "books": {
+  "요한복음": {
+   "folder_id": "1g0bTWhtTlTD85z8zGH_hzFwUtGFiGZPc",
+   "files": [
+    {
+     "name": "요한복음영해설교10장1-6.mp3",
+     "id": "1CF8yjX69PaFO2C8Z5G7M5cGbeepFDvkz",
+     "mb": 42.7
+    },
+    {
+     "name": "요한복음영해설교10장11-15.mp3",
+     "id": "1dAymqZqCgR2XndPfL61wki0PodPlT37K",
+     "mb": 41.5
+    },
+    {
+     "name": "요한복음영해설교10장16-18.mp3",
+     "id": "1m9AhY0Pb-KsZQkndI049nGp72uY1DSC7",
+     "mb": 40.0
+    },
+    {
+     "name": "요한복음영해설교10장19-21.mp3",
+     "id": "1LVsxN2aGghdH_lpnD2ZQndZT9IP5IK74",
+     "mb": 40.9
+    },
+    {
+     "name": "요한복음영해설교10장22-26.mp3",
+     "id": "1WsVA49H6-EuIl10rwTaOriacRg7d6G2h",
+     "mb": 43.3
+    },
+    {
+     "name": "요한복음영해설교10장27-31.mp3",
+     "id": "1SMnckH7GnEdOmq097kxUVPaO-sjCAuaJ",
+     "mb": 42.8
+    },
+    {
+     "name": "요한복음영해설교10장32-35.mp3",
+     "id": "1KLO21ZX7Se8jgfo01HYkUvpRmYcRCpak",
+     "mb": 46.6
+    },
+    {
+     "name": "요한복음영해설교10장40-42.mp3",
+     "id": "1SB79WIVJsar354YpR24ZtU08X_QzypSS",
+     "mb": 43.8
+    },
+    {
+     "name": "요한복음영해설교10장7-10.mp3",
+     "id": "1_Ivu9gWLgwzTfsuIy8Of_PuglF1LfvqD",
+     "mb": 43.7
+    },
+    {
+     "name": "요한복음영해설교11장1-4.mp3",
+     "id": "1npCHTgMN7MZ2WBRW3NjwmVuzd-RHsZJV",
+     "mb": 44.7
+    },
+    {
+     "name": "요한복음영해설교11장11-16.mp3",
+     "id": "1Wz7AvM2_an-D-cbNLuUGh4S3ukXRtu0_",
+     "mb": 44.8
+    },
+    {
+     "name": "요한복음영해설교11장17-20.mp3",
+     "id": "11kWctdswcgknl_LK7i5h5ER1tLLtQFWx",
+     "mb": 46.8
+    },
+    {
+     "name": "요한복음영해설교11장21-27.mp3",
+     "id": "1JmKnhd7MAguuSvXLlyZbcA067W65WQz0",
+     "mb": 44.3
+    },
+    {
+     "name": "요한복음영해설교11장28-31.mp3",
+     "id": "1BnHqgcJoxbO5GKHW2xbq_ul9Wp3QTBUT",
+     "mb": 42.2
+    },
+    {
+     "name": "요한복음영해설교11장32-37.mp3",
+     "id": "1Gn9agUiUV4tM0NfuQTDmeBKhbjIWAzB5",
+     "mb": 41.8
+    },
+    {
+     "name": "요한복음영해설교11장38-40.mp3",
+     "id": "1hxgsZ_rlbBdKUMHBGqHhVmgomhvswnpZ",
+     "mb": 38.4
+    },
+    {
+     "name": "요한복음영해설교11장41-44.mp3",
+     "id": "1SBhK-FuHpUcsOPxmP67NYoxEgn60r4Q-",
+     "mb": 42.9
+    },
+    {
+     "name": "요한복음영해설교11장45-48.mp3",
+     "id": "1rOD_eHTEyGzcE48aAqQlR1F-tkmLpyhR",
+     "mb": 36.7
+    },
+    {
+     "name": "요한복음영해설교11장49-52.mp3",
+     "id": "16keSVFSEFoDctlpqDiLQ289HbOSbsR8T",
+     "mb": 38.4
+    },
+    {
+     "name": "요한복음영해설교11장5-10.mp3",
+     "id": "1u-QmpswxI8sLoxdrnLYGSNkJ0kW8sYv3",
+     "mb": 40.8
+    },
+    {
+     "name": "요한복음영해설교11장53-57.mp3",
+     "id": "1Gw2c9JhGQBCX2JVWPohBa4ax2S0UwHqx",
+     "mb": 47.2
+    },
+    {
+     "name": "요한복음영해설교12장1-3.mp3",
+     "id": "1BnuzWGVNRTPaq8joTMdmwgA8gDk43SzL",
+     "mb": 45.6
+    },
+    {
+     "name": "요한복음영해설교12장12-15.mp3",
+     "id": "1Qeql-TiCx_aWG4IZXLF6BDbQgqAscv-e",
+     "mb": 43.5
+    },
+    {
+     "name": "요한복음영해설교12장16-19.mp3",
+     "id": "1wQIVVYpKWRlQWFi-jGaIvwxMrVfDQvQu",
+     "mb": 39.6
+    },
+    {
+     "name": "요한복음영해설교12장20-23.mp3",
+     "id": "1n90Eizntaokf49G-uOcpcD0a2i3WM37P",
+     "mb": 45.4
+    },
+    {
+     "name": "요한복음영해설교12장24-26.mp3",
+     "id": "13Cv-fnOcbMouHYi3tAc47m8KQLDhD4cQ",
+     "mb": 45.6
+    },
+    {
+     "name": "요한복음영해설교12장27-29.mp3",
+     "id": "1sSUHal03OwQ8iv-ADYgz41lfxQ8A9x2i",
+     "mb": 36.8
+    },
+    {
+     "name": "요한복음영해설교12장30-33.mp3",
+     "id": "1RN_-kEPYytjA2XgE1YR8cfkS8BLucy7P",
+     "mb": 40.3
+    },
+    {
+     "name": "요한복음영해설교12장34-36.mp3",
+     "id": "1qfafeEgU6L0RCu-fMNghfGYRCcDKLDrX",
+     "mb": 39.0
+    },
+    {
+     "name": "요한복음영해설교12장37-40.mp3",
+     "id": "1eLz8mDCtrqSm4K0a_j4Z6ZXX0qBT3Cag",
+     "mb": 41.4
+    },
+    {
+     "name": "요한복음영해설교12장4-8.mp3",
+     "id": "1CsE87msMHUo_ZVo3yUQVfYjvDbLMtF2G",
+     "mb": 44.7
+    },
+    {
+     "name": "요한복음영해설교12장41-43.mp3",
+     "id": "1iZzhvfzi8w7uyBWn8Nui8JN8CUgkR0Lq",
+     "mb": 34.1
+    },
+    {
+     "name": "요한복음영해설교12장44-47.mp3",
+     "id": "1fTqyjUIN_Jwl3JrA747wuC4OqWQo1tYK",
+     "mb": 41.2
+    },
+    {
+     "name": "요한복음영해설교12장48-50.mp3",
+     "id": "12_aC61ZXCdtO8iQtxkz5-vdn2LKYBIPA",
+     "mb": 36.5
+    },
+    {
+     "name": "요한복음영해설교12장9-11.mp3",
+     "id": "11Ec-LSP2UiVZ1-dSCyMAvO5SqvYj5zJl",
+     "mb": 38.7
+    },
+    {
+     "name": "요한복음영해설교13장1-2.mp3",
+     "id": "1YBxj3o-6WoSkYXHmj0F5qj1hYbz9CrxQ",
+     "mb": 36.3
+    },
+    {
+     "name": "요한복음영해설교13장12-17.mp3",
+     "id": "1lbvlL3Y4IbuPtMh5I9LQtZLk6b-sHIA0",
+     "mb": 43.3
+    },
+    {
+     "name": "요한복음영해설교13장18-20.mp3",
+     "id": "1i7Gs8aXSdtbiebLO8nWTksFvOTamdkYc",
+     "mb": 42.8
+    },
+    {
+     "name": "요한복음영해설교13장21-26.mp3",
+     "id": "1h3SQsgbCzH_cbqRgyQV0G_pr5H0evS9x",
+     "mb": 42.8
+    },
+    {
+     "name": "요한복음영해설교13장27-30.mp3",
+     "id": "1EkdrDQQqa9MisoJWStUuUBJ7WjGa8yYS",
+     "mb": 39.9
+    },
+    {
+     "name": "요한복음영해설교13장3-7.mp3",
+     "id": "15fDIdQKK8Y4e8IZGCfSa_7sL3IbUMd-O",
+     "mb": 37.6
+    },
+    {
+     "name": "요한복음영해설교13장31-35.mp3",
+     "id": "15G9_W8K2Vsg-CuMY5i_VZJaWuaPODeUb",
+     "mb": 43.4
+    },
+    {
+     "name": "요한복음영해설교13장36-38.mp3",
+     "id": "1_oorD0nP03SuVemm43YF0GicsdDB9DKr",
+     "mb": 34.1
+    },
+    {
+     "name": "요한복음영해설교13장8-11.mp3",
+     "id": "11DGvyoUaySy034sRdU3IS0uT_P7X6Fzc",
+     "mb": 46.5
+    },
+    {
+     "name": "요한복음영해설교14장1-4.mp3",
+     "id": "17BfCxgf41dnsA3AAJA2AazIdcBER3K8J",
+     "mb": 44.1
+    },
+    {
+     "name": "요한복음영해설교14장12-14.mp3",
+     "id": "1DDXgy6fHZFj4EPrfaPxx8N54l1bJ76_O",
+     "mb": 32.2
+    },
+    {
+     "name": "요한복음영해설교14장15-17.mp3",
+     "id": "1iwbEoPJ5GckwdYy-b_yny9U6Mk3CFgOt",
+     "mb": 45.2
+    },
+    {
+     "name": "요한복음영해설교14장18-21.mp3",
+     "id": "1STl0coAbqAX9IMUflT7NmB3pJt8l6AM-",
+     "mb": 41.5
+    },
+    {
+     "name": "요한복음영해설교14장22-24.mp3",
+     "id": "1vhvLal7_-ogepYs7YKwMrgYMiFnUDvKT",
+     "mb": 40.4
+    },
+    {
+     "name": "요한복음영해설교14장25-28.mp3",
+     "id": "1tY932yFpghMnucPw3OSKPA_qSpHDKwP4",
+     "mb": 40.5
+    },
+    {
+     "name": "요한복음영해설교14장29-31.mp3",
+     "id": "1pwNa0eDAERfb_MTtAqq1Doy-nSAzfP0e",
+     "mb": 42.9
+    },
+    {
+     "name": "요한복음영해설교14장5-7.mp3",
+     "id": "1pPbnjB7TvSOIY6ZuWZJB7uPoHRu37YwQ",
+     "mb": 39.7
+    },
+    {
+     "name": "요한복음영해설교14장8-11.mp3",
+     "id": "1xBFitF2jQoOw1RGXizuC0zzcL_pb1RYo",
+     "mb": 43.4
+    },
+    {
+     "name": "요한복음영해설교15장1-3.mp3",
+     "id": "1JDiBuo3_OEnaKKSTwLmkPb8Cyl_Hsuhi",
+     "mb": 45.1
+    },
+    {
+     "name": "요한복음영해설교15장18-22.mp3",
+     "id": "1AdcgINg4WyGRSvy29IH4J4nXmz6acojl",
+     "mb": 47.2
+    },
+    {
+     "name": "요한복음영해설교15장23-27.mp3",
+     "id": "1eQMJpzHWTTZyL2BtwsgZuo00UCcKYNIS",
+     "mb": 41.0
+    },
+    {
+     "name": "요한복음영해설교15장4-6.mp3",
+     "id": "1uaJyth6ikmTdzI0Ffgm3gVzdOl54WtgL",
+     "mb": 40.0
+    },
+    {
+     "name": "요한복음영해설교16장1-4.mp3",
+     "id": "1US8C-tNkT6oqdE1bpXAFyaHFWCk7m4F1",
+     "mb": 44.5
+    },
+    {
+     "name": "요한복음영해설교16장12-15.mp3",
+     "id": "1-Y8vPjviCoGFrNa0YEIfcS8KVoicpgU7",
+     "mb": 44.4
+    },
+    {
+     "name": "요한복음영해설교16장16-19.mp3",
+     "id": "1eAxTwmKxGfGrHw3c1sVZa9uhXwWFF5CR",
+     "mb": 36.4
+    },
+    {
+     "name": "요한복음영해설교16장20-22.mp3",
+     "id": "1jI9NwdLiI0-nuDJBBz2f2pFFiU8JKg34",
+     "mb": 44.8
+    },
+    {
+     "name": "요한복음영해설교16장23-27.mp3",
+     "id": "194np_xjbneYi8MCq5_l3uMY5rPZDkb-Y",
+     "mb": 43.3
+    },
+    {
+     "name": "요한복음영해설교16장28-33.mp3",
+     "id": "1u28chHQWOkzriqMHAnVWTFuZ8RuB3H4S",
+     "mb": 38.3
+    },
+    {
+     "name": "요한복음영해설교16장5-11.mp3",
+     "id": "156OIj99no1MG80oES1-WNxWYunUjQw8G",
+     "mb": 47.3
+    },
+    {
+     "name": "요한복음영해설교17장1-3절.mp3",
+     "id": "19k1U99pKM50aiufRM9UidTenoptzTjUe",
+     "mb": 37.8
+    },
+    {
+     "name": "요한복음영해설교17장4-8.mp3",
+     "id": "12z3x8HCFtmb8AX8l48_4Mf4EXr96l3Ue",
+     "mb": 41.7
+    },
+    {
+     "name": "요한복음영해설교1장1-5.mp3",
+     "id": "1SEcVCAa9w257uKPE83ziP-YLFDP-HN2q",
+     "mb": 44.8
+    },
+    {
+     "name": "요한복음영해설교1장14-18.mp3",
+     "id": "17uYW-69HZvJlectgCyeYzhO54DaE8peU",
+     "mb": 46.7
+    },
+    {
+     "name": "요한복음영해설교1장19-24.mp3",
+     "id": "1m3RayJ6Yr7CxEcWwM73B1Bf4CTsFzecJ",
+     "mb": 43.1
+    },
+    {
+     "name": "요한복음영해설교1장25-28.mp3",
+     "id": "1Q6mDm1D_-UebF0hAqeEf29P90UJ4gQCj",
+     "mb": 46.4
+    },
+    {
+     "name": "요한복음영해설교1장29-34.mp3",
+     "id": "1LrUGFG-zRLOqhI4g-prlguZN0kbgSmT5",
+     "mb": 49.1
+    },
+    {
+     "name": "요한복음영해설교1장35-42.mp3",
+     "id": "1jeR4r-qrptBdu5Y4tnNTmcq3Kz4aO9we",
+     "mb": 46.6
+    },
+    {
+     "name": "요한복음영해설교1장43-47.mp3",
+     "id": "1RdiFwrZ14NDvKCuGB13a5HwaAlchJ51W",
+     "mb": 46.9
+    },
+    {
+     "name": "요한복음영해설교1장48-51.mp3",
+     "id": "1o2i5YCLEvjFR2x8U7c8MHSMLVgrjIcRW",
+     "mb": 46.6
+    },
+    {
+     "name": "요한복음영해설교1장6-8.mp3",
+     "id": "19V2J1zVRBCJuMfdIvoLtNOO0JZn4aFl2",
+     "mb": 49.0
+    },
+    {
+     "name": "요한복음영해설교1장9-13.mp3",
+     "id": "1NUX1X_euYPnodhySGDbw65E59DVLyTfl",
+     "mb": 48.3
+    },
+    {
+     "name": "요한복음영해설교2장1-6.mp3",
+     "id": "1AlqISgInGddbb0wj8P5geJJgTvXIEfbA",
+     "mb": 46.7
+    },
+    {
+     "name": "요한복음영해설교2장13-17.mp3",
+     "id": "1l8Tpcm5tQn-eiNbZCspMBNwk02Zt4BIW",
+     "mb": 44.7
+    },
+    {
+     "name": "요한복음영해설교2장18-22.mp3",
+     "id": "1uTnb4CGFUWJTRLo1mfDHrShAlODsiHUt",
+     "mb": 46.8
+    },
+    {
+     "name": "요한복음영해설교2장23-25.mp3",
+     "id": "1OHD_Gg1DPSpclA3Tj3GxHLtPlL_G-cic",
+     "mb": 46.7
+    },
+    {
+     "name": "요한복음영해설교2장7-12.mp3",
+     "id": "1k6hXKAoP22xtomMTahPD_h3RkSUMoURF",
+     "mb": 48.6
+    },
+    {
+     "name": "요한복음영해설교3장1-5.mp3",
+     "id": "1HTX2oojq6SVA-Pu6n2P-Cn3C1NfbMgfW",
+     "mb": 46.7
+    },
+    {
+     "name": "요한복음영해설교3장11-15.mp3",
+     "id": "1bSEIa6ESBU398k9DIRKSFifTnzfv6l_b",
+     "mb": 42.5
+    },
+    {
+     "name": "요한복음영해설교3장16-18.mp3",
+     "id": "1I8Gna76mUv7wv9C5u9bjPtJX8RRK3SRb",
+     "mb": 41.7
+    },
+    {
+     "name": "요한복음영해설교3장19-21.mp3",
+     "id": "1ScgLNOE40y_cfo3a-f_MefDvu0jUeZS2",
+     "mb": 44.3
+    },
+    {
+     "name": "요한복음영해설교3장22-26.mp3",
+     "id": "1GhxmCVF5hogKI7rFPKTeGqXuQlZp3rIK",
+     "mb": 47.1
+    },
+    {
+     "name": "요한복음영해설교3장27-30.mp3",
+     "id": "1eESfCECObYNWE9Hshk2VcPGNmy8Kcaxx",
+     "mb": 48.1
+    },
+    {
+     "name": "요한복음영해설교3장31-36.mp3",
+     "id": "1ldVG9fjeCHU1dhF0_IgPIvMox8I9L-6V",
+     "mb": 44.5
+    },
+    {
+     "name": "요한복음영해설교3장6-10.mp3",
+     "id": "1QgOE1FgS3HcJM0U0SdTT_vnGdnVIv2WG",
+     "mb": 45.2
+    },
+    {
+     "name": "요한복음영해설교4장1-6.mp3",
+     "id": "1uLTHZof2g_az7XHczx83r6TmwkN2gXQw",
+     "mb": 43.1
+    },
+    {
+     "name": "요한복음영해설교4장11-14.mp3",
+     "id": "16ctkMKE5_Hf8Pih25ejhuxpLnbwxvGY5",
+     "mb": 43.0
+    },
+    {
+     "name": "요한복음영해설교4장15-19.mp3",
+     "id": "1hJe80d7HS_9ERekowvShusJbzhV3umPA",
+     "mb": 44.4
+    },
+    {
+     "name": "요한복음영해설교4장20-24.mp3",
+     "id": "1UMBFsA1oSmW5NKg_ClOBsOVSdm1-aqYg",
+     "mb": 49.7
+    },
+    {
+     "name": "요한복음영해설교4장25-30.mp3",
+     "id": "1x4pfXCHNKzmT9lGXI9zIC0ChB_5uBxaC",
+     "mb": 46.8
+    },
+    {
+     "name": "요한복음영해설교4장31-36.mp3",
+     "id": "1aqOE0x-zzlAG1DoX0vrXK5LdIyQXMicX",
+     "mb": 47.9
+    },
+    {
+     "name": "요한복음영해설교4장37-42.mp3",
+     "id": "1GJRHUdnrZ4tRnusDh0ojPH0jq772gxPZ",
+     "mb": 44.7
+    },
+    {
+     "name": "요한복음영해설교4장43-45.mp3",
+     "id": "1XUFwDcjPKUL7oREZIB_fRL6zZP6i8s7I",
+     "mb": 46.0
+    },
+    {
+     "name": "요한복음영해설교4장46-50.mp3",
+     "id": "1qYkVZhtylwFUrTFyHyKcjImNKjmt-zWt",
+     "mb": 47.5
+    },
+    {
+     "name": "요한복음영해설교4장51-54.mp3",
+     "id": "1c6WhDHnl4jdS2pmzl8U36Rw2on04FUbL",
+     "mb": 44.8
+    },
+    {
+     "name": "요한복음영해설교4장7-10.mp3",
+     "id": "1pvyViK5z7c40LjgATicIGO55bjyTNH5D",
+     "mb": 44.9
+    },
+    {
+     "name": "요한복음영해설교5장1-4.mp3",
+     "id": "1a1w8Xuhy74mzf65MVVAgBeVgZTYs511e",
+     "mb": 43.7
+    },
+    {
+     "name": "요한복음영해설교5장10-15.mp3",
+     "id": "1u2uanJs8LGgDzM9KLnNkZiSLvMSLygcz",
+     "mb": 43.5
+    },
+    {
+     "name": "요한복음영해설교5장16-19.mp3",
+     "id": "10NRez0IIbLxNb9rqJc67BRCnn9MonXut",
+     "mb": 41.9
+    },
+    {
+     "name": "요한복음영해설교5장20-24.mp3",
+     "id": "18M5HzuYEtL8AtvvigNc9xeAk7Ecjrweg",
+     "mb": 45.1
+    },
+    {
+     "name": "요한복음영해설교5장25-29.mp3",
+     "id": "1QmjLsFCD1oAVXKQKfYAQJNovpimsSt6a",
+     "mb": 49.7
+    },
+    {
+     "name": "요한복음영해설교5장30-34.mp3",
+     "id": "1K0CKsKBlLB5f5W0pbzoZexsZZ7m6XKP-",
+     "mb": 43.9
+    },
+    {
+     "name": "요한복음영해설교5장35-40.mp3",
+     "id": "1z-yLjnoZoRvrsdpfIudapXPX11Biljvo",
+     "mb": 48.4
+    },
+    {
+     "name": "요한복음영해설교5장41-44.mp3",
+     "id": "1RvisrDOI5Omonvfk_b3z6ijCUEfzO4Mg",
+     "mb": 34.4
+    },
+    {
+     "name": "요한복음영해설교5장45-47.mp3",
+     "id": "1aF6ubqSKO62eqEMa37ypHiuZ8L6gzfs0",
+     "mb": 42.8
+    },
+    {
+     "name": "요한복음영해설교5장5-9.mp3",
+     "id": "1NspxDqvZnOWj0iXjQq3QHBCnvQVqlWnt",
+     "mb": 41.7
+    },
+    {
+     "name": "요한복음영해설교6장1-6.mp3",
+     "id": "1aSKcAeBJuCv1wNO10E-orto5juSyuzKT",
+     "mb": 49.0
+    },
+    {
+     "name": "요한복음영해설교6장12-15.mp3",
+     "id": "1t3CUPmDWgj5j-SNWaB1Njo6WwYUByPTe",
+     "mb": 44.2
+    },
+    {
+     "name": "요한복음영해설교6장16-21.mp3",
+     "id": "1-wtORsBXrg4rWafTx2DY8Rb3boGv7ypw",
+     "mb": 43.0
+    },
+    {
+     "name": "요한복음영해설교6장22-24.mp3",
+     "id": "1GMfYK39Jd44YnPgFYhUQyiJrnoM75lir",
+     "mb": 38.2
+    },
+    {
+     "name": "요한복음영해설교6장25-27.mp3",
+     "id": "1nMPNP-lCoW8G_7nDS1KJ9ndLOcL3N93x",
+     "mb": 44.3
+    },
+    {
+     "name": "요한복음영해설교6장28-31.mp3",
+     "id": "14oHTjAGfAAyRFyv9ZEjY4JPz6FzuG79T",
+     "mb": 42.5
+    },
+    {
+     "name": "요한복음영해설교6장32-35.mp3",
+     "id": "1ciozktELG6wmCMccicvY6uboFR7XBa05",
+     "mb": 42.6
+    },
+    {
+     "name": "요한복음영해설교6장36-40.mp3",
+     "id": "1jN73dN3-xPKLme0wiFjPZ-3zzyT_xGJO",
+     "mb": 43.5
+    },
+    {
+     "name": "요한복음영해설교6장41-46.mp3",
+     "id": "1gRn9Qad7P0zy2-aCCIFTanSuriUlSzJe",
+     "mb": 47.8
+    },
+    {
+     "name": "요한복음영해설교6장47-51.mp3",
+     "id": "1EvE2Yuf4ycWPYNkYgsVZj_2iJMpsUya8",
+     "mb": 45.0
+    },
+    {
+     "name": "요한복음영해설교6장52-54.mp3",
+     "id": "1zO6oqqufIMEV7NNZNyj-S65v0fMPnRyt",
+     "mb": 48.2
+    },
+    {
+     "name": "요한복음영해설교6장55-59.mp3",
+     "id": "1LkgDCt_Vo2HP8L4DCaTzhlq8SbmSLG98",
+     "mb": 44.9
+    },
+    {
+     "name": "요한복음영해설교6장60-63.mp3",
+     "id": "1hNljBWtgU0lT0H8JUfhH3szmtnPcHI9h",
+     "mb": 42.6
+    },
+    {
+     "name": "요한복음영해설교6장64-66.mp3",
+     "id": "1gEpQcdEFCdf33PY2M3ICZRZQeNb2tkoJ",
+     "mb": 42.2
+    },
+    {
+     "name": "요한복음영해설교6장67-71.mp3",
+     "id": "14fgTJZkk-CUs9qcGz_JvWebzMBHsZFrc",
+     "mb": 44.5
+    },
+    {
+     "name": "요한복음영해설교6장7-11.mp3",
+     "id": "1p4I9wur-8UryfkDjsm4s0H46jK3dfbj8",
+     "mb": 44.2
+    },
+    {
+     "name": "요한복음영해설교7장1-5.mp3",
+     "id": "12rgqZ8LS4TS4IXOvEKwxZv7Vi-FvkMGh",
+     "mb": 46.8
+    },
+    {
+     "name": "요한복음영해설교7장10-13.mp3",
+     "id": "1onYJkoXtbEd4sNYwcacP04hSTLwpSVMa",
+     "mb": 43.5
+    },
+    {
+     "name": "요한복음영해설교7장14-18.mp3",
+     "id": "1JMzEeLlQQMNoQYn0_jtGs_GlwSLjpAKL",
+     "mb": 41.9
+    },
+    {
+     "name": "요한복음영해설교7장19-24.mp3",
+     "id": "1qDyzOeENAu98yxoTrHmVOSwRFgJr066V",
+     "mb": 46.0
+    },
+    {
+     "name": "요한복음영해설교7장25-27.mp3",
+     "id": "10cBRPTga22r4DiLyy0xX_bar_uJXESHb",
+     "mb": 42.9
+    },
+    {
+     "name": "요한복음영해설교7장28-31.mp3",
+     "id": "1SPzLOyuL0xSpkywYIPDQYTjTDwfNxMLA",
+     "mb": 40.5
+    },
+    {
+     "name": "요한복음영해설교7장32-36.mp3",
+     "id": "1F9APV-5cHZpiyAHsWCceSrLxW_W8gume",
+     "mb": 39.6
+    },
+    {
+     "name": "요한복음영해설교7장37-44.mp3",
+     "id": "10DUrIuV6XmX-T2Nw7FGLuf3_Q7_f-rJu",
+     "mb": 50.2
+    },
+    {
+     "name": "요한복음영해설교7장45-49.mp3",
+     "id": "1ZKE1fp5K0wX3ozDPrXjcnlm6c12KMYMM",
+     "mb": 43.2
+    },
+    {
+     "name": "요한복음영해설교7장50-53,8장1절.mp3",
+     "id": "1HUtF-a_2gMaNIEDEwI8MIRvcqWCy4l3n",
+     "mb": 42.6
+    },
+    {
+     "name": "요한복음영해설교7장6-9.mp3",
+     "id": "1fs5p4g5Bz4HSnsK2Kv-CRGl1yckp3BmN",
+     "mb": 41.6
+    },
+    {
+     "name": "요한복음영해설교8장12-16.mp3",
+     "id": "1_3xLoCPJOadS89jYpdnCIJ51H3udma3P",
+     "mb": 48.6
+    },
+    {
+     "name": "요한복음영해설교8장17-20.mp3",
+     "id": "1kpFQu4WusKTx4oyux_-0L0ydbVCq30Jr",
+     "mb": 45.9
+    },
+    {
+     "name": "요한복음영해설교8장2-6.mp3",
+     "id": "1dUSS2njkGQsCh76N-PL6oWzldXIRSCoP",
+     "mb": 48.5
+    },
+    {
+     "name": "요한복음영해설교8장21-24.mp3",
+     "id": "1g_FMsd9jdQXOWcrIjIWsZv8jaS8yF2df",
+     "mb": 45.7
+    },
+    {
+     "name": "요한복음영해설교8장25-28.mp3",
+     "id": "17QHpLvHZ8mrutcFD6DDQg-4QsA_FgSg_",
+     "mb": 44.0
+    },
+    {
+     "name": "요한복음영해설교8장29-32.mp3",
+     "id": "1bYfu2x0Z9T2KH485U1tWgiWMAshS_WiW",
+     "mb": 42.2
+    },
+    {
+     "name": "요한복음영해설교8장33-38.mp3",
+     "id": "1b2DRo9XK5GmP7tRf_kVNDCBLDhi7hd6Y",
+     "mb": 45.0
+    },
+    {
+     "name": "요한복음영해설교8장39-43.mp3",
+     "id": "1udu9l-t_7qglSe1cAGd2kaTO0lsixwJh",
+     "mb": 44.5
+    },
+    {
+     "name": "요한복음영해설교8장44-47.mp3",
+     "id": "1fLlyzXS6ISNzzyjV3FtyHdcppkHqc2W7",
+     "mb": 37.2
+    },
+    {
+     "name": "요한복음영해설교8장48-51.mp3",
+     "id": "1oEaTYIzTm1UAzKzfHcYPrltXWkpJvzJ6",
+     "mb": 39.3
+    },
+    {
+     "name": "요한복음영해설교8장52-55.mp3",
+     "id": "18QLnbiq9kI1w9Is8bIZDdv-u--65xikF",
+     "mb": 44.1
+    },
+    {
+     "name": "요한복음영해설교8장56-59.mp3",
+     "id": "1FCYVTnYrmtQNgphysk1AbA7SVTLq4XV3",
+     "mb": 41.0
+    },
+    {
+     "name": "요한복음영해설교8장7-11.mp3",
+     "id": "1jio3FI_vMtCzGOzrT94MKYYloOQonz9-",
+     "mb": 46.1
+    },
+    {
+     "name": "요한복음영해설교9장1-3.mp3",
+     "id": "1kfJHTkVL55mb2Y4j5uE0qAaelMt8ONXd",
+     "mb": 41.5
+    },
+    {
+     "name": "요한복음영해설교9장14-17.mp3",
+     "id": "12xsx7h_Vo4tDD3xYHIFP0h29NQ1_D6Ir",
+     "mb": 43.8
+    },
+    {
+     "name": "요한복음영해설교9장18-23.mp3",
+     "id": "1DvKjgWEtAqa8BK7XJtRsw2kP6XDZCMVJ",
+     "mb": 45.8
+    },
+    {
+     "name": "요한복음영해설교9장24-28.mp3",
+     "id": "160OuL1T7t0lIYiMDDlirpGKTTpOJYU8p",
+     "mb": 43.0
+    },
+    {
+     "name": "요한복음영해설교9장29-34.mp3",
+     "id": "1dcbmBPfRSzS5Euc4yBCL9g2NamrXlD_2",
+     "mb": 43.4
+    },
+    {
+     "name": "요한복음영해설교9장35-38.mp3",
+     "id": "1IuQOK4iEOc4VS81ZGRgS9_fUbP7tq-K9",
+     "mb": 45.1
+    },
+    {
+     "name": "요한복음영해설교9장39-41.mp3",
+     "id": "1QIjn8bLLNfkeLcwuxbl3NuolKx5sbOis",
+     "mb": 41.3
+    },
+    {
+     "name": "요한복음영해설교9장4-7.mp3",
+     "id": "1uRgdwgX5bS7X1pBjaZdvyabVz0cCmYyb",
+     "mb": 43.3
+    },
+    {
+     "name": "요한복음영해설교9장8-13.mp3",
+     "id": "1IhsYIoe_iF6p9RivT4MrXTHH6RrK-KmX",
+     "mb": 42.2
+    }
+   ]
+  },
+  "마가복음": {
+   "folder_id": "14GYKkjRuQ7TIsz9cbCa6KBvtv5ceSCH2",
+   "files": [
+    {
+     "name": "누가복음영해설교2장48-52.mp3",
+     "id": "122xojzDHOtIZtyALNbqAcvZvjJ0j8Ti4",
+     "mb": 47.0
+    },
+    {
+     "name": "마가복음영해설교10장1-5.mp3",
+     "id": "1RdaYfx3pTHprJvqvEzMxAcevoqlymEY2",
+     "mb": 49.6
+    },
+    {
+     "name": "마가복음영해설교10장13-16.mp3",
+     "id": "1oI5hqVY7_M96kcwMFYyglX8LMlWkh8uo",
+     "mb": 44.8
+    },
+    {
+     "name": "마가복음영해설교10장17-19.mp3",
+     "id": "1ABH9ULlehxh7qJnLqP4j4rMMMI0sUZDF",
+     "mb": 49.2
+    },
+    {
+     "name": "마가복음영해설교10장20-22.mp3",
+     "id": "1DR3esibJdOUuiMvvClE0KWoFXwvqvEwS",
+     "mb": 46.3
+    },
+    {
+     "name": "마가복음영해설교10장23-27.mp3",
+     "id": "10lCS26yOj4h_lTc9ilfppaAJ-733iQdD",
+     "mb": 45.8
+    },
+    {
+     "name": "마가복음영해설교10장28-31.mp3",
+     "id": "1sjKV3oO0eaMRcn_LN6R9iV9T-kiU_MeN",
+     "mb": 47.6
+    },
+    {
+     "name": "마가복음영해설교10장32-34.mp3",
+     "id": "1ugBU9XOy8PXkHkfpgAT-NSAKMkWcd5nh",
+     "mb": 44.5
+    },
+    {
+     "name": "마가복음영해설교10장35-40.mp3",
+     "id": "1Ki-XdmkPeCHosJCzQrF68b3Hj1X2eayR",
+     "mb": 45.5
+    },
+    {
+     "name": "마가복음영해설교10장41-45.mp3",
+     "id": "1AJhz7PZAHItepn4NcW49SBBEuDSvU1Ye",
+     "mb": 44.0
+    },
+    {
+     "name": "마가복음영해설교10장46-48.mp3",
+     "id": "1Auf7aQ_oPI4k_qYJ8qRuIcJ9w9oRfw0U",
+     "mb": 46.4
+    },
+    {
+     "name": "마가복음영해설교10장49-52.mp3",
+     "id": "1cu8hdeT8CVWZdJ-V5Ya-b2LRkZUlPcwm",
+     "mb": 46.5
+    },
+    {
+     "name": "마가복음영해설교10장6-12.mp3",
+     "id": "193RNv85-rP32mLzkaCEaGmbBvR9-mrxQ",
+     "mb": 45.8
+    },
+    {
+     "name": "마가복음영해설교11장1-3.mp3",
+     "id": "1XHRLWmUdfcvnSi13v5ALy5e_yVkPotkY",
+     "mb": 46.3
+    },
+    {
+     "name": "마가복음영해설교11장11-14.mp3",
+     "id": "1k3YvRfDai6ZlAy1NvYmfeqTqj4c0rzxj",
+     "mb": 45.7
+    },
+    {
+     "name": "마가복음영해설교11장15-19.mp3",
+     "id": "1EiYBjb7BaItv0UZ7lOGWKLhqJ__2g5Yq",
+     "mb": 46.7
+    },
+    {
+     "name": "마가복음영해설교11장20-23.mp3",
+     "id": "1UR8avzeA-ACy-C0c-DESGe-ru7GVH8os",
+     "mb": 47.4
+    },
+    {
+     "name": "마가복음영해설교11장24-26.mp3",
+     "id": "1EhIiODwpYTYfVPHClhkYllxrYy274E2H",
+     "mb": 47.9
+    },
+    {
+     "name": "마가복음영해설교11장27-33.mp3",
+     "id": "1oGwnuVLuSJFE1MpY0SmPz-zzoJ2K_HmO",
+     "mb": 49.0
+    },
+    {
+     "name": "마가복음영해설교11장4-6.mp3",
+     "id": "1juR4IQ4gtqKSz5Eo9aivcN51bLK5IWVi",
+     "mb": 44.5
+    },
+    {
+     "name": "마가복음영해설교11장7-10.mp3",
+     "id": "19ycR2AWNwHMWYcQTQVEt4bpiNgosd1nW",
+     "mb": 43.5
+    },
+    {
+     "name": "마가복음영해설교12장1-5.mp3",
+     "id": "1Oh39RAqDXcCjcVKA6a59wmKwoo5GciSX",
+     "mb": 50.9
+    },
+    {
+     "name": "마가복음영해설교12장13-14.mp3",
+     "id": "1vrnF4VIxsByafmhCNUnaEArq2c448aid",
+     "mb": 47.9
+    },
+    {
+     "name": "마가복음영해설교12장15-17.mp3",
+     "id": "1obL3HdJ1ElhcCKIohDCzyPMx1olJ5egI",
+     "mb": 50.7
+    },
+    {
+     "name": "마가복음영해설교12장18-23.mp3",
+     "id": "1a7ZHDrluqsJkEcD5K1yyJM4cCs0URwMU",
+     "mb": 48.0
+    },
+    {
+     "name": "마가복음영해설교12장24-27.mp3",
+     "id": "16vH7PaeDNe2diB_gyzUwxPsAHRbXL_eu",
+     "mb": 44.8
+    },
+    {
+     "name": "마가복음영해설교12장28-31.mp3",
+     "id": "1rXRDDzT-DYQoHqvVu6STfdhULesGpXL_",
+     "mb": 49.6
+    },
+    {
+     "name": "마가복음영해설교12장32-34.mp3",
+     "id": "1BQgqP2rJEHhEhjukorcZeizhwtf-v0LC",
+     "mb": 46.6
+    },
+    {
+     "name": "마가복음영해설교12장35-37.mp3",
+     "id": "1bEkvMTbPPTcy8SMR_8V_x0DxAl15rF4r",
+     "mb": 48.3
+    },
+    {
+     "name": "마가복음영해설교12장38-40.mp3",
+     "id": "1w8-JEDPEpQK5gusSCk4nEnpltLGe3Oa9",
+     "mb": 49.0
+    },
+    {
+     "name": "마가복음영해설교12장41-44.mp3",
+     "id": "1zghQHytwTqoDqoWjlOpbn0tXi7KfXtFC",
+     "mb": 42.9
+    },
+    {
+     "name": "마가복음영해설교12장6-9.mp3",
+     "id": "1ySZP6BQffpllzQEw95W31Wae1q-pRQHI",
+     "mb": 46.8
+    },
+    {
+     "name": "마가복음영해설교13장1-4.mp3",
+     "id": "1lG2K-jzXfMMU5tBzpuq8qaay_INyYXpb",
+     "mb": 43.4
+    },
+    {
+     "name": "마가복음영해설교13장14-17.mp3",
+     "id": "1wvwjr62GwQarnVjp5J49rm10TAS4ShZp",
+     "mb": 49.2
+    },
+    {
+     "name": "마가복음영해설교13장18-20.mp3",
+     "id": "10XijYFylBJRhDGHZk-BABr4rWqAbi5b8",
+     "mb": 55.8
+    },
+    {
+     "name": "마가복음영해설교13장21-23.mp3",
+     "id": "1q_zQnK-pg8_I0MulJJaybu4Sqqp4dtYQ",
+     "mb": 44.9
+    },
+    {
+     "name": "마가복음영해설교13장5-8.mp3",
+     "id": "1qxFsIRsHwqTx1SZGohqYubGrLJ_DgOiQ",
+     "mb": 50.5
+    },
+    {
+     "name": "마가복음영해설교1장1-5.mp3",
+     "id": "1wH51yOmWUjgTe9o37AB04jKbaVgfoQ90",
+     "mb": 49.7
+    },
+    {
+     "name": "마가복음영해설교1장12-20.mp3",
+     "id": "1TwCPnccE5usil878TmpQw_Zb9ng3BOco",
+     "mb": 46.5
+    },
+    {
+     "name": "마가복음영해설교1장21-28.mp3",
+     "id": "1geRgy80upOnMp9zFH9HYPm4_hSeqYWMB",
+     "mb": 47.4
+    },
+    {
+     "name": "마가복음영해설교1장29-34.mp3",
+     "id": "1hSVKOQxVTYFtzGwz0gji4oD1kGea7RG6",
+     "mb": 45.5
+    },
+    {
+     "name": "마가복음영해설교1장35-39.mp3",
+     "id": "1x1Fl96hidKsOHL1fE8R8Sd8mnYpjaZbj",
+     "mb": 47.4
+    },
+    {
+     "name": "마가복음영해설교1장40-45.mp3",
+     "id": "1IRf1jcgxs8ouqSH4F4R9cSkbZS-T9_Qv",
+     "mb": 47.4
+    },
+    {
+     "name": "마가복음영해설교1장6-11.mp3",
+     "id": "1-PxpghOha5SoUcCQno516sCrJTqZn1Yc",
+     "mb": 43.6
+    },
+    {
+     "name": "마가복음영해설교2장1-5.mp3",
+     "id": "1xgxwhsPn4cnyTZe0fBbODI3hOve_arZO",
+     "mb": 46.7
+    },
+    {
+     "name": "마가복음영해설교2장13-17.mp3",
+     "id": "1gNdWNp0w_08NKQ1Uyc7bU0f-jUpRp3-x",
+     "mb": 49.8
+    },
+    {
+     "name": "마가복음영해설교2장18-22.mp3",
+     "id": "1d8y7ko12iDE0rSzVqKk3O75E9GKuZ0QS",
+     "mb": 46.7
+    },
+    {
+     "name": "마가복음영해설교2장23-28.mp3",
+     "id": "1kZGpZBZyomfXiCfl9iaW85-eTC379bby",
+     "mb": 46.2
+    },
+    {
+     "name": "마가복음영해설교2장6-12.mp3",
+     "id": "1FnyZRIVkqsHJIkeRSfEpTQUYLJdeur-A",
+     "mb": 48.7
+    },
+    {
+     "name": "마가복음영해설교3장1-6.mp3",
+     "id": "11JOKHBVoxVVu1_AW3iWnFUb5eFsg7eoh",
+     "mb": 44.0
+    },
+    {
+     "name": "마가복음영해설교3장13-19.mp3",
+     "id": "1M16iVxBIH1ME-UxV46y32Wh0WWHA5RKH",
+     "mb": 51.1
+    },
+    {
+     "name": "마가복음영해설교3장20-26.mp3",
+     "id": "18ZoUh7TPp2D0pQA4Foq1WWo7jAdWnRXu",
+     "mb": 46.8
+    },
+    {
+     "name": "마가복음영해설교3장27-30.mp3",
+     "id": "1GOutGlsBDuZKBu8aJ-6mvqzMxoeUCfMO",
+     "mb": 47.1
+    },
+    {
+     "name": "마가복음영해설교3장31-35.mp3",
+     "id": "1yQ6VTHvO5VywXfJnzsM-6_IaG6Ib7s5g",
+     "mb": 42.3
+    },
+    {
+     "name": "마가복음영해설교3장7-12.mp3",
+     "id": "1aJ064HTvPW35h-kZdE3jwaTS620bv-LW",
+     "mb": 46.8
+    },
+    {
+     "name": "마가복음영해설교4장1-9.mp3",
+     "id": "1Jgv286-sKdpQK2VqsfiSCXr8iZ6Hsisr",
+     "mb": 51.0
+    },
+    {
+     "name": "마가복음영해설교4장10-13.mp3",
+     "id": "1Mg9PnDkqDbvHiQy4PTLZlNO_u80MMxG8",
+     "mb": 46.7
+    },
+    {
+     "name": "마가복음영해설교4장14-20.mp3",
+     "id": "1luXG8Q7Ae4bmg0tNQrJyJVgXw3VKw99s",
+     "mb": 46.0
+    },
+    {
+     "name": "마가복음영해설교4장21-25.mp3",
+     "id": "1eK_EFtQdXV-zf8yM1woSjyVXCB01FIXG",
+     "mb": 42.7
+    },
+    {
+     "name": "마가복음영해설교4장26-29.mp3",
+     "id": "1kwqkEV4uHn0uhHrqBcaucq1XWJLwJal7",
+     "mb": 51.2
+    },
+    {
+     "name": "마가복음영해설교4장30-34.mp3",
+     "id": "1VFj1uA00E46M6Vj8wkcAXFZeco0C5mvK",
+     "mb": 47.6
+    },
+    {
+     "name": "마가복음영해설교4장35-41.mp3",
+     "id": "1Tv3MzzECk9pwz7AM3v_p-HE_Ork8T2rd",
+     "mb": 48.1
+    },
+    {
+     "name": "마가복음영해설교5장1-5.mp3",
+     "id": "14f0eZrQ5YIseXvjv8RDs0FoOBM4UxhgK",
+     "mb": 50.3
+    },
+    {
+     "name": "마가복음영해설교5장11-15.mp3",
+     "id": "1HBkqhBGmC9zrqmsG9H78OBrqMVG19fNC",
+     "mb": 45.7
+    },
+    {
+     "name": "마가복음영해설교5장16-20.mp3",
+     "id": "16ncp6boIufMdCq_aMPOLE07C6BZ70jTd",
+     "mb": 45.6
+    },
+    {
+     "name": "마가복음영해설교5장21-24.mp3",
+     "id": "1He6RK7-eA8U4LTlf4G4y26sTPurudFGE",
+     "mb": 45.3
+    },
+    {
+     "name": "마가복음영해설교5장25-29.mp3",
+     "id": "1tppdIc17NUvHe08bWjTfhCvJxAqXfmdS",
+     "mb": 44.7
+    },
+    {
+     "name": "마가복음영해설교5장30-34.mp3",
+     "id": "1eXJw4j7yYfWz_bqYc-F_26xGI8hHwp9Z",
+     "mb": 44.5
+    },
+    {
+     "name": "마가복음영해설교5장35-39.mp3",
+     "id": "1BjEpQycGnx8lJxLce9Wfii5QN0_Zbdec",
+     "mb": 45.9
+    },
+    {
+     "name": "마가복음영해설교5장40-43.mp3",
+     "id": "1UVYtN18nC1EpZXKJxX-255ryEZnIjDjJ",
+     "mb": 44.7
+    },
+    {
+     "name": "마가복음영해설교5장6-10.mp3",
+     "id": "1gSTaOP0jwRGiA0LJZ-MYFfYcfp0Lnf_B",
+     "mb": 44.1
+    },
+    {
+     "name": "마가복음영해설교6장1-6.mp3",
+     "id": "1OYLOYaB3Cp5WOB_afVwNV77K3soDbqPk",
+     "mb": 49.4
+    },
+    {
+     "name": "마가복음영해설교6장10-13.mp3",
+     "id": "16KBHp16SWALUTcy52Id9bOms4c4ZOHAz",
+     "mb": 42.2
+    },
+    {
+     "name": "마가복음영해설교6장14-17.mp3",
+     "id": "1e2Y1Xz36OdkceRYprsi3xBZ-Bm7dD8Wl",
+     "mb": 46.1
+    },
+    {
+     "name": "마가복음영해설교6장18-23.mp3",
+     "id": "1M-PjY_gS5K1wx9NqH4zfL7NT_6XpULtN",
+     "mb": 47.4
+    },
+    {
+     "name": "마가복음영해설교6장24-29.mp3",
+     "id": "1PGienbQjHjx71Go7NcuoV4479ILr_f3u",
+     "mb": 43.9
+    },
+    {
+     "name": "마가복음영해설교6장30-34.mp3",
+     "id": "1KZXEXR-PEvV8xJr-cFqgRG9A3iKckg8X",
+     "mb": 44.9
+    },
+    {
+     "name": "마가복음영해설교6장35-38.mp3",
+     "id": "1RKyC-3p4NV5jbk9KcCwcWFMJPyevaLBN",
+     "mb": 47.3
+    },
+    {
+     "name": "마가복음영해설교6장39-44.mp3",
+     "id": "1a-SbrsLF3eKewdZi4BYxCaQWiB0CdEJ7",
+     "mb": 45.5
+    },
+    {
+     "name": "마가복음영해설교6장45-48.mp3",
+     "id": "16nkoh-B_hlbdFuhCtJ8ImV7rTaetynAg",
+     "mb": 49.4
+    },
+    {
+     "name": "마가복음영해설교6장49-52.mp3",
+     "id": "1VveLxjx6koL28in9UWXVRMqwun9N1v9g",
+     "mb": 47.0
+    },
+    {
+     "name": "마가복음영해설교6장53-56.mp3",
+     "id": "1CoujOzpo3IwyjRhAkmdo5MGuVVbMUdOb",
+     "mb": 49.1
+    },
+    {
+     "name": "마가복음영해설교6장7-9.mp3",
+     "id": "1lLSX0RvPy0Arv1IOwMcOjrE92bXtlgYL",
+     "mb": 49.4
+    },
+    {
+     "name": "마가복음영해설교7장1-4.mp3",
+     "id": "1t9CpQs_4y5Qnc8hrEmSQC4hwXCQCdoBC",
+     "mb": 48.4
+    },
+    {
+     "name": "마가복음영해설교7장14-19.mp3",
+     "id": "1_w5ucE9_DbQeYCbhBmSzJ3Yj8FCjhOwz",
+     "mb": 43.7
+    },
+    {
+     "name": "마가복음영해설교7장20-23.mp3",
+     "id": "1i39jYGEvC9-yZ3gQzZsEwF9cSZxSahwo",
+     "mb": 45.8
+    },
+    {
+     "name": "마가복음영해설교7장24-30.mp3",
+     "id": "1wEnObu-CHAeFlu4AtA8wswvCIwXrJ387",
+     "mb": 53.7
+    },
+    {
+     "name": "마가복음영해설교7장31-35.mp3",
+     "id": "1IT2frj6BdIYV5Pp6fcA0DQs_Cs1HYNWA",
+     "mb": 45.6
+    },
+    {
+     "name": "마가복음영해설교7장36-37.mp3",
+     "id": "1v3hju1Y_lM2iFcWkFROuzTwl0NGM-ko4",
+     "mb": 43.0
+    },
+    {
+     "name": "마가복음영해설교7장5-8.mp3",
+     "id": "166giWSwEiglrWKE65ThCMeJudF1_0NDY",
+     "mb": 47.9
+    },
+    {
+     "name": "마가복음영해설교7장9-13.mp3",
+     "id": "1ubYM-lAZqRm26M22bgEIjQqojIc0LDbG",
+     "mb": 42.5
+    },
+    {
+     "name": "마가복음영해설교8장1-5.mp3",
+     "id": "135EKE_L6bOEAzBxQ-hjICa_CagJvdeH0",
+     "mb": 46.1
+    },
+    {
+     "name": "마가복음영해설교8장11-16.mp3",
+     "id": "1ica_KNZDtazDfl8A-jTfifGbqd-fKvqf",
+     "mb": 45.1
+    },
+    {
+     "name": "마가복음영해설교8장17-21.mp3",
+     "id": "13TGUiJ8FmNI7Bn_Okr02bo5pX0vjr_lT",
+     "mb": 47.6
+    },
+    {
+     "name": "마가복음영해설교8장22-26.mp3",
+     "id": "1CxmyCOUFal1Kk1RJ5Pfghpd20qHDfBII",
+     "mb": 42.9
+    },
+    {
+     "name": "마가복음영해설교8장27-30.mp3",
+     "id": "1UhVA0mYBDJHTrDwmo6nzWl3AnD1zlr0B",
+     "mb": 50.1
+    },
+    {
+     "name": "마가복음영해설교8장31-33.mp3",
+     "id": "1uCH-ggICg8rQZfkLu6lrkSBZMk5odPA-",
+     "mb": 50.6
+    },
+    {
+     "name": "마가복음영해설교8장34-38.mp3",
+     "id": "1ywZLrXYSz8YOR3-Amt0JxCbRRPzd9Ue7",
+     "mb": 45.0
+    },
+    {
+     "name": "마가복음영해설교8장6-10.mp3",
+     "id": "1S3Vau6z8ifyRt-xXbzBU4zP0snJWsvZy",
+     "mb": 46.5
+    },
+    {
+     "name": "마가복음영해설교9장1-3.mp3",
+     "id": "1Zlv-bQbbqSEQTf9s92j7opuEIQdP0NDY",
+     "mb": 46.1
+    },
+    {
+     "name": "마가복음영해설교9장14-18.mp3",
+     "id": "1loQ-zzAz6yJSLGBrk3gfX4wDCqdvVMmd",
+     "mb": 46.3
+    },
+    {
+     "name": "마가복음영해설교9장19-24.mp3",
+     "id": "1ghHVruE-1JDqKcryVVeinQQzxy3RHmxA",
+     "mb": 46.6
+    },
+    {
+     "name": "마가복음영해설교9장25-29.mp3",
+     "id": "1uqsmXA7wtwZVBQU9Y46NTJCnw_ZiCZnS",
+     "mb": 47.6
+    },
+    {
+     "name": "마가복음영해설교9장30-32.mp3",
+     "id": "1SC3OBc6ID9G9nVDuGU2T91jp06tqhKyR",
+     "mb": 46.0
+    },
+    {
+     "name": "마가복음영해설교9장33-37.mp3",
+     "id": "1eH-uwWxqWCVSTUxqaoq453xsa4ro2AVe",
+     "mb": 47.5
+    },
+    {
+     "name": "마가복음영해설교9장38-41.mp3",
+     "id": "13nntARrT0XLmzCJ9tzOighssQPfyQBDS",
+     "mb": 45.9
+    },
+    {
+     "name": "마가복음영해설교9장4-8.mp3",
+     "id": "1UkOZ-G1dE4iEYciCwBXgyi47LET6dueX",
+     "mb": 46.3
+    },
+    {
+     "name": "마가복음영해설교9장42-46.mp3",
+     "id": "1dpugRoMfXa7DXixXIllWo17qrTqe7KwV",
+     "mb": 46.1
+    },
+    {
+     "name": "마가복음영해설교9장47-50.mp3",
+     "id": "1tGto7juEWtQU_0Aknckap-G5W3F77Kju",
+     "mb": 46.0
+    },
+    {
+     "name": "마가복음영해설교9장9-13.mp3",
+     "id": "1VA-4a13XJDDIuvoDd1wVfMpKWdPw8Ueu",
+     "mb": 45.4
+    }
+   ]
+  },
+  "누가복음": {
+   "folder_id": "1CQQeHbJXHL5QnWL1sFBpoY7W6HqJbGb5",
+   "files": [
+    {
+     "name": "누가복음영해설교1장1-4.mp3",
+     "id": "1uxF2a-TUwlPHKbtPJajLZqIcHe_P5SmG",
+     "mb": 51.8
+    },
+    {
+     "name": "누가복음영해설교1장11-17.mp3",
+     "id": "1lKbYzhkX5Vgcsvozr0KBKIyjvIaNxjw8",
+     "mb": 51.7
+    },
+    {
+     "name": "누가복음영해설교1장18-25.mp3",
+     "id": "1alLmRj0lutBVIg8btYbekR8gP8hXsmsU",
+     "mb": 50.3
+    },
+    {
+     "name": "누가복음영해설교1장26-33.mp3",
+     "id": "1-aMfUexNSvtk1CMBXK16Tu_Tt9Yqv6WV",
+     "mb": 50.9
+    },
+    {
+     "name": "누가복음영해설교1장34-38.mp3",
+     "id": "1BN-VCLfx0v5s8-bzu0141a0Adaz0IN7E",
+     "mb": 44.8
+    },
+    {
+     "name": "누가복음영해설교1장39-48.mp3",
+     "id": "1Y432-g-dRFgv-mwkXm2RXZGwGtXW56ip",
+     "mb": 48.0
+    },
+    {
+     "name": "누가복음영해설교1장49-55.mp3",
+     "id": "1W1FNH9volMWdr_sv1dFbIKhxXKgm4lNH",
+     "mb": 53.7
+    },
+    {
+     "name": "누가복음영해설교1장5-10.mp3",
+     "id": "1gw5ofa87yHXdydSA_MxRS0N_Sex8loqI",
+     "mb": 49.1
+    },
+    {
+     "name": "누가복음영해설교1장56-66.mp3",
+     "id": "1nD0KG8bAAUHmP0vnCVNhdlTnVrkJjFMh",
+     "mb": 48.8
+    },
+    {
+     "name": "누가복음영해설교1장67-75.mp3",
+     "id": "1fi58sSeTTpED4RE_BKDLr4YR3I87MtJy",
+     "mb": 51.1
+    },
+    {
+     "name": "누가복음영해설교1장76-80.mp3",
+     "id": "1fvWs6lNfDskXre6RTaNKMH29YDS4c_L-",
+     "mb": 46.9
+    },
+    {
+     "name": "누가복음영해설교2장1-7.mp3",
+     "id": "1LGOnJJFEeYK68Z8x4UoNzmO-UCuSRdKi",
+     "mb": 49.6
+    },
+    {
+     "name": "누가복음영해설교2장15-20.mp3",
+     "id": "17WJ1_-e74-sbs_Og2MUAUsgR_6s0kAPE",
+     "mb": 45.3
+    },
+    {
+     "name": "누가복음영해설교2장21-24.mp3",
+     "id": "1sRqzOqJwl803DKN3N0v1hSeJm3pIEOO_",
+     "mb": 49.5
+    },
+    {
+     "name": "누가복음영해설교2장25-29.mp3",
+     "id": "1EjtrmExw4QnIJa87DZKVvJ-vW_FYzDW_",
+     "mb": 50.1
+    },
+    {
+     "name": "누가복음영해설교2장30-35.mp3",
+     "id": "1k_O7JXRRC9UHitKoWEtPyx9_-ablRvrk",
+     "mb": 41.6
+    },
+    {
+     "name": "누가복음영해설교2장36-38.mp3",
+     "id": "1VXELlhuzwnMs7VlBpaY0qGxWxXlvBOEP",
+     "mb": 36.8
+    },
+    {
+     "name": "누가복음영해설교2장39-47.mp3",
+     "id": "1PBTCCRtV9jNv4G_7T_bF0EkPDP530hDN",
+     "mb": 45.6
+    },
+    {
+     "name": "누가복음영해설교2장8-14.mp3",
+     "id": "1X1-7ucSpYGFOTIkasiTwnOnr-0yqd3Yr",
+     "mb": 47.8
+    }
+   ]
+  },
+  "계시록": {
+   "folder_id": "1_d1DFj98a1hdlUwaBmYx_4KL6lxFaqgE",
+   "files": [
+    {
+     "name": "계시록1장1-3.mp3",
+     "id": "10OPZOrg1o1DgWCQYdhdA7jt_5MGLrxIv",
+     "mb": 44.1
+    },
+    {
+     "name": "계시록영해설교10장1-7.mp3",
+     "id": "1gQYOIFj3-3JyUCbEiWau2kxSwKEIoGU0",
+     "mb": 42.9
+    },
+    {
+     "name": "계시록영해설교10장8-11.mp3",
+     "id": "1r2zPaMqWuQqIga_BbXdEemPTF9cRykLZ",
+     "mb": 45.5
+    },
+    {
+     "name": "계시록영해설교11장1-5.mp3",
+     "id": "11waOgl7zgFTFydGHtAxzBn8nWsgL6Ii8",
+     "mb": 49.1
+    },
+    {
+     "name": "계시록영해설교11장10-14.mp3",
+     "id": "1ezGYvp_j2Hl1J9zES0q1WnuWH0477UiG",
+     "mb": 47.6
+    },
+    {
+     "name": "계시록영해설교11장15-19.mp3",
+     "id": "134Qt2QpNHXSW_A2ZvUGMnLWwZB26UTjB",
+     "mb": 48.4
+    },
+    {
+     "name": "계시록영해설교11장6-9.mp3",
+     "id": "1nY9JfLicD9LnAjAWS8X38y42da3EuhnF",
+     "mb": 47.6
+    },
+    {
+     "name": "계시록영해설교12장1-6.mp3",
+     "id": "1wz9l-TS0hCBbfTe33mrvxqEzEtRmJg79",
+     "mb": 54.0
+    },
+    {
+     "name": "계시록영해설교12장13-17.mp3",
+     "id": "1TvxWAhpNEVeTE14xiaIQ_kx5CtMDjK9B",
+     "mb": 46.0
+    },
+    {
+     "name": "계시록영해설교12장7-12.mp3",
+     "id": "12b1DgDkiqTZQCJPBLmYweY7QCP7wvwra",
+     "mb": 45.2
+    },
+    {
+     "name": "계시록영해설교13장1-4.mp3",
+     "id": "1ew8SaKpy9QmwC6McbElwLEAYplm-lg1c",
+     "mb": 49.9
+    },
+    {
+     "name": "계시록영해설교13장11-14.mp3",
+     "id": "1vj9lITcGTBHLvWfYreqdxF_gNIF9lW7S",
+     "mb": 47.6
+    },
+    {
+     "name": "계시록영해설교13장15-18.mp3",
+     "id": "1BEfVVUnLlW93aDqUkQPZLtIrtmEtz2UI",
+     "mb": 41.1
+    },
+    {
+     "name": "계시록영해설교13장5-10.mp3",
+     "id": "1mdApCszsbAYGf0nhTt-uGhalJvvmdjSH",
+     "mb": 48.2
+    },
+    {
+     "name": "계시록영해설교14장1-5.mp3",
+     "id": "1nznKlpfYwAommrZaIcdbIjTCgyOgVWGY",
+     "mb": 49.1
+    },
+    {
+     "name": "계시록영해설교14장13-16.mp3",
+     "id": "1c_tUDBf4akjdP5CybBLDfTSyOqihUg0F",
+     "mb": 47.1
+    },
+    {
+     "name": "계시록영해설교14장17-20.mp3",
+     "id": "11Ixn4RJR8WTUR8W8oWuxWNkc3aH4--4o",
+     "mb": 49.6
+    },
+    {
+     "name": "계시록영해설교14장6-8.mp3",
+     "id": "1zu0cm9_SUNhkks3jwhxOaNUky4EujPW6",
+     "mb": 47.9
+    },
+    {
+     "name": "계시록영해설교14장9-12.mp3",
+     "id": "1BgTqPz621aGG_K2lJiG-WYDgDn2FCw5c",
+     "mb": 42.8
+    },
+    {
+     "name": "계시록영해설교15장1-4.mp3",
+     "id": "1UUE8-EaL1wS2fFEEStxugGMAK8D-0lwj",
+     "mb": 54.0
+    },
+    {
+     "name": "계시록영해설교15장5-8.mp3",
+     "id": "1BpvZL_yhxBPwYh2EwcqOSihleTjFxLx2",
+     "mb": 52.8
+    },
+    {
+     "name": "계시록영해설교16장1-7.mp3",
+     "id": "15hdbK7t52dahp_CjRqUh2RBtQtiLqKMv",
+     "mb": 52.2
+    },
+    {
+     "name": "계시록영해설교16장13-16.mp3",
+     "id": "18odoZD01sLQuFHFVYDY4ezILoYJ9AAFQ",
+     "mb": 49.1
+    },
+    {
+     "name": "계시록영해설교16장17-21.mp3",
+     "id": "13LaXyheRiM0t7d2FEp7goKlaRYTcm6ko",
+     "mb": 49.2
+    },
+    {
+     "name": "계시록영해설교16장8-12.mp3",
+     "id": "1pxrOp86ThkcQWfWThVXJ9_3SRtw9mMGe",
+     "mb": 52.3
+    },
+    {
+     "name": "계시록영해설교17장1-5.mp3",
+     "id": "1SWLDgHq72i13KSCQI6L-affwMjzc3QFJ",
+     "mb": 46.4
+    },
+    {
+     "name": "계시록영해설교17장12-18.mp3",
+     "id": "1GGgEnI_gRoOnPsJ6VhtmCFBm0CikMTaz",
+     "mb": 44.7
+    },
+    {
+     "name": "계시록영해설교17장6-11.mp3",
+     "id": "1hphF7A2yMxKetI9gQHAMdP48dXUu9opJ",
+     "mb": 47.3
+    },
+    {
+     "name": "계시록영해설교18장1-3.mp3",
+     "id": "11LV3AdIbGJHRee_wglMBJhusjpGb3zjP",
+     "mb": 46.3
+    },
+    {
+     "name": "계시록영해설교18장15-20.mp3",
+     "id": "15mQYVvbhkeGRaAGfsp5017_xVU_t081F",
+     "mb": 43.2
+    },
+    {
+     "name": "계시록영해설교18장21-24.mp3",
+     "id": "1lfnS63IkDVZ62FZivCIuTUzB6GbMllOn",
+     "mb": 45.5
+    },
+    {
+     "name": "계시록영해설교18장4-8.mp3",
+     "id": "1HBNzdVQuoRvCE6s3NKu9uVzadWFGRzGQ",
+     "mb": 46.4
+    },
+    {
+     "name": "계시록영해설교18장9-14.mp3",
+     "id": "1Cjn1g6NFZ3jVklWEn8qaTKqEWYyhRuQn",
+     "mb": 50.0
+    },
+    {
+     "name": "계시록영해설교19장1-5.mp3",
+     "id": "18Sv4qP0N1GpuLU4ACu79Wi2OttRrL9aK",
+     "mb": 41.5
+    },
+    {
+     "name": "계시록영해설교19장11-16.mp3",
+     "id": "1GUU6dXBkLoqSdsZDSoTTZV66J-2iHY8B",
+     "mb": 49.5
+    },
+    {
+     "name": "계시록영해설교19장17-21.mp3",
+     "id": "1SQPdUefzhamrlHdnRhwZq9gwItwzVIRt",
+     "mb": 45.0
+    },
+    {
+     "name": "계시록영해설교19장6-10.mp3",
+     "id": "1UuuI4Mp_XXPQbd84aJ4fRxT2pWHaI0Ft",
+     "mb": 44.1
+    },
+    {
+     "name": "계시록영해설교1장12-16.mp3",
+     "id": "1nfwhIBu_NK4ZPfgdsQhWtcEFxbZJ4Ak3",
+     "mb": 54.6
+    },
+    {
+     "name": "계시록영해설교1장17-20.mp3",
+     "id": "1AYOIgnrfTNg087TKozLLjgAkBbvgiUGf",
+     "mb": 40.0
+    },
+    {
+     "name": "계시록영해설교1장4-6.mp3",
+     "id": "1Ang-68oA1ojTgQaDOfNpY6rgSuzQWhAo",
+     "mb": 42.5
+    },
+    {
+     "name": "계시록영해설교1장7-11.mp3",
+     "id": "1lhIy-s-V7XFhY_GTk0JiAlKxCVRiUjCd",
+     "mb": 43.0
+    },
+    {
+     "name": "계시록영해설교20장1-5.mp3",
+     "id": "1pa-dG9ZLBBj16ljIYdSLE1pmNbb1b-VO",
+     "mb": 48.3
+    },
+    {
+     "name": "계시록영해설교20장11-15.mp3",
+     "id": "18-CuC6NoThIz85HWtKfqFB8MMqPhCQ5n",
+     "mb": 47.4
+    },
+    {
+     "name": "계시록영해설교20장6-10.mp3",
+     "id": "1mfJJpLzHMW3DYzo4ZTs85WRuwLKlc7Na",
+     "mb": 45.3
+    },
+    {
+     "name": "계시록영해설교21장1-4.mp3",
+     "id": "1613D960oiqMuN-KGDabjrmK64yaXfnD5",
+     "mb": 46.6
+    },
+    {
+     "name": "계시록영해설교21장15-21.mp3",
+     "id": "1elsKTHrjWt4vzU9suMwkkbwakebT4Jya",
+     "mb": 44.9
+    },
+    {
+     "name": "계시록영해설교21장22-27.mp3",
+     "id": "1Hb59L3Y70Hz_I5MI5-JBO4tygUIb868T",
+     "mb": 43.0
+    },
+    {
+     "name": "계시록영해설교21장5-8.mp3",
+     "id": "1wRsAizhVA0DveUG7RqS8WL9fhOzfeFYV",
+     "mb": 43.8
+    },
+    {
+     "name": "계시록영해설교21장9-14.mp3",
+     "id": "1y-VLSQeY7OsCWNoNlpEd_-vmfmFV8tLk",
+     "mb": 50.0
+    },
+    {
+     "name": "계시록영해설교22장1-7.mp3",
+     "id": "1xCFWHRIvtdeLLkp2J9cpF6_csUFpb4CC",
+     "mb": 43.6
+    },
+    {
+     "name": "계시록영해설교22장8-15.mp3",
+     "id": "1dYl70NU48rMnQY5aL1SI-2BQrMhFvrZg",
+     "mb": 46.2
+    },
+    {
+     "name": "계시록영해설교2장1-7.mp3",
+     "id": "10c3FiO_5BPDjcXTGOHyWr7_vwF7CQ0Bp",
+     "mb": 46.9
+    },
+    {
+     "name": "계시록영해설교2장12-17.mp3",
+     "id": "1UkBYXOJ8fuS4zq3hAPZqgfTbRFbxD6wN",
+     "mb": 49.5
+    },
+    {
+     "name": "계시록영해설교2장18-23.mp3",
+     "id": "1PBFpVepxoairSQ2GJHnjMKfMoJEutNzi",
+     "mb": 46.8
+    },
+    {
+     "name": "계시록영해설교2장24-29.mp3",
+     "id": "1RNqYWqJHWjoVno1wdBN6NZdb9fPBSWvf",
+     "mb": 44.7
+    },
+    {
+     "name": "계시록영해설교2장8-11.mp3",
+     "id": "16JVdgQn01hlkWOUZslHr8CBu3jcHkBJf",
+     "mb": 52.1
+    },
+    {
+     "name": "계시록영해설교3장1-6.mp3",
+     "id": "1WIEduRhTP-VpwlyZiU3RjUPAM1vL6shE",
+     "mb": 42.9
+    },
+    {
+     "name": "계시록영해설교3장10-13.mp3",
+     "id": "1eNdiFjhIFwr765rWd1m2SsT_HbQzEOLy",
+     "mb": 44.5
+    },
+    {
+     "name": "계시록영해설교3장14-17.mp3",
+     "id": "1nhMivmfRUdfLE8SO49LJIV_AnmYwgqUi",
+     "mb": 45.8
+    },
+    {
+     "name": "계시록영해설교3장18-22.mp3",
+     "id": "1LWystmPBhb_I7W5UEUkEdBK5ZGYMGN64",
+     "mb": 46.9
+    },
+    {
+     "name": "계시록영해설교3장7-9.mp3",
+     "id": "14QyICnLThSYAXzIsA01vPDM6v4E39ZHE",
+     "mb": 47.5
+    },
+    {
+     "name": "계시록영해설교4장1-5.mp3",
+     "id": "1UUTGrv6wqfZVRCcu2l0gBsZNz7oI4-K4",
+     "mb": 51.4
+    },
+    {
+     "name": "계시록영해설교4장6-11.mp3",
+     "id": "1n1bOLHP5X_kWCuSFg4nDrw6yY29BpDnL",
+     "mb": 46.5
+    },
+    {
+     "name": "계시록영해설교5장1-5.mp3",
+     "id": "1xznGcBUw6eCNB4MVYrECy9VdW92cfeEE",
+     "mb": 46.4
+    },
+    {
+     "name": "계시록영해설교5장11-14.mp3",
+     "id": "1FFN23aw6MUmORugOW-aE0KEPG67cjGgU",
+     "mb": 48.2
+    },
+    {
+     "name": "계시록영해설교5장6-10.mp3",
+     "id": "1Lg9g_Ea5s7pkj7rNTJwTYcyyKomU2zOV",
+     "mb": 49.8
+    },
+    {
+     "name": "계시록영해설교6장1-6.mp3",
+     "id": "12w7JBUZjeD3dmzRGoARSv7K3ktj_HeaU",
+     "mb": 46.9
+    },
+    {
+     "name": "계시록영해설교6장12-17.mp3",
+     "id": "1RHyfXzuyK51lIZOC-fDMf9rxyruLtunv",
+     "mb": 52.7
+    },
+    {
+     "name": "계시록영해설교6장7-11.mp3",
+     "id": "1ymrkgolDrj_6PoI8MRKnyOh-JF1ojp2y",
+     "mb": 46.6
+    },
+    {
+     "name": "계시록영해설교7장1-4.mp3",
+     "id": "1QzP1RCnCfX7HLYBFgcdJv9f5q8GZICKG",
+     "mb": 48.0
+    },
+    {
+     "name": "계시록영해설교7장13-17.mp3",
+     "id": "1hCBtnxbmB3GgrrOPXzfgr5qq1ONtFEfQ",
+     "mb": 45.3
+    },
+    {
+     "name": "계시록영해설교7장5-8.mp3",
+     "id": "1OrE0fXNReBXx_JepAVeL6ovPMeJriPHJ",
+     "mb": 51.9
+    },
+    {
+     "name": "계시록영해설교7장9-12.mp3",
+     "id": "1s4Y1odbmpq_l_Xs-ixdsYP7V8Y-Jivjw",
+     "mb": 49.7
+    },
+    {
+     "name": "계시록영해설교8장1-5.mp3",
+     "id": "1JJYT2zvhx5Ul5hTRjSpkVUgK3jHwDRTh",
+     "mb": 51.2
+    },
+    {
+     "name": "계시록영해설교8장10-13.mp3",
+     "id": "1qsuaZXGxZU8uwC4QWpDLP4NjbuGevGzB",
+     "mb": 51.9
+    },
+    {
+     "name": "계시록영해설교8장6-9.mp3",
+     "id": "1E0s3Ma5qoRwZqwBSY17w9ig9rRzwn4vu",
+     "mb": 50.4
+    },
+    {
+     "name": "계시록영해설교9장1-6.mp3",
+     "id": "1a3OoGr4t54AMwvDNuGOH7-ysVW45WaeI",
+     "mb": 45.6
+    },
+    {
+     "name": "계시록영해설교9장12-17.mp3",
+     "id": "18dyx-uIfLEPrFPQQbaWSzNBNjZh6LfFT",
+     "mb": 51.1
+    },
+    {
+     "name": "계시록영해설교9장18-21.mp3",
+     "id": "1EXAvn5yD_VFsh8DHoC_ALz_zC9t4lgzU",
+     "mb": 47.8
+    },
+    {
+     "name": "계시록영해설교9장7-11.mp3",
+     "id": "1Ei20-mxCixEg1_w5uH_rrQQzcGqKHmuz",
+     "mb": 49.4
+    }
+   ]
+  },
+  "마태복음": {
+   "folder_id": "1rKdWPTqbqu8DKNV2dymtWLwG13d6LdMU",
+   "files": [
+    {
+     "name": "마태복음영해설교10장1-4.mp3",
+     "id": "17iJdycQ0J8Qbn-juwRCgwvYPTxHFmqTc",
+     "mb": 60.3
+    },
+    {
+     "name": "마태복음영해설교10장11-15.mp3",
+     "id": "1SUHjJDFE3MzpzQB6EX9anfM6TORcMCyO",
+     "mb": 47.3
+    },
+    {
+     "name": "마태복음영해설교10장16-20.mp3",
+     "id": "1g-lckj0QrD6F2HRf77SaGTszg4AAJi1P",
+     "mb": 47.5
+    },
+    {
+     "name": "마태복음영해설교10장21-23.mp3",
+     "id": "1mwmCcnzJBONAV50xsrMYxd6TMy3PdKV1",
+     "mb": 40.0
+    },
+    {
+     "name": "마태복음영해설교10장24-27.mp3",
+     "id": "13dCDjbvdv2Am3txYbZiVyevciYty1dGQ",
+     "mb": 42.4
+    },
+    {
+     "name": "마태복음영해설교10장28-33.mp3",
+     "id": "1uOpm5yyph02r0yZPiXuY2SJkqqj46mI-",
+     "mb": 42.6
+    },
+    {
+     "name": "마태복음영해설교10장34-36.mp3",
+     "id": "193JebYtr69JmhAQQ0Pko2do11F9_waQK",
+     "mb": 39.7
+    },
+    {
+     "name": "마태복음영해설교10장37-39.mp3",
+     "id": "1oVp6JKhWn4Bi9Z5ZqTFYfJOkxJabpv0A",
+     "mb": 42.2
+    },
+    {
+     "name": "마태복음영해설교10장40-42.mp3",
+     "id": "1uOBgqdTcRhtZpypxg78oda-OaVAylB04",
+     "mb": 33.4
+    },
+    {
+     "name": "마태복음영해설교10장5-8.mp3",
+     "id": "1zuI4amQ8Me78_ZU86jksIHfqf7mVp_0L",
+     "mb": 62.8
+    },
+    {
+     "name": "마태복음영해설교10장9-10.mp3",
+     "id": "1ROu1NrpwkMQIealqWjhG2SD_YLDY-wB2",
+     "mb": 47.3
+    },
+    {
+     "name": "마태복음영해설교11장1-6.mp3",
+     "id": "1nGWIfCQDu_Mj3pCnlOLCTfaXncQVFZXw",
+     "mb": 42.2
+    },
+    {
+     "name": "마태복음영해설교11장11-15.mp3",
+     "id": "1dk0rDlJ50Ps4yu6N9NYCLcGLFnV3T18c",
+     "mb": 35.2
+    },
+    {
+     "name": "마태복음영해설교11장16-19.mp3",
+     "id": "1ttKiIBHeH-zysPJ2CayKzL_BgCplN8PV",
+     "mb": 37.7
+    },
+    {
+     "name": "마태복음영해설교11장20-24.mp3",
+     "id": "1g8UkFMwbB-rnEcX09pS8cKOqTPN-3sr4",
+     "mb": 41.7
+    },
+    {
+     "name": "마태복음영해설교11장25-30.mp3",
+     "id": "1Dx4ujdL0zpfx66EyZ_3p7s82OgqfjWDV",
+     "mb": 41.0
+    },
+    {
+     "name": "마태복음영해설교11장7-10.mp3",
+     "id": "1RlUnjfTvmCFDY9FWPJ3tTO5h0szF4plC",
+     "mb": 40.8
+    },
+    {
+     "name": "마태복음영해설교12장1-3.mp3",
+     "id": "1YlZNVfdCeeo23oWR9bdskF7M_gWpBuou",
+     "mb": 42.4
+    },
+    {
+     "name": "마태복음영해설교12장14-21.mp3",
+     "id": "1qo9RXDRvZ_loLkHGU4DymjSgwkhFfA4a",
+     "mb": 39.9
+    },
+    {
+     "name": "마태복음영해설교12장22-28.mp3",
+     "id": "1N8I2ERnW6beWDyuNjKckQWwri9hWEMsi",
+     "mb": 43.3
+    },
+    {
+     "name": "마태복음영해설교12장29-32.mp3",
+     "id": "1VL2l3JGtk3yczJCur4Hy1-LSKkwGAWkA",
+     "mb": 41.0
+    },
+    {
+     "name": "마태복음영해설교12장33-37.mp3",
+     "id": "1yQ8y1-BDj3ZSdV6a79eZlFYyRINXuBEU",
+     "mb": 43.6
+    },
+    {
+     "name": "마태복음영해설교12장38-42.mp3",
+     "id": "15Mt70F_vg-8O9uw_uF6G-EktrVNdhOkV",
+     "mb": 40.8
+    },
+    {
+     "name": "마태복음영해설교12장4-8.mp3",
+     "id": "11BrIeJnZxDV77QoWLo4Oe1SO0jpGYeZg",
+     "mb": 31.8
+    },
+    {
+     "name": "마태복음영해설교12장43-45.mp3",
+     "id": "16XvkP7iasyKBxRBBBr88imHaExCBjQRy",
+     "mb": 39.7
+    },
+    {
+     "name": "마태복음영해설교12장46-50.mp3",
+     "id": "1W40NTR-Z2GCVk_uBm9bIN-P7M1wq_cSY",
+     "mb": 38.3
+    },
+    {
+     "name": "마태복음영해설교12장9-13.mp3",
+     "id": "1-XXHjuNb99L-OzFxKWzrEDgiyi9xRZNX",
+     "mb": 43.6
+    },
+    {
+     "name": "마태복음영해설교13장1-9.mp3",
+     "id": "1G8qMs0zFJwxdnY9do-NULTYM5nIl9vT5",
+     "mb": 40.1
+    },
+    {
+     "name": "마태복음영해설교13장10-17.mp3",
+     "id": "1aCqTIJykPhWpApQz2KI5H-dTUHPTgIjd",
+     "mb": 36.9
+    },
+    {
+     "name": "마태복음영해설교13장18-23.mp3",
+     "id": "1e58uU2T9IfMqn88JuCA60wfUzTg1mCCF",
+     "mb": 42.3
+    },
+    {
+     "name": "마태복음영해설교13장24-30.mp3",
+     "id": "1e2id0ksxitV0v60Ltgb-H2w4U0O60to5",
+     "mb": 44.9
+    },
+    {
+     "name": "마태복음영해설교13장31-35.mp3",
+     "id": "1BEFupsNL9aS7XQeY9gfebFQEvOA_tpTQ",
+     "mb": 42.4
+    },
+    {
+     "name": "마태복음영해설교13장36-43.mp3",
+     "id": "1o83MJsgYWM7GGVySt4td0lHK9tPpc2J7",
+     "mb": 48.2
+    },
+    {
+     "name": "마태복음영해설교13장44-52.mp3",
+     "id": "1EWXLvg3Vn-CqDTkEs4zeK08iu17Gal2u",
+     "mb": 42.4
+    },
+    {
+     "name": "마태복음영해설교13장53-58.mp3",
+     "id": "14MbBvdkleu5aiCtwEIJtaCJ8_o9QwZUQ",
+     "mb": 48.5
+    },
+    {
+     "name": "마태복음영해설교14장1-5.mp3",
+     "id": "1xWYTSgv6zLFpK72hooH2X9iBg3Xg1rnP",
+     "mb": 37.6
+    },
+    {
+     "name": "마태복음영해설교14장13-16.mp3",
+     "id": "1rkvF0vSlVhCsRFEGe1EWZ2UXh8WOia6d",
+     "mb": 46.6
+    },
+    {
+     "name": "마태복음영해설교14장17-21.mp3",
+     "id": "16-V4D1HhYfJwch-bh01lWhJvtgJ4kJrB",
+     "mb": 43.4
+    },
+    {
+     "name": "마태복음영해설교14장22-27.mp3",
+     "id": "1azW-RIpBmUqJhHUHY_fUKDX9v4EysZeU",
+     "mb": 43.8
+    },
+    {
+     "name": "마태복음영해설교14장28-36.mp3",
+     "id": "16qtn6-NoCrS0G690XrP-QLix5FSQyNlp",
+     "mb": 45.7
+    },
+    {
+     "name": "마태복음영해설교14장6-12.mp3",
+     "id": "1vrV1vT0Gr3eXr0--CWh1UOTZEpvPr6tm",
+     "mb": 48.9
+    },
+    {
+     "name": "마태복음영해설교15장1-6절.mp3",
+     "id": "1NTPNKrXbOOnJGKL2SRGgB_SKVAGEiYew",
+     "mb": 38.8
+    },
+    {
+     "name": "마태복음영해설교15장15-20.mp3",
+     "id": "1WmBqZy587QJFTUoHU6EFZuVrHVAqZTu_",
+     "mb": 40.8
+    },
+    {
+     "name": "마태복음영해설교15장21-28.mp3",
+     "id": "1AMJH9vSZLHp8Fe3ibIRvJQRoUHpIukd-",
+     "mb": 45.5
+    },
+    {
+     "name": "마태복음영해설교15장29-31.mp3",
+     "id": "195pBnXSJuyw5M691ZR-_9G2C2sVRC3OF",
+     "mb": 43.2
+    },
+    {
+     "name": "마태복음영해설교15장32-39.mp3",
+     "id": "1gp7MSyqwNBXiX92WnDVQLIX4vp7DZHqK",
+     "mb": 44.0
+    },
+    {
+     "name": "마태복음영해설교15장7-14.mp3",
+     "id": "1Rqw1a4ZoBNVhJkWNF4lcEjMpWdFQOXXU",
+     "mb": 40.2
+    },
+    {
+     "name": "마태복음영해설교16장1-4.mp3",
+     "id": "1-GW03hJWuHwbYVFUW-s97RuztS-biZIt",
+     "mb": 44.6
+    },
+    {
+     "name": "마태복음영해설교16장13-20.mp3",
+     "id": "1QbuO0f9XZcVCze83_AQL7gJs4LeF_Qel",
+     "mb": 45.3
+    },
+    {
+     "name": "마태복음영해설교16장21-24.mp3",
+     "id": "1zthZdwTeB15IY6WoD9QBPUyOm-ZjcOkh",
+     "mb": 45.9
+    },
+    {
+     "name": "마태복음영해설교16장25-28.mp3",
+     "id": "1bh4AKH7OGUh9oFUkDMP5RbJEe2P7-LSP",
+     "mb": 47.5
+    },
+    {
+     "name": "마태복음영해설교16장5-12.mp3",
+     "id": "1WVfuntHUXzmcUxUdgVPrDSqmbO_P_joQ",
+     "mb": 40.6
+    },
+    {
+     "name": "마태복음영해설교17장1-4.mp3",
+     "id": "1xfGx9NX0ZGMNQu-SKApYSfdf-Ueqo7xM",
+     "mb": 43.7
+    },
+    {
+     "name": "마태복음영해설교17장14-21.mp3",
+     "id": "1lJ4r6RvoFWLthTlcmIyK5MK0kAFmNJOb",
+     "mb": 58.7
+    },
+    {
+     "name": "마태복음영해설교17장22-23.mp3",
+     "id": "1bfRyKrLaGQF-RRW-UbUJrFwsiX4cI-Je",
+     "mb": 40.9
+    },
+    {
+     "name": "마태복음영해설교17장24-27.mp3",
+     "id": "15wRO6o-ZkmbNSwVvtfFjV1EGBMkpnezf",
+     "mb": 43.4
+    },
+    {
+     "name": "마태복음영해설교17장5-8.mp3",
+     "id": "1luA4CGQETGQh8P1isAcCGFgP88sYWIsV",
+     "mb": 42.0
+    },
+    {
+     "name": "마태복음영해설교17장9-13.mp3",
+     "id": "1i6ahjs6YWaTnf2INewXlxFEbiWobcPm-",
+     "mb": 47.6
+    },
+    {
+     "name": "마태복음영해설교18장1-6.mp3",
+     "id": "1v9TKsin-FLwk59J4OHfppEoVKarLCdht",
+     "mb": 44.1
+    },
+    {
+     "name": "마태복음영해설교18장11-14.mp3",
+     "id": "1gBsFKo9uauCWB7TF0tC-h6OofDQdmZSs",
+     "mb": 33.8
+    },
+    {
+     "name": "마태복음영해설교18장15-20.mp3",
+     "id": "1iDg6n92ZGhSr1TP6nwhl4IImTxDGam3i",
+     "mb": 39.5
+    },
+    {
+     "name": "마태복음영해설교18장21-27.mp3",
+     "id": "14GJFkGy-SeVEXlAR9pz_a_j3sxqKVJ06",
+     "mb": 47.1
+    },
+    {
+     "name": "마태복음영해설교18장28-35.mp3",
+     "id": "17CP6aJ4J29J49x5up6gLfsupg8SV7giD",
+     "mb": 39.3
+    },
+    {
+     "name": "마태복음영해설교18장7-10.mp3",
+     "id": "1JLvEhLZZDiHnlQosroRw46B7d8txgGUu",
+     "mb": 44.6
+    },
+    {
+     "name": "마태복음영해설교19장1-6.mp3",
+     "id": "1J5TZbOiMbFtEGIEbMT0VfwXamR9YBMC-",
+     "mb": 54.0
+    },
+    {
+     "name": "마태복음영해설교19장13-15.mp3",
+     "id": "17ujggEkmStBRzbKkk6Ev9nPyT9fnUSoF",
+     "mb": 51.8
+    },
+    {
+     "name": "마태복음영해설교19장16-19.mp3",
+     "id": "1YlGOPTTxff2W3Vu7ozzX5MsZC68sb_MJ",
+     "mb": 47.4
+    },
+    {
+     "name": "마태복음영해설교19장20-24.mp3",
+     "id": "18WQQ6rjTGDNh3mtslo8f_sJucVxMkVUJ",
+     "mb": 45.3
+    },
+    {
+     "name": "마태복음영해설교19장25-30.mp3",
+     "id": "1BI4Itmh7n7BsV1RZXp2hxvwZVYnTp-bx",
+     "mb": 50.0
+    },
+    {
+     "name": "마태복음영해설교19장7-12.mp3",
+     "id": "1fKEYh36Lcj72sszGzFIpqtLNjLJ89zZ6",
+     "mb": 50.9
+    },
+    {
+     "name": "마태복음영해설교1장1-5.MP3",
+     "id": "1zgT6IyyAX99kI-1qKFFnQiUlY7OcJeej",
+     "mb": 53.7
+    },
+    {
+     "name": "마태복음영해설교1장11-17.MP3",
+     "id": "1aocfUJd7lMViGlgQoLG34VCsrrJXCbaQ",
+     "mb": 60.0
+    },
+    {
+     "name": "마태복음영해설교1장18-20.MP3",
+     "id": "1RqrbllZtyfB_bPrIornMg-1xDdJkHBEm",
+     "mb": 57.1
+    },
+    {
+     "name": "마태복음영해설교1장22-23.MP3",
+     "id": "1CNemJDn3glGpqJOkkjB8Y_fLgogKQVVQ",
+     "mb": 62.3
+    },
+    {
+     "name": "마태복음영해설교1장24-25.MP3",
+     "id": "15hDYfLxZ6W9IWiZf5yT1heLp8UQfrCXm",
+     "mb": 59.4
+    },
+    {
+     "name": "마태복음영해설교1장6-17.MP3",
+     "id": "1myb6Sud6NhSloPnFppCxVzGPgFUuU-YY",
+     "mb": 59.5
+    },
+    {
+     "name": "마태복음영해설교20장1-9.mp3",
+     "id": "1R_NOwrN0NWCoINwpvII58ziBPrkeXPDl",
+     "mb": 46.7
+    },
+    {
+     "name": "마태복음영해설교20장10-16.mp3",
+     "id": "1z2rW8yVekWKVkCM3OCsijcrqRWJzFEI3",
+     "mb": 39.0
+    },
+    {
+     "name": "마태복음영해설교20장17-19.mp3",
+     "id": "14rJgcqS9yvF5wX-qnOt1HVJC9DjZ_gis",
+     "mb": 49.3
+    },
+    {
+     "name": "마태복음영해설교20장20-23.mp3",
+     "id": "1Y7stgp5mNpL87qKM71tNBuobD3KzhNEu",
+     "mb": 43.4
+    },
+    {
+     "name": "마태복음영해설교20장24-28.mp3",
+     "id": "1d1DLwEVW2711EpfjH9Yx-9px74hEmBCW",
+     "mb": 49.7
+    },
+    {
+     "name": "마태복음영해설교20장29-34.mp3",
+     "id": "1e7qCgPQ2JfFq5cO10_IrzrHCSPJ6slAI",
+     "mb": 49.2
+    },
+    {
+     "name": "마태복음영해설교21장1-5.mp3",
+     "id": "1DLRFeIm1L4MQ8UMLmjX31uklCsRUVQaL",
+     "mb": 44.2
+    },
+    {
+     "name": "마태복음영해설교21장14-17.mp3",
+     "id": "1gPQq-7FRN6_pCloauguAhCDjm-rnQCbr",
+     "mb": 50.4
+    },
+    {
+     "name": "마태복음영해설교21장18-22.mp3",
+     "id": "1g2D8DHies38zq0s0a-xfmh6OewaZH4Hw",
+     "mb": 50.1
+    },
+    {
+     "name": "마태복음영해설교21장23-27.mp3",
+     "id": "1HcnKteqkQrO0d2AJlsr7sjtfaVRF4qfw",
+     "mb": 50.6
+    },
+    {
+     "name": "마태복음영해설교21장28-32.mp3",
+     "id": "1QWg4olnE6MjfZG9thepEMAdMgnQhCPql",
+     "mb": 47.9
+    },
+    {
+     "name": "마태복음영해설교21장33-39.mp3",
+     "id": "1x4wlbqTkZEWE7rEtYTqMiOIpWIdvEJFP",
+     "mb": 50.7
+    },
+    {
+     "name": "마태복음영해설교21장40-46.mp3",
+     "id": "1tlYYj6l3HuUcdHHxvwyoEYgrBg8s7DzW",
+     "mb": 46.4
+    },
+    {
+     "name": "마태복음영해설교21장6-11.mp3",
+     "id": "108psgcQKdFgOWcbANkCtBunTy5rTUJoW",
+     "mb": 47.8
+    },
+    {
+     "name": "마태복음영해설교22장1-6.mp3",
+     "id": "1qHnoS6V0FV4wB2EceHbaofplrnHdTzPy",
+     "mb": 49.8
+    },
+    {
+     "name": "마태복음영해설교22장15-22.mp3",
+     "id": "1S9zi_rNvsYwHP58pfi7qNYBuTQfKT1rm",
+     "mb": 49.9
+    },
+    {
+     "name": "마태복음영해설교22장23-28.mp3",
+     "id": "1xVMkftY_a2eUPoKOnz2WBGzYLxdlGYEN",
+     "mb": 47.1
+    },
+    {
+     "name": "마태복음영해설교22장29-33.mp3",
+     "id": "1cGUDKOFOO2VGWWADPPM84fnwfiQ8Cszj",
+     "mb": 45.1
+    },
+    {
+     "name": "마태복음영해설교22장34-40.mp3",
+     "id": "1HiHPYgwg4wMw-t_0ndlRBOdDv7fjUqNk",
+     "mb": 49.5
+    },
+    {
+     "name": "마태복음영해설교22장41-46.mp3",
+     "id": "1Fc3YvEs7CY6AuPdQqD7P1FsYZEiCxM5n",
+     "mb": 43.8
+    },
+    {
+     "name": "마태복음영해설교22장7-14.mp3",
+     "id": "1XNkdfj3_qRfI7FEQIa7EY74imqfaGu9G",
+     "mb": 48.9
+    },
+    {
+     "name": "마태복음영해설교23장1-8.mp3",
+     "id": "1dmxNWNQVf1oVf2ckkFS3OAJkpLRsCU1G",
+     "mb": 45.6
+    },
+    {
+     "name": "마태복음영해설교23장16-22.mp3",
+     "id": "1PvoAS0A-DjQIPnfRHJbpbNUWXqzGq7F4",
+     "mb": 49.2
+    },
+    {
+     "name": "마태복음영해설교23장23-28.mp3",
+     "id": "1gBbPKYrDLOMJUwNDBtitzYi_D65RY7aJ",
+     "mb": 54.7
+    },
+    {
+     "name": "마태복음영해설교23장29-34.mp3",
+     "id": "1XDD-IUEq6doSbHmEPG8ZBygkK0yCioBW",
+     "mb": 49.5
+    },
+    {
+     "name": "마태복음영해설교23장35-39.mp3",
+     "id": "1k4AtqOUFC2gqA7CqREje30PhRsdbOefI",
+     "mb": 51.1
+    },
+    {
+     "name": "마태복음영해설교23장9-15.mp3",
+     "id": "1cdRyHH4gTnLoZwSGXaJywGpsvuqOFVMs",
+     "mb": 48.7
+    },
+    {
+     "name": "마태복음영해설교24장1-5.mp3",
+     "id": "1h6IwxHjcWjW4I53PaNWA8ZrfoqaTzeTG",
+     "mb": 47.6
+    },
+    {
+     "name": "마태복음영해설교24장15-22.mp3",
+     "id": "1Cu8UTLAQ1N29mbBSWFqEawhZ9GdusroE",
+     "mb": 50.3
+    },
+    {
+     "name": "마태복음영해설교24장23-28.mp3",
+     "id": "1d7nShLsX2YWJxWrNZXzeJj3G8cVX9-Dm",
+     "mb": 49.7
+    },
+    {
+     "name": "마태복음영해설교24장29-31.mp3",
+     "id": "1QnGKcRE56HkxHU65VAeD1ATpMolWYn4i",
+     "mb": 48.9
+    },
+    {
+     "name": "마태복음영해설교24장32-36.mp3",
+     "id": "1F8tFEIf2I9sExYFNrPiWeMRcfJ0M7xCm",
+     "mb": 47.6
+    },
+    {
+     "name": "마태복음영해설교24장37-44.mp3",
+     "id": "1Ng0kslaoIqoXqwL94dpkAuQWBbs_LTgR",
+     "mb": 48.1
+    },
+    {
+     "name": "마태복음영해설교24장45-51.mp3",
+     "id": "1rTom-Bc-XSX3w82WBCJaVGBjPDAZGpsE",
+     "mb": 49.3
+    },
+    {
+     "name": "마태복음영해설교24장6-14.mp3",
+     "id": "1bICbWXjjjBID4UN0U_itLsKMxU3ymkju",
+     "mb": 53.7
+    },
+    {
+     "name": "마태복음영해설교25장1-13.mp3",
+     "id": "1D8FS4m1DqKe3I9RxH9yJBv3ESC3dEzbK",
+     "mb": 52.9
+    },
+    {
+     "name": "마태복음영해설교25장14-19.mp3",
+     "id": "1MGXVE0SejesYXSfM8XZPC2u0cLDqoFUQ",
+     "mb": 50.1
+    },
+    {
+     "name": "마태복음영해설교25장20-30.mp3",
+     "id": "1nqccOKdQ3trQqtaSoP5rwosRC3tv2Nms",
+     "mb": 59.6
+    },
+    {
+     "name": "마태복음영해설교25장31-35.mp3",
+     "id": "11_QA_XoqHXPadeiAVeWxiCXZ2XYFlbQM",
+     "mb": 49.4
+    },
+    {
+     "name": "마태복음영해설교25장37-46.mp3",
+     "id": "12wQUiDX_l7aE_2cN8G9T_hMVetF-N_AM",
+     "mb": 50.5
+    },
+    {
+     "name": "마태복음영해설교26장1-5.mp3",
+     "id": "14lJgY_I_zPrWtVwt4ShybukU-uQ7G7jR",
+     "mb": 52.7
+    },
+    {
+     "name": "마태복음영해설교26장14-19.mp3",
+     "id": "171VMAUuOkoVNARHweJcaGpEeeobI-edj",
+     "mb": 49.1
+    },
+    {
+     "name": "마태복음영해설교26장20-25.mp3",
+     "id": "12ZMJQJEvGuQqRsophDp8B8G3A2oewjZo",
+     "mb": 52.9
+    },
+    {
+     "name": "마태복음영해설교26장26-30.mp3",
+     "id": "1_fJ7a1ismV3jVClbcB_7wOMhEJ3Qy1Cq",
+     "mb": 48.9
+    },
+    {
+     "name": "마태복음영해설교26장31-35.mp3",
+     "id": "16MEMMmfjrBHcJ4PLc8xyYC5GODt10bbl",
+     "mb": 46.9
+    },
+    {
+     "name": "마태복음영해설교26장36-39.mp3",
+     "id": "19pt3-JV_YsbrVFJpvmvept-DjIdwOSHW",
+     "mb": 50.6
+    },
+    {
+     "name": "마태복음영해설교26장40-46.mp3",
+     "id": "1nTexCnMLPa9ZF7K0R7oAADQ5_QpS8GNp",
+     "mb": 46.2
+    },
+    {
+     "name": "마태복음영해설교26장47-52.mp3",
+     "id": "1TseUL45R2NyuBwGqecCYoig9N2IF1pVQ",
+     "mb": 51.3
+    },
+    {
+     "name": "마태복음영해설교26장53-56.mp3",
+     "id": "1kWFbaxhRiSElFp84Kw_j3RT1fq_bSH2V",
+     "mb": 44.1
+    },
+    {
+     "name": "마태복음영해설교26장57-62.mp3",
+     "id": "1qBzI6zERc-zKhia4zHd7kVs9rgzOa37m",
+     "mb": 45.8
+    },
+    {
+     "name": "마태복음영해설교26장6-13.mp3",
+     "id": "1jm-P8u175tF23pvL5GQj9SITOsrJexsU",
+     "mb": 52.1
+    },
+    {
+     "name": "마태복음영해설교26장63-68.mp3",
+     "id": "1fwXK1rZiTud3Fj9-wDHqUXRTZbVZDj3q",
+     "mb": 48.3
+    },
+    {
+     "name": "마태복음영해설교26장69-75.mp3",
+     "id": "19d6ou8xaCu7Ed5qVsMbL6asZ-BZkG_NJ",
+     "mb": 51.1
+    },
+    {
+     "name": "마태복음영해설교27장1-5.mp3",
+     "id": "1QXC4zpVlmCrQFHjZByQWPuazhb-GFSDr",
+     "mb": 53.6
+    },
+    {
+     "name": "마태복음영해설교27장11-15.mp3",
+     "id": "1H-Yt8eiYQJ_sx0zM-havNRBz38hYsvqR",
+     "mb": 43.7
+    },
+    {
+     "name": "마태복음영해설교27장16-21.mp3",
+     "id": "112lJEGatuKKz4aJcdiFt2xwqpdB5NfqX",
+     "mb": 43.9
+    },
+    {
+     "name": "마태복음영해설교27장22-26.mp3",
+     "id": "1kd9SXPwEMZH83XszKk2XQPSqYvWVfpHt",
+     "mb": 44.8
+    },
+    {
+     "name": "마태복음영해설교27장27-31.mp3",
+     "id": "1N89L04F3Gkq8dE9WcIWehfqpaGwLmpAh",
+     "mb": 48.6
+    },
+    {
+     "name": "마태복음영해설교27장32-38.mp3",
+     "id": "1jUIXmVkDC0nuSQpXEmjwHLNnAe7dY-Wt",
+     "mb": 57.3
+    },
+    {
+     "name": "마태복음영해설교27장39-44.mp3",
+     "id": "1Q79IPiLL53HH65kTx3_NxyMSfY2S1rmJ",
+     "mb": 53.4
+    },
+    {
+     "name": "마태복음영해설교27장45-50.mp3",
+     "id": "14zZth43EPASHqkG5cm9bcTXpiK8IyYYp",
+     "mb": 42.5
+    },
+    {
+     "name": "마태복음영해설교27장51-56.mp3",
+     "id": "1dDGnA9y1NZnGN3KLR0ZZ1i8-E1dMytP2",
+     "mb": 49.6
+    },
+    {
+     "name": "마태복음영해설교27장57-61.mp3",
+     "id": "1ppMFxV1opvla9gU9lyhMyi3nHqIy_wMQ",
+     "mb": 47.7
+    },
+    {
+     "name": "마태복음영해설교27장6-10.mp3",
+     "id": "1ZXP-8U907k9QOyLhzrtCn6sb68Nuw3_e",
+     "mb": 48.2
+    },
+    {
+     "name": "마태복음영해설교27장62-66.mp3",
+     "id": "13vskpEssFUVovpt7rDC6iCNpn8fty89n",
+     "mb": 45.5
+    },
+    {
+     "name": "마태복음영해설교28장1-6.mp3",
+     "id": "1qSjOQ2J6JJyhBg7h7P1oOE11sf97_MiC",
+     "mb": 50.7
+    },
+    {
+     "name": "마태복음영해설교28장11-15.mp3",
+     "id": "1bmZ--0TLtK9VL1vKNQRfqamjdkmUZnGW",
+     "mb": 50.4
+    },
+    {
+     "name": "마태복음영해설교28장16-20.mp3",
+     "id": "17pS1x1ZF2pwrQi6o-PdZ4Z0yjkrrDrA6",
+     "mb": 48.1
+    },
+    {
+     "name": "마태복음영해설교28장7-10.mp3",
+     "id": "1r9RTHe54q0kQQR5C045xdgVlF4xwZMeH",
+     "mb": 45.8
+    },
+    {
+     "name": "마태복음영해설교2장1-2.MP3",
+     "id": "1AH_ijNjcFfP15BKvYZ48aa4MVtoyCW59",
+     "mb": 56.2
+    },
+    {
+     "name": "마태복음영해설교2장11-12.MP3",
+     "id": "1pFOuStG__iqkdWhoqNxHLZkTHg0rINJe",
+     "mb": 57.4
+    },
+    {
+     "name": "마태복음영해설교2장13-15.MP3",
+     "id": "1yl5SC02MSuH7aB2T45RXKaWcIpwxthMU",
+     "mb": 64.2
+    },
+    {
+     "name": "마태복음영해설교2장16-18.MP3",
+     "id": "1JzgG0IQVDp-YkiE-rWYkKfJ9FvXxz6nv",
+     "mb": 62.9
+    },
+    {
+     "name": "마태복음영해설교2장19-23.MP3",
+     "id": "1p_wHeyWQEdN2ZP0mSlGFaqhk77H2KEFn",
+     "mb": 47.4
+    },
+    {
+     "name": "마태복음영해설교2장3-6.MP3",
+     "id": "1_CYwehxNDw95i4uTWSAOFuttPPQKiYFZ",
+     "mb": 59.3
+    },
+    {
+     "name": "마태복음영해설교2장7-10.MP3",
+     "id": "1w6O4L8PlOy1ApJIMK6mSl7X9JExzJ9_L",
+     "mb": 56.7
+    },
+    {
+     "name": "마태복음영해설교3장1-4.MP3",
+     "id": "1TWMeTnmHoFuG0asLgCBFnjUdabrGqCLA",
+     "mb": 52.0
+    },
+    {
+     "name": "마태복음영해설교3장11-12.MP3",
+     "id": "1dm6I446lfhb16bhcZsbZGpiPNXMSFyqC",
+     "mb": 56.6
+    },
+    {
+     "name": "마태복음영해설교3장13-17.MP3",
+     "id": "1Idd-HEPwJKllI0Qtw5A_zZ1dX9ze0gow",
+     "mb": 61.0
+    },
+    {
+     "name": "마태복음영해설교3장5-7.MP3",
+     "id": "1t8sPVvfzi92KK50GrRLaFas6c0Yfinck",
+     "mb": 60.8
+    },
+    {
+     "name": "마태복음영해설교3장8-10.MP3",
+     "id": "188PDkZ8B4zLENR3A580WlcK2rqComfye",
+     "mb": 54.9
+    },
+    {
+     "name": "마태복음영해설교4장1-2.MP3",
+     "id": "1-av8lFvBiVM87ADOF3kKNc2uJtVzk3ix",
+     "mb": 63.0
+    },
+    {
+     "name": "마태복음영해설교4장12-17.MP3",
+     "id": "1IsuaC2DcjY6uDNnhJaXAb8WArLCqog21",
+     "mb": 62.8
+    },
+    {
+     "name": "마태복음영해설교4장18-20.MP3",
+     "id": "1loK0lCLuNUtwuz-baYD9UCHIJSjUEIQR",
+     "mb": 64.6
+    },
+    {
+     "name": "마태복음영해설교4장21-22.MP3",
+     "id": "1Vai6Y-ZITlrL1-vSAFgWtGX8ihE-JULq",
+     "mb": 54.2
+    },
+    {
+     "name": "마태복음영해설교4장23-25.MP3",
+     "id": "1Q-tOw1mpwCDaHRuxD7Ce3zu2DiJUncHc",
+     "mb": 48.7
+    },
+    {
+     "name": "마태복음영해설교4장3-4.MP3",
+     "id": "1tZYEbXTZb36I3MPWIS_SGxdZilJwa6hv",
+     "mb": 63.2
+    },
+    {
+     "name": "마태복음영해설교4장5-7.MP3",
+     "id": "1XQxJiAgzojDEwCLp13g5m3TtEwiku5q7",
+     "mb": 61.7
+    },
+    {
+     "name": "마태복음영해설교4장8-11.MP3",
+     "id": "1X8qUvNpcwhnF6hUpgANnOZr0SGmhbyvj",
+     "mb": 63.1
+    },
+    {
+     "name": "마태복음영해설교5장1-3.MP3",
+     "id": "1PHOzEYLfJhAGBa4J_WKzdi8avFymKzW7",
+     "mb": 60.2
+    },
+    {
+     "name": "마태복음영해설교5장13-16.MP3",
+     "id": "1D4T_BZstIyoRrvGt8kjaD29ec2ApOiCg",
+     "mb": 64.3
+    },
+    {
+     "name": "마태복음영해설교5장17-18.MP3",
+     "id": "1RjQPZa30-7WN-59WvmvfkWFPAlTwOKn7",
+     "mb": 60.1
+    },
+    {
+     "name": "마태복음영해설교5장19-20.MP3",
+     "id": "1JzAYC0CbVSsGY97wrw74zdYVcpLeLoID",
+     "mb": 54.4
+    },
+    {
+     "name": "마태복음영해설교5장21-22.MP3",
+     "id": "1foZofJP0od1aL53pT-Pj6BiWzmOY2CWI",
+     "mb": 66.0
+    },
+    {
+     "name": "마태복음영해설교5장23-24(십일조특강).MP3",
+     "id": "12xfwbuXfv_MkcGqD2qSStaK1nF1jLhrR",
+     "mb": 66.0
+    },
+    {
+     "name": "마태복음영해설교5장23-24.MP3",
+     "id": "1PHlYVE0_DG45vy2I7pM7-JbBtCaaCqIe",
+     "mb": 60.3
+    },
+    {
+     "name": "마태복음영해설교5장25-26.MP3",
+     "id": "1jr-PKMyNMDgiiHAvc-d_K1FjOlADYw6q",
+     "mb": 63.8
+    },
+    {
+     "name": "마태복음영해설교5장27-28.MP3",
+     "id": "1V4B32y9bIUKhgz59ujelY1a9X3wLYKCL",
+     "mb": 67.7
+    },
+    {
+     "name": "마태복음영해설교5장29-30.MP3",
+     "id": "1VI59_3nEslMqtRmgxiLtJ5NVzAf-gpIW",
+     "mb": 69.6
+    },
+    {
+     "name": "마태복음영해설교5장31-32.MP3",
+     "id": "1dHLuXxPcnoIrTxtaDH9ve_bGuy2di8T3",
+     "mb": 60.3
+    },
+    {
+     "name": "마태복음영해설교5장33-35.MP3",
+     "id": "1LRo_3gW_-h9WYn3iMjKfaH2SNGaUsyxq",
+     "mb": 63.2
+    },
+    {
+     "name": "마태복음영해설교5장36-37.MP3",
+     "id": "18PW0_DfGnKDrPUzV1cYiBaUaT051O_Qm",
+     "mb": 60.3
+    },
+    {
+     "name": "마태복음영해설교5장38-39.MP3",
+     "id": "1DSGSDAvyMLgxNfV2twIL190iO90VRvzP",
+     "mb": 63.5
+    },
+    {
+     "name": "마태복음영해설교5장4-8.MP3",
+     "id": "16_K6kXvuPcznWdECESsZupGjUiyRMCeF",
+     "mb": 58.7
+    },
+    {
+     "name": "마태복음영해설교5장40-42.MP3",
+     "id": "1oGOpai9Plu516vZ5SqAdhGiP1LmSH1gq",
+     "mb": 64.1
+    },
+    {
+     "name": "마태복음영해설교5장43-45.MP3",
+     "id": "1_Qe01Yg8Ly_u6f-84Fn7kZdCOGiapuAg",
+     "mb": 69.8
+    },
+    {
+     "name": "마태복음영해설교5장46-48.mp3",
+     "id": "1rGKUiZ0j7f9BY3HkknmMw2B13WhDT4bJ",
+     "mb": 54.9
+    },
+    {
+     "name": "마태복음영해설교5장9-12.MP3",
+     "id": "1YSOA7M-zf1r_ormzkeVMmRY7AJ84P45p",
+     "mb": 51.3
+    },
+    {
+     "name": "마태복음영해설교6장14-15.MP3",
+     "id": "1H1PQQ1amIuER0NgODIeWluUuFpK3cxyH",
+     "mb": 46.9
+    },
+    {
+     "name": "마태복음영해설교6장16절.MP3",
+     "id": "1s2_h3Dys10oCKodCrZjQRF3O1TVul_SS",
+     "mb": 62.3
+    },
+    {
+     "name": "마태복음영해설교6장17-18.MP3",
+     "id": "14GyA7CKDAoXI_bc5VbBGIeMKGAsU9xuX",
+     "mb": 59.0
+    },
+    {
+     "name": "마태복음영해설교6장19-21.MP3",
+     "id": "1gh19sga4h7qnZYJ2oj_1KgGuok2KdB3k",
+     "mb": 58.3
+    },
+    {
+     "name": "마태복음영해설교6장1절.MP3",
+     "id": "1_D68iX124em6EVHIZvWuKFXvxilfJRJ6",
+     "mb": 47.1
+    },
+    {
+     "name": "마태복음영해설교6장2 4.mp3",
+     "id": "1QuH-GBqVjubyW-F8QYX8eUAMf83nawU5",
+     "mb": 61.3
+    },
+    {
+     "name": "마태복음영해설교6장22-24.MP3",
+     "id": "1wO7XFXEu4CCO4hVehlf3oEp3214Kixhp",
+     "mb": 65.8
+    },
+    {
+     "name": "마태복음영해설교6장24절.MP3",
+     "id": "1az_hiP1X3hvns0clLKcXONH1O5yRQLxl",
+     "mb": 56.2
+    },
+    {
+     "name": "마태복음영해설교6장25절.MP3",
+     "id": "1k-FrkR47eYYyVlilkz95YjthZZR4D1BW",
+     "mb": 62.2
+    },
+    {
+     "name": "마태복음영해설교6장26-27.MP3",
+     "id": "1bQWDpTGGbApqGQTbXEiCG3DtuDR4ZqnB",
+     "mb": 62.5
+    },
+    {
+     "name": "마태복음영해설교6장28-30.MP3",
+     "id": "1jszp7BoN6ZCyb_ms6v-PQZ4PfrBmDavA",
+     "mb": 60.5
+    },
+    {
+     "name": "마태복음영해설교6장31-34.MP3",
+     "id": "1fwia57_y5hiEvm7K2ks2Kvuum7mgyvL8",
+     "mb": 66.9
+    },
+    {
+     "name": "마태복음영해설교6장5절.MP3",
+     "id": "1s94707KrnWcn7NSRjxdBpNFg-rF76EN7",
+     "mb": 59.6
+    },
+    {
+     "name": "마태복음영해설교6장6-8.MP3",
+     "id": "1pbWmGD5JFlupIE_jh8QlzZeev15G3GDg",
+     "mb": 64.8
+    },
+    {
+     "name": "마태복음영해설교6장9-13.MP3",
+     "id": "1nDiHO4yb1g552j6IFMx3uxqqd4i2UKhU",
+     "mb": 70.5
+    },
+    {
+     "name": "마태복음영해설교7장1-5.MP3",
+     "id": "1ToiJJWHADnVQDgfmor-ihF-W0oFxMcpC",
+     "mb": 60.7
+    },
+    {
+     "name": "마태복음영해설교7장11-12.MP3",
+     "id": "15v7HHRmQh8Tbc6uiVt6FC-DniuiHoZRo",
+     "mb": 51.5
+    },
+    {
+     "name": "마태복음영해설교7장13-14.MP3",
+     "id": "1qTP2gWnJu_AhCW3Kj1872OrQYGBAokjE",
+     "mb": 56.4
+    },
+    {
+     "name": "마태복음영해설교7장15-16.MP3",
+     "id": "1JUlff1l4ax9n2xfm8_pV5z_PZ1_W9Z7K",
+     "mb": 57.7
+    },
+    {
+     "name": "마태복음영해설교7장17-20.MP3",
+     "id": "1ViWeqTH7LaBg3_pghfyZ3iQl_HY91MHj",
+     "mb": 59.7
+    },
+    {
+     "name": "마태복음영해설교7장21-23.MP3",
+     "id": "1Q-qKkeLNZtgvWEP32YwN0WotZydKj9G-",
+     "mb": 58.3
+    },
+    {
+     "name": "마태복음영해설교7장24-29.MP3",
+     "id": "1ft3jNTGVDboVAIGMgt3JH3M3SgeGEKbM",
+     "mb": 65.7
+    },
+    {
+     "name": "마태복음영해설교7장6절.MP3",
+     "id": "1Yn0NIfYcWqbX55Z8RKKWnH9gRnoakKr3",
+     "mb": 67.6
+    },
+    {
+     "name": "마태복음영해설교7장7-10.MP3",
+     "id": "1brZ4QR5voPcEPl9YTzAiAQIEZX0LUTR3",
+     "mb": 68.4
+    },
+    {
+     "name": "마태복음영해설교8장1-4.MP3",
+     "id": "1BtVJkyidH_Fnd-8qG2ra4n3MpLkUeNhD",
+     "mb": 65.4
+    },
+    {
+     "name": "마태복음영해설교8장10-13.MP3",
+     "id": "1YYRCxw0OcnTmM1US-PNCVD3C5h8vmeJA",
+     "mb": 63.6
+    },
+    {
+     "name": "마태복음영해설교8장14-15.MP3",
+     "id": "1WkC1GjODWiocQ7x0OuMCsHrmmiRSZ6_6",
+     "mb": 62.4
+    },
+    {
+     "name": "마태복음영해설교8장16-17.MP3",
+     "id": "1GVKtqZMXMDUVK9h14tiEvoEZCqjE_nZ7",
+     "mb": 58.6
+    },
+    {
+     "name": "마태복음영해설교8장18-20.MP3",
+     "id": "19EveeB3AGzWc8beWjNqE8Q0zxtaB2fAN",
+     "mb": 61.9
+    },
+    {
+     "name": "마태복음영해설교8장21-22.MP3",
+     "id": "1NBlUBh8G2OCHJEX0D-ZgXf3fiU-nVQYH",
+     "mb": 62.3
+    },
+    {
+     "name": "마태복음영해설교8장23-25.mp3",
+     "id": "1crSsKNxeV_f8UaLpN71oyDtGvMocjS1z",
+     "mb": 48.9
+    },
+    {
+     "name": "마태복음영해설교8장26-27.mp3",
+     "id": "1xJQVvCwlPEBD_KEMX9B2RwPJAKPx1DHF",
+     "mb": 47.2
+    },
+    {
+     "name": "마태복음영해설교8장28절.mp3",
+     "id": "1Mv3uM4a6HS0FTJoc5EPeG5VwTRR2k3MW",
+     "mb": 44.5
+    },
+    {
+     "name": "마태복음영해설교8장29-34.mp3",
+     "id": "10QYmXNH-mqWw0albqxq1hx8HYfkU_8Fi",
+     "mb": 42.3
+    },
+    {
+     "name": "마태복음영해설교8장5-7.mp3",
+     "id": "1cKjmza7MTpkQu0hVJrzAsChY1azvSHrL",
+     "mb": 40.8
+    },
+    {
+     "name": "마태복음영해설교8장8-9.mp3",
+     "id": "1n_MdLs9GciEAUeMtE-0yEv9jx5kmRN_c",
+     "mb": 43.8
+    },
+    {
+     "name": "마태복음영해설교9장1-3.mp3",
+     "id": "1tPeUzfRNLr8oTI0Bpkyf3iGjv9cmJ_nf",
+     "mb": 51.4
+    },
+    {
+     "name": "마태복음영해설교9장12-13.mp3",
+     "id": "1TN-qcJNQwKU-_0_afdsfdThwg6VndKA0",
+     "mb": 45.0
+    },
+    {
+     "name": "마태복음영해설교9장14-15.mp3",
+     "id": "1g_-6dtQr7Y0709TeyeNedSvZDNEkAPA9",
+     "mb": 55.6
+    },
+    {
+     "name": "마태복음영해설교9장16-17.mp3",
+     "id": "14a7xG9ZLUbID2WDJYnKuVae2jAF06o80",
+     "mb": 45.9
+    },
+    {
+     "name": "마태복음영해설교9장18-22.mp3",
+     "id": "1xXuZs2DCzVphPclSEaXT5Pbxrr1G9--q",
+     "mb": 35.6
+    },
+    {
+     "name": "마태복음영해설교9장23-26.mp3",
+     "id": "1-S0qkj6N5b3Dy0LK2c1nZ49u6QEKC3HB",
+     "mb": 43.7
+    },
+    {
+     "name": "마태복음영해설교9장27-28.mp3",
+     "id": "19r3P0QBF5KCOVZxCcsgRfjdnm2RkyoKU",
+     "mb": 50.2
+    },
+    {
+     "name": "마태복음영해설교9장29-31.mp3",
+     "id": "1gcfxXFVwUS49OBNK1rQze7PdJUApG0Pe",
+     "mb": 49.3
+    },
+    {
+     "name": "마태복음영해설교9장32-34.mp3",
+     "id": "1DatNU0lTEoMS0Peciku390h7RU1muUmV",
+     "mb": 54.9
+    },
+    {
+     "name": "마태복음영해설교9장35-38.mp3",
+     "id": "1wkAN9okoAlIFRE36nOhyguws9pZW5wDB",
+     "mb": 54.2
+    },
+    {
+     "name": "마태복음영해설교9장4-8.mp3",
+     "id": "1T72VZ5FvX5HcMoTqFd_Qthgs7QMfslmq",
+     "mb": 46.6
+    },
+    {
+     "name": "마태복음영해설교9장9-11.mp3",
+     "id": "1RNDVnn3IgimcyWcQbWgspg6zi88Ceyun",
+     "mb": 44.1
+    }
+   ]
+  },
+  "출애굽기": {
+   "folder_id": "1KEZ1PTpHyK0x74IMYlYCgSGpEPVxaqwC",
+   "files": [
+    {
+     "name": "출애굽기영해설교10장1-6.MP3",
+     "id": "1V0_ozmuMlucLpmE7rxM4TpxUyst9J2FI",
+     "mb": 64.8
+    },
+    {
+     "name": "출애굽기영해설교10장12-20.MP3",
+     "id": "1w6ppOFowfQhUUMMqhdyEyD84FsMNTkWp",
+     "mb": 91.4
+    },
+    {
+     "name": "출애굽기영해설교10장21-29.MP3",
+     "id": "1T46M7Gyx1Gmkxnh9KTRtGSfsTQWb5YNk",
+     "mb": 74.9
+    },
+    {
+     "name": "출애굽기영해설교10장7-11.MP3",
+     "id": "1iYBVJWzw-EG8dT_wnp1znwHVsZZfsKYG",
+     "mb": 50.5
+    },
+    {
+     "name": "출애굽기영해설교11장1-3.MP3",
+     "id": "1Szlp9AvMcG6xO3aiXajsvv-OqqMj8sJq",
+     "mb": 77.3
+    },
+    {
+     "name": "출애굽기영해설교11장4-10.MP3",
+     "id": "18GwG6z_FLmNnPsVzXvbBkI_FtiUsCfAJ",
+     "mb": 44.4
+    },
+    {
+     "name": "출애굽기영해설교12장1-6.MP3",
+     "id": "18_OAB1UGGqHCNHGBPPKHKfwjwgO00jve",
+     "mb": 62.6
+    },
+    {
+     "name": "출애굽기영해설교12장12-16.MP3",
+     "id": "1pxQEjDqW1MlWFsbfUedfg7F1oUG8p_YM",
+     "mb": 77.3
+    },
+    {
+     "name": "출애굽기영해설교12장17-20.MP3",
+     "id": "1PkojsDK8Eoi3zJc_OGghJUyxn2JcmUDN",
+     "mb": 65.2
+    },
+    {
+     "name": "출애굽기영해설교12장21-28.MP3",
+     "id": "1Ip2yV3JK-d5FU5OSqeb0pHTX7ESuT2Qa",
+     "mb": 64.3
+    },
+    {
+     "name": "출애굽기영해설교12장29-36.MP3",
+     "id": "16_GdaaIkC5mcwsyK6TAysAM1FJFpue1w",
+     "mb": 71.7
+    },
+    {
+     "name": "출애굽기영해설교12장37-42.MP3",
+     "id": "1D2SPF67TAplyCQPFFUd1woPSZfH0rpjW",
+     "mb": 60.9
+    },
+    {
+     "name": "출애굽기영해설교12장43-51.MP3",
+     "id": "1i-kx-a2QjtD8iVkDtxtrdB_HjM_e1gQE",
+     "mb": 70.6
+    },
+    {
+     "name": "출애굽기영해설교12장7-11.mp3",
+     "id": "1CUGnG3vdLibSCcbE6Nu3fJ5wGjQb8lkv",
+     "mb": 65.4
+    },
+    {
+     "name": "출애굽기영해설교13장1-7.MP3",
+     "id": "1WQcGTb54ctjJuzUW2lPb4ppyhp1DQtkK",
+     "mb": 71.2
+    },
+    {
+     "name": "출애굽기영해설교13장17-22.MP3",
+     "id": "11XuU-HzBwo0Vb6_f_X_0pYPkDuDQy5RN",
+     "mb": 69.7
+    },
+    {
+     "name": "출애굽기영해설교13장8-16.MP3",
+     "id": "1jbvIsrucJ3iUEZuC3EKRvcBIW-z7_Lj_",
+     "mb": 77.4
+    },
+    {
+     "name": "출애굽기영해설교14장1-9.MP3",
+     "id": "11JZyzStkvcmYJLXBy_hao93TJamVJpaE",
+     "mb": 71.7
+    },
+    {
+     "name": "출애굽기영해설교14장10-14.MP3",
+     "id": "1fIxCOeJDH474JyUgU--wk9PJNg1pSFfU",
+     "mb": 58.9
+    },
+    {
+     "name": "출애굽기영해설교14장15-20.MP3",
+     "id": "1DK3uwLY-Pnn5buZO8ZwXrWE4aBS__bK6",
+     "mb": 66.9
+    },
+    {
+     "name": "출애굽기영해설교14장21-25.MP3",
+     "id": "1aD9Jx1DcV7up3AB1t2e4PfgBADuVPMgD",
+     "mb": 60.6
+    },
+    {
+     "name": "출애굽기영해설교14장26-31.MP3",
+     "id": "1YppYdaBzJRjMRrFJ1ltr0uZb3qaEM1Ed",
+     "mb": 72.2
+    },
+    {
+     "name": "출애굽기영해설교15장1-5.MP3",
+     "id": "1CP7PD8QOz5kTuPSqQ3mswvTCyyGEBUUC",
+     "mb": 57.8
+    },
+    {
+     "name": "출애굽기영해설교15장14-21.MP3",
+     "id": "1VQ8pT2DLav1_QV9ind1YDj58ve0-QI2W",
+     "mb": 76.2
+    },
+    {
+     "name": "출애굽기영해설교15장22-27.MP3",
+     "id": "1ihJthG06LJbXcqZo5xcsL3t2ENXWHCMt",
+     "mb": 74.8
+    },
+    {
+     "name": "출애굽기영해설교15장6-13.MP3",
+     "id": "1Zdqo-7HLV8azgcvbaKNvfDsCzJ2TAKd_",
+     "mb": 64.4
+    },
+    {
+     "name": "출애굽기영해설교16장1-5.MP3",
+     "id": "1xK-Bhx44a684nASM7uFhDxA-P26qKi1M",
+     "mb": 73.8
+    },
+    {
+     "name": "출애굽기영해설교16장13-20.MP3",
+     "id": "1RnTFcgBPJgQ-DqVp-4-o65S--ridxZnJ",
+     "mb": 70.5
+    },
+    {
+     "name": "출애굽기영해설교16장21-27.MP3",
+     "id": "1YpPqshk1qfOD3dXPvP_I01fqzb2S2kaJ",
+     "mb": 72.1
+    },
+    {
+     "name": "출애굽기영해설교16장28-31.MP3",
+     "id": "13yLTutVzGF2ytR-JNDFOXSQ4b-ZK-zZs",
+     "mb": 61.4
+    },
+    {
+     "name": "출애굽기영해설교16장32-36.MP3",
+     "id": "1YTkotqxmMh2FDH5Ob3u65mipOsNKc0bm",
+     "mb": 74.5
+    },
+    {
+     "name": "출애굽기영해설교16장6-12.MP3",
+     "id": "1rzRpj7HIvxuzSMYuypVW8qX2TDXPQ2WC",
+     "mb": 66.2
+    },
+    {
+     "name": "출애굽기영해설교17장1-3.MP3",
+     "id": "1PPcgl8kpYTuzK7qjEAHhS96-muSl2xEK",
+     "mb": 62.5
+    },
+    {
+     "name": "출애굽기영해설교17장12-16.MP3",
+     "id": "1hQFo01iesHtM6Ny40wao6RM-sQmiQx8m",
+     "mb": 66.8
+    },
+    {
+     "name": "출애굽기영해설교17장3-7.MP3",
+     "id": "1h_zlUag4Oqb908E7OTm9zlqNFWTIyIYf",
+     "mb": 73.5
+    },
+    {
+     "name": "출애굽기영해설교17장8-11.MP3",
+     "id": "1SaYOhmzx4zmd2WBOEICyzX6DgGaITnnA",
+     "mb": 61.1
+    },
+    {
+     "name": "출애굽기영해설교18장1-5.MP3",
+     "id": "1Gk3TuICU7Kmf1jodMVIIbXhLRLDZP10F",
+     "mb": 63.1
+    },
+    {
+     "name": "출애굽기영해설교18장13-18.MP3",
+     "id": "1NwXeWE0xHW3h_6e0JlQWZFgdVwO-L5l5",
+     "mb": 65.5
+    },
+    {
+     "name": "출애굽기영해설교18장19-23.MP3",
+     "id": "14ICnuGN3ZcxnjmyoympjJcNaz-9WYsLZ",
+     "mb": 77.0
+    },
+    {
+     "name": "출애굽기영해설교18장24-27.MP3",
+     "id": "1Uq0q_9UM0FhGuQP-sMlfkKZ4cWmN8SI_",
+     "mb": 64.4
+    },
+    {
+     "name": "출애굽기영해설교18장6-12.MP3",
+     "id": "1xcRCdTLB0Wy_vekLWsJy5vCeqRPrJT7c",
+     "mb": 62.0
+    },
+    {
+     "name": "출애굽기영해설교19장1-6.MP3",
+     "id": "1stfFSKtzyUlanf_eVWpRWkyMAgmlBNTD",
+     "mb": 68.6
+    },
+    {
+     "name": "출애굽기영해설교19장12-15.MP3",
+     "id": "1hdegbv78UznqCMJtqf5L7rfLnv_Iv6RF",
+     "mb": 65.1
+    },
+    {
+     "name": "출애굽기영해설교19장16-19.MP3",
+     "id": "1e3gmMB-yBCY9vA70dHUCG5EPNG1i2MoP",
+     "mb": 51.2
+    },
+    {
+     "name": "출애굽기영해설교19장20-25.MP3",
+     "id": "1IVL4JWpL3hwBUWnzQddiv8_9iLJogetj",
+     "mb": 59.7
+    },
+    {
+     "name": "출애굽기영해설교19장7-11.MP3",
+     "id": "1wFZosLyYt-VyJ-xriHi4ky7S3Ojnlgv_",
+     "mb": 64.3
+    },
+    {
+     "name": "출애굽기영해설교1장1-8.MP3",
+     "id": "1l_PdiisLQ2jDmYb0Yf1gWbQmxq_d2Wx0",
+     "mb": 61.9
+    },
+    {
+     "name": "출애굽기영해설교1장15-22.MP3",
+     "id": "1XOkxPgoeVIYm5bHtb_gKLNC91iWP75Be",
+     "mb": 81.7
+    },
+    {
+     "name": "출애굽기영해설교1장9-14.MP3",
+     "id": "1TMcqhO5u2n_HYRy5FO414wMcdctcL5h6",
+     "mb": 57.8
+    },
+    {
+     "name": "출애굽기영해설교20장1-6.MP3",
+     "id": "1EAGVCvRhCf6IXoFCdCbCxkM-wspRXbzK",
+     "mb": 69.0
+    },
+    {
+     "name": "출애굽기영해설교20장12-17.MP3",
+     "id": "1ja_YBp8G3yfQbvjds0x-okuSLNTLeLtl",
+     "mb": 69.4
+    },
+    {
+     "name": "출애굽기영해설교20장18-21.MP3",
+     "id": "1R2Q7Xr5fyUyLk7PVchDeyuVUb4bqzeUW",
+     "mb": 56.3
+    },
+    {
+     "name": "출애굽기영해설교20장22-26.MP3",
+     "id": "1oIv2E0Iwo0DVtAxip6HP00LY0FXk9ssP",
+     "mb": 61.6
+    },
+    {
+     "name": "출애굽기영해설교20장7-11.MP3",
+     "id": "1iDhCZlrKREa-IJwPwyYkWMAax4qzySxZ",
+     "mb": 65.2
+    },
+    {
+     "name": "출애굽기영해설교21장1-6.MP3",
+     "id": "1TxPnI2uPGp8jt700I7qW6aAER97F8GRK",
+     "mb": 54.0
+    },
+    {
+     "name": "출애굽기영해설교21장12-17.MP3",
+     "id": "1l4NA2WZK-mPpIs3wDDumSBS-JkATbWKo",
+     "mb": 55.8
+    },
+    {
+     "name": "출애굽기영해설교21장18-21.MP3",
+     "id": "1Zuee-JzFZOsHGMgXBRFm7CQSIzefHzkL",
+     "mb": 64.2
+    },
+    {
+     "name": "출애굽기영해설교21장22-27.MP3",
+     "id": "18nZ3RTlIICehdI29RJ9r0yqMXP7wBO2V",
+     "mb": 64.9
+    },
+    {
+     "name": "출애굽기영해설교21장28-32.MP3",
+     "id": "1K5dukd9KZclJY6dxiWDXzUhhaGRzfDOP",
+     "mb": 76.6
+    },
+    {
+     "name": "출애굽기영해설교21장33-37(22;1).MP3",
+     "id": "1Ty-IRSSWbCg8MHsYeVfp_D_ynasXquOW",
+     "mb": 67.0
+    },
+    {
+     "name": "출애굽기영해설교21장7-11.MP3",
+     "id": "1Jq_QhTDkh3neUXIn1UQagGg7P9IGKbTw",
+     "mb": 55.5
+    },
+    {
+     "name": "출애굽기영해설교22장10-13.MP3",
+     "id": "1drXp2dwEPb6p1vU5mLqEN5-4qDxusar1",
+     "mb": 58.9
+    },
+    {
+     "name": "출애굽기영해설교22장14-17.MP3",
+     "id": "172rSfT2KYZzcMO5nnuxuecKphOBsHBHJ",
+     "mb": 61.5
+    },
+    {
+     "name": "출애굽기영해설교22장18-24.MP3",
+     "id": "1wG-nH_8OFulJ4lpdv-FXichGfMw2GQUe",
+     "mb": 71.3
+    },
+    {
+     "name": "출애굽기영해설교22장2-4.MP3",
+     "id": "1jbxcAs5lRt88W2KsSiPS-6V_n2IOGwzx",
+     "mb": 53.7
+    },
+    {
+     "name": "출애굽기영해설교22장25-27.MP3",
+     "id": "1Z9U6aGrgz3iIopjfH1ZTU1GYrIm5I38r",
+     "mb": 61.6
+    },
+    {
+     "name": "출애굽기영해설교22장28-31.MP3",
+     "id": "196_--o2Ns2v4mMxWP9HtLNzfzWhujy_u",
+     "mb": 69.0
+    },
+    {
+     "name": "출애굽기영해설교22장5-6.MP3",
+     "id": "1aTR8L4fta49KUpAi9Nz3tsUFKB55JRIB",
+     "mb": 67.8
+    },
+    {
+     "name": "출애굽기영해설교22장7-9.MP3",
+     "id": "1Strab1GhO2mkepBnqO7p5XU_Z2xjBTrM",
+     "mb": 61.0
+    },
+    {
+     "name": "출애굽기영해설교23장1-5.MP3",
+     "id": "1MwiEwbtC5BrcN07c1wLmknDNvmLfIXYX",
+     "mb": 69.4
+    },
+    {
+     "name": "출애굽기영해설교23장10-13.MP3",
+     "id": "1gu9FKYWRXfM29jy-V2Zy383nGER0s9pz",
+     "mb": 76.5
+    },
+    {
+     "name": "출애굽기영해설교23장14-16.MP3",
+     "id": "1Jpz1kkP_TV8wFvV4vBQOGP9XKQSivnfH",
+     "mb": 69.6
+    },
+    {
+     "name": "출애굽기영해설교23장17-19.MP3",
+     "id": "1mRu_B1yyJ2NAOLprejVqanLDBnxGJ3wt",
+     "mb": 68.8
+    },
+    {
+     "name": "출애굽기영해설교23장20-22.MP3",
+     "id": "1v775A-WnHeoCF-KfXrdF8p95hSLG2s_c",
+     "mb": 53.8
+    },
+    {
+     "name": "출애굽기영해설교23장23-25.MP3",
+     "id": "1MNYr_4lsJ4q3lLRlIk81Ktw3rDP6RHvY",
+     "mb": 61.1
+    },
+    {
+     "name": "출애굽기영해설교23장26-30.MP3",
+     "id": "1-q0ObFpkpe3nBuhixMMjN_Q3pI6BQ9WX",
+     "mb": 53.2
+    },
+    {
+     "name": "출애굽기영해설교23장31-33.MP3",
+     "id": "17KIVM2rgrHy4FcxZBIKx0ceA2ZhXyrTV",
+     "mb": 57.6
+    },
+    {
+     "name": "출애굽기영해설교23장6-9.MP3",
+     "id": "1zWeZiZurVl3zLw5SOEeQFJt9-Y0nRIwX",
+     "mb": 59.0
+    },
+    {
+     "name": "출애굽기영해설교24장1-3.MP3",
+     "id": "1C0u9rrduWrhG8fUiDr1qN22bMmTmt7lU",
+     "mb": 59.5
+    },
+    {
+     "name": "출애굽기영해설교24장12-14.MP3",
+     "id": "1zNSJAAdhQ_yJYw3hE_e7-F_HaDjdWwoo",
+     "mb": 46.9
+    },
+    {
+     "name": "출애굽기영해설교24장15-18.MP3",
+     "id": "1lTuYClm73iqKKW_Nm1WxXrCgwAm_SxCl",
+     "mb": 55.2
+    },
+    {
+     "name": "출애굽기영해설교24장4-7.MP3",
+     "id": "1E2l-CvLY5oWD7RY68Ye7S8MjH-y3CiaY",
+     "mb": 52.1
+    },
+    {
+     "name": "출애굽기영해설교24장8-11.MP3",
+     "id": "17X54hW4XMgnqgHnigEXgQycccCM2MYwy",
+     "mb": 59.9
+    },
+    {
+     "name": "출애굽기영해설교25장1-7.MP3",
+     "id": "1G1LGXlj0FS81fTpqlenDyQ59c5clxPkL",
+     "mb": 60.7
+    },
+    {
+     "name": "출애굽기영해설교25장10-16.MP3",
+     "id": "1x1dgV25VeKEYeT-ThgYHPc5zS6638iGH",
+     "mb": 54.1
+    },
+    {
+     "name": "출애굽기영해설교25장17-19.MP3",
+     "id": "1iJYVdTe3htCPgCKIAcnF4yO0OHRRzf1c",
+     "mb": 50.1
+    },
+    {
+     "name": "출애굽기영해설교25장20-22.MP3",
+     "id": "1IhfIQesv873h7oh9zkG_c5QsDuSVgBZl",
+     "mb": 49.1
+    },
+    {
+     "name": "출애굽기영해설교25장23-27.MP3",
+     "id": "1SOrVLLpWAUfjt0vHAt2Ms3Q_E9Q8GIvI",
+     "mb": 56.8
+    },
+    {
+     "name": "출애굽기영해설교25장28-30.MP3",
+     "id": "1_ow_RYAbmz6XGkzJfu5IpmBA5HpDcTto",
+     "mb": 41.2
+    },
+    {
+     "name": "출애굽기영해설교25장31-32.MP3",
+     "id": "1fOlTnNNtJeUr6QthOkz-uabssrBMaQcT",
+     "mb": 53.4
+    },
+    {
+     "name": "출애굽기영해설교25장33-35.MP3",
+     "id": "11KHzcgCQ3M5mnraG85vgQFxDh6Ar5sXI",
+     "mb": 53.0
+    },
+    {
+     "name": "출애굽기영해설교25장36-40.MP3",
+     "id": "1oJ5AHU3J7yyy-jc5UyzLBGNnsJzffXik",
+     "mb": 51.5
+    },
+    {
+     "name": "출애굽기영해설교25장8-9.MP3",
+     "id": "1nA3paY4Y7estrL6Ha_hssWMwFRY8-be0",
+     "mb": 51.7
+    },
+    {
+     "name": "출애굽기영해설교26장10-14.MP3",
+     "id": "1DBbSD_OvClLq3GDcOqGuuEmEizVxsCGr",
+     "mb": 49.1
+    },
+    {
+     "name": "출애굽기영해설교26장15-17.MP3",
+     "id": "15NqYL49o3Cl0RTLwsV9fDY0Bhr8Vg8VR",
+     "mb": 50.0
+    },
+    {
+     "name": "출애굽기영해설교26장18-21.MP3",
+     "id": "1gWLg3TR7eEnkB3-CgVj4b4T9MYYw_5oF",
+     "mb": 46.4
+    },
+    {
+     "name": "출애굽기영해설교26장1절.MP3",
+     "id": "1Vqb5ebORIvxe2IsiBoHdPkcA8jdMFngK",
+     "mb": 54.9
+    },
+    {
+     "name": "출애굽기영해설교26장2-6.MP3",
+     "id": "1ReP3y_8AX4v215yG0rvrViEEXOi3zBaq",
+     "mb": 53.4
+    },
+    {
+     "name": "출애굽기영해설교26장22-25.MP3",
+     "id": "1AhhsLE_HVS1OWoP5ndRX5NslhxroZ45w",
+     "mb": 48.5
+    },
+    {
+     "name": "출애굽기영해설교26장26-30.MP3",
+     "id": "1UKoU5kbuCDJKRufyIUo3Dt9XwWUNufan",
+     "mb": 58.4
+    },
+    {
+     "name": "출애굽기영해설교26장31-33.MP3",
+     "id": "1XO3L5zYLdEBXtOtEh5Kb1x5MEUL0tlew",
+     "mb": 64.7
+    },
+    {
+     "name": "출애굽기영해설교26장34-37.MP3",
+     "id": "17cyBtH6hB90RhtBBdDPmYVnfQOwDSbjG",
+     "mb": 50.0
+    },
+    {
+     "name": "출애굽기영해설교26장7-9.MP3",
+     "id": "1J0THCuy5ykLLAwZYxkglRY8DJrpDuv-j",
+     "mb": 59.5
+    },
+    {
+     "name": "출애굽기영해설교27장1-2.MP3",
+     "id": "1iXeI2gLxYV24nxw5hH7Sf5wAwa8mv7kJ",
+     "mb": 55.3
+    },
+    {
+     "name": "출애굽기영해설교27장14-16.MP3",
+     "id": "1ZJUrBnKBevvsKOQZ8BtW_yuohSjNYfQV",
+     "mb": 45.1
+    },
+    {
+     "name": "출애굽기영해설교27장17-19.MP3",
+     "id": "1Ia6ear0du6lQUTv0ywzqzfyaMgq8lOyU",
+     "mb": 61.2
+    },
+    {
+     "name": "출애굽기영해설교27장20-21.MP3",
+     "id": "1a9Cq7JD2OrlkTcQkAvcN6pFcj8gV9blw",
+     "mb": 49.4
+    },
+    {
+     "name": "출애굽기영해설교27장3-5.MP3",
+     "id": "1Rmz0Jj2U0yIwhs9PAWos3ZnGr1PSkqu8",
+     "mb": 50.5
+    },
+    {
+     "name": "출애굽기영해설교27장6-8.MP3",
+     "id": "1xpaLNCLjwe6WbVScnM7RukFFafz2xLOf",
+     "mb": 49.8
+    },
+    {
+     "name": "출애굽기영해설교27장9-13(1).MP3",
+     "id": "1ygJm5sJmJh-bwO4XlldvtGRtc4A3HGsP",
+     "mb": 58.1
+    },
+    {
+     "name": "출애굽기영해설교27장9-13(2).MP3",
+     "id": "1cp0yW7CIhtVf6LRaQ_EL3_ohI2RNyN-C",
+     "mb": 49.3
+    },
+    {
+     "name": "출애굽기영해설교28장1-2.MP3",
+     "id": "10wYTxumGQ_gjvlTL2-UKTnhnC8zFpXNn",
+     "mb": 56.0
+    },
+    {
+     "name": "출애굽기영해설교28장11-14.MP3",
+     "id": "1wiGDrVLken4o2zzawuGbY-DQsM4rsQpj",
+     "mb": 58.2
+    },
+    {
+     "name": "출애굽기영해설교28장15-21.MP3",
+     "id": "1A1wFpVFmEFgEYnBF82I8H08YXsxgeYmi",
+     "mb": 55.9
+    },
+    {
+     "name": "출애굽기영해설교28장22-28.MP3",
+     "id": "11a4hCLcwBGoBdcr45Ei-JtKKIHh3pqkJ",
+     "mb": 57.6
+    },
+    {
+     "name": "출애굽기영해설교28장29-30.MP3",
+     "id": "1vxMmn3-CzrRC2-nAk3MkE5Sj092FtRSw",
+     "mb": 53.5
+    },
+    {
+     "name": "출애굽기영해설교28장31-35.MP3",
+     "id": "1ctLlhWLEAjpYNP9cnJiwSJEilFiCBsSj",
+     "mb": 57.5
+    },
+    {
+     "name": "출애굽기영해설교28장36-38.MP3",
+     "id": "19vRLdAWQS_wRgX5gOy3po9tqiAeV-nNf",
+     "mb": 50.8
+    },
+    {
+     "name": "출애굽기영해설교28장39-43.MP3",
+     "id": "1nLSWdx4n9H-ktNw1sgfanQTLmNcc9IMV",
+     "mb": 58.2
+    },
+    {
+     "name": "출애굽기영해설교28장3절.MP3",
+     "id": "1HNSuJU8QvySvK63XNTe9HLMB0LXdssKi",
+     "mb": 43.3
+    },
+    {
+     "name": "출애굽기영해설교28장4-5.MP3",
+     "id": "1ud4awEP6-DnCkV6lNK_atk0GgwOfl1c_",
+     "mb": 53.5
+    },
+    {
+     "name": "출애굽기영해설교28장6-10.MP3",
+     "id": "1HB_suNtQaplJfc8NS-10c7X6FqnDUtqI",
+     "mb": 44.6
+    },
+    {
+     "name": "출애굽기영해설교29장1-3.MP3",
+     "id": "18lDPqBGcqQrt5MGau3kfNI0xickczbzL",
+     "mb": 49.4
+    },
+    {
+     "name": "출애굽기영해설교29장10-12.MP3",
+     "id": "1vCw42TADETHaXTzktiH00aLOOaLbAlWt",
+     "mb": 58.1
+    },
+    {
+     "name": "출애굽기영해설교29장13-14.MP3",
+     "id": "1aFfLGi7urIeXKbdmTGBmaKFEoEaGbnOb",
+     "mb": 48.1
+    },
+    {
+     "name": "출애굽기영해설교29장15-18.MP3",
+     "id": "1H-vM74kPdlZriNeqkHi4wsId73kulIxf",
+     "mb": 55.3
+    },
+    {
+     "name": "출애굽기영해설교29장19-21.MP3",
+     "id": "1gRlaJDsNlGa0bjt1mtUOa5P_Ylx5Ck18",
+     "mb": 46.4
+    },
+    {
+     "name": "출애굽기영해설교29장22-25.MP3",
+     "id": "1PP6KTpucK2OKOrzBhNKV6KvRmnbcFhkI",
+     "mb": 55.3
+    },
+    {
+     "name": "출애굽기영해설교29장26-28.MP3",
+     "id": "16-6mG8rOLC3PK6rmQUEi6YO4ZJ5dwdnL",
+     "mb": 49.8
+    },
+    {
+     "name": "출애굽기영해설교29장29-30.MP3",
+     "id": "1Qsyu4XnZSuGcPOZJDfoMjwOKrkOZxVfR",
+     "mb": 49.4
+    },
+    {
+     "name": "출애굽기영해설교29장31-34.MP3",
+     "id": "1Gh5p7t50m4emI7QX-C2p5hU7Yoc1Z7If",
+     "mb": 58.2
+    },
+    {
+     "name": "출애굽기영해설교29장35 37.mp3",
+     "id": "1bMmq0UVa3mpvPCXBF9E1qd0G4MZx673_",
+     "mb": 54.8
+    },
+    {
+     "name": "출애굽기영해설교29장38-42.MP3",
+     "id": "1me7VirLiEalQ5eC6xxRwKnrrWnhTFzIo",
+     "mb": 53.5
+    },
+    {
+     "name": "출애굽기영해설교29장4-9.MP3",
+     "id": "1XPWOjGDMASqoq6PqqOy4TlN3dT4d0cs7",
+     "mb": 53.9
+    },
+    {
+     "name": "출애굽기영해설교29장43-46.MP3",
+     "id": "1t55xD2CqKUaw4gcxyB5rjQfZLYEnTGyE",
+     "mb": 57.5
+    },
+    {
+     "name": "출애굽기영해설교2장1-5.MP3",
+     "id": "1HhA3dKgWQ199nkrhP1YKEyR6wUT1i-sU",
+     "mb": 70.4
+    },
+    {
+     "name": "출애굽기영해설교2장11-15.MP3",
+     "id": "1UrSnzcZonwfnEOmqLwk3eCkQcTNnaCQ9",
+     "mb": 71.1
+    },
+    {
+     "name": "출애굽기영해설교2장16-22.MP3",
+     "id": "1FtXsWSfDols6QnhV5MhlpmJ5jvWWM2li",
+     "mb": 76.0
+    },
+    {
+     "name": "출애굽기영해설교2장23-25.MP3",
+     "id": "12l5pTkXsto74S3z6Is7NLYQAJKqF8uqZ",
+     "mb": 76.1
+    },
+    {
+     "name": "출애굽기영해설교2장6-10.MP3",
+     "id": "1C8unU5wxxqGnEsfpWz4kb-gH-BuQbjAU",
+     "mb": 66.3
+    },
+    {
+     "name": "출애굽기영해설교30장1-6.MP3",
+     "id": "1vYZYmgngAKZlbozU50-hg6OnV7EQbyBq",
+     "mb": 58.6
+    },
+    {
+     "name": "출애굽기영해설교30장11-16.MP3",
+     "id": "1g9X8VrhhpUuawOXTtDcEpkYmwsc1WyOd",
+     "mb": 58.2
+    },
+    {
+     "name": "출애굽기영해설교30장17-21.MP3",
+     "id": "1zCaPoBJ1IP0H0aL4C42JO_0g33RbQaM_",
+     "mb": 59.5
+    },
+    {
+     "name": "출애굽기영해설교30장22-29.MP3",
+     "id": "1L07pWSoNPUXUYPs_9UWMLpsdFFY3hk2t",
+     "mb": 58.7
+    },
+    {
+     "name": "출애굽기영해설교30장26-29.MP3",
+     "id": "1GatIYgYJNGZYIxMwnLUOUHouihxeAQ3Z",
+     "mb": 46.7
+    },
+    {
+     "name": "출애굽기영해설교30장30-33.MP3",
+     "id": "13mX1tc1W_AEn-pNo-WG2AbPv2l-vKhRw",
+     "mb": 57.0
+    },
+    {
+     "name": "출애굽기영해설교30장34-38.MP3",
+     "id": "1ykmmPm5OOreh-yJFCrxPl8Fm3N64nLoY",
+     "mb": 62.4
+    },
+    {
+     "name": "출애굽기영해설교30장7-10.MP3",
+     "id": "16QYltAyfTznTjSrL_707QOPCQ2JJ8p44",
+     "mb": 50.9
+    },
+    {
+     "name": "출애굽기영해설교31장1-5.MP3",
+     "id": "1OH03uEnHUVNbyZmnqeFTANS4F2VH1R25",
+     "mb": 50.9
+    },
+    {
+     "name": "출애굽기영해설교31장12-14.MP3",
+     "id": "1qg3_ijKMHRQyFFsSB-WnuHgJjwuFxXkt",
+     "mb": 51.6
+    },
+    {
+     "name": "출애굽기영해설교31장15-18.MP3",
+     "id": "1AEZ2QCYEiGKIPh6bTfxJrSflmsxMc1Qa",
+     "mb": 63.3
+    },
+    {
+     "name": "출애굽기영해설교31장6-11.MP3",
+     "id": "1AgKohJQJj12y4gEMzyJfCczCoq8Fxmv_",
+     "mb": 56.7
+    },
+    {
+     "name": "출애굽기영해설교32장13-14.MP3",
+     "id": "1Q5PF32y7MGelTxD7xO3lSFoO8hPYqsjO",
+     "mb": 55.2
+    },
+    {
+     "name": "출애굽기영해설교32장15-20.MP3",
+     "id": "1M0vIv3HC6nTcqxpKkRwpFGtJzmKF4I__",
+     "mb": 45.0
+    },
+    {
+     "name": "출애굽기영해설교32장1절.MP3",
+     "id": "1cZKTse8PkfKdEIwoxpdGxbxUN27OBz_5",
+     "mb": 50.3
+    },
+    {
+     "name": "출애굽기영해설교32장2-4.MP3",
+     "id": "1vUTz1Z_4ULmTlwe8J3mX7-IYncR1wb4y",
+     "mb": 64.7
+    },
+    {
+     "name": "출애굽기영해설교32장21-24.MP3",
+     "id": "1WomLr3rMAFolFBrAO4tXa1tK0l93375h",
+     "mb": 49.8
+    },
+    {
+     "name": "출애굽기영해설교32장25-29.MP3",
+     "id": "1458FUEwmoH_iodibcZ-E5EpTkMn01MwF",
+     "mb": 59.2
+    },
+    {
+     "name": "출애굽기영해설교32장30-32.MP3",
+     "id": "1g4HWetpdaZCcd1Ufn96-AA2AId4J8qwv",
+     "mb": 58.9
+    },
+    {
+     "name": "출애굽기영해설교32장33-35.MP3",
+     "id": "1yl0-8KNgCrdK5p_hwLJtXsEIRT1rHanY",
+     "mb": 57.7
+    },
+    {
+     "name": "출애굽기영해설교32장5-6.mp3",
+     "id": "1Lqj3eTEaX8tks3HMhGlNf92dgc6-pmX2",
+     "mb": 46.4
+    },
+    {
+     "name": "출애굽기영해설교32장7-8.MP3",
+     "id": "1v1jDhXwpJv3YxrwIwMdRXl85lnItBajb",
+     "mb": 62.1
+    },
+    {
+     "name": "출애굽기영해설교32장9-12.MP3",
+     "id": "1lGDrR9UaCAfsKjMJ6DLrP6BzsBhWrTXO",
+     "mb": 54.0
+    },
+    {
+     "name": "출애굽기영해설교33장1-3.MP3",
+     "id": "1eaLTAlcflItE598EMLW_Wt5PZaY3UKyV",
+     "mb": 60.6
+    },
+    {
+     "name": "출애굽기영해설교33장12-13.MP3",
+     "id": "1LKhN6YxK2LbY9uIA7ARbCgiZCQIrtWYP",
+     "mb": 44.7
+    },
+    {
+     "name": "출애굽기영해설교33장14-16.MP3",
+     "id": "1WjRkaouwC9nuQUvXfhlzpzX_ef5ofXCo",
+     "mb": 53.2
+    },
+    {
+     "name": "출애굽기영해설교33장17-19.MP3",
+     "id": "1UOf84UhpkGr1SpB0Uet9OWwGxyFzlFnC",
+     "mb": 39.5
+    },
+    {
+     "name": "출애굽기영해설교33장20-23.MP3",
+     "id": "14jZRdNQFQOT7NhJ-ejFPJnj8mWcEzwgk",
+     "mb": 53.5
+    },
+    {
+     "name": "출애굽기영해설교33장4-6.MP3",
+     "id": "1k7T-8KDdIx8oRw0xh7f0_oQp7dca4gwD",
+     "mb": 54.2
+    },
+    {
+     "name": "출애굽기영해설교33장7-11.MP3",
+     "id": "1YggMktIUSe6jQO7eT6poUXxYOVbvLopA",
+     "mb": 50.1
+    },
+    {
+     "name": "출애굽기영해설교34장1-3.MP3",
+     "id": "1-rgtWfhlTVTBAPvbJQ-bQ_-BMNL2l3l3",
+     "mb": 42.6
+    },
+    {
+     "name": "출애굽기영해설교34장10-12.MP3",
+     "id": "1sTYtubC4tN0pvdt7WkXT_MXwGZh_TKdk",
+     "mb": 50.3
+    },
+    {
+     "name": "출애굽기영해설교34장13-17.MP3",
+     "id": "158sY7Vucvq1sv2B-nXYlKhjSkBkrkgWx",
+     "mb": 49.7
+    },
+    {
+     "name": "출애굽기영해설교34장18-20.MP3",
+     "id": "1oWGBTE0kvVhorzHHbSI56A5cW3PUWLr8",
+     "mb": 58.1
+    },
+    {
+     "name": "출애굽기영해설교34장18-22 절기영해.MP3",
+     "id": "1VxRX3ZIG71882VZLmBmF8Xtemf8jLlRk",
+     "mb": 31.1
+    },
+    {
+     "name": "출애굽기영해설교34장21-24.MP3",
+     "id": "1ERdehjjWI_MqgVS_8OKtfvQ0F1uMByTJ",
+     "mb": 28.9
+    },
+    {
+     "name": "출애굽기영해설교34장25-26.MP3",
+     "id": "1Ob73IQdzVPUO8zxJ98q4egusSn3D8TJh",
+     "mb": 46.0
+    },
+    {
+     "name": "출애굽기영해설교34장27-31.MP3",
+     "id": "1Hn-xZ3o2aBqx5aPdp4LBjRQHHXZoGc4B",
+     "mb": 48.9
+    },
+    {
+     "name": "출애굽기영해설교34장32-35.MP3",
+     "id": "1zZqPRBObget6hOrrF8A6STef8pad-NOI",
+     "mb": 50.9
+    },
+    {
+     "name": "출애굽기영해설교34장4-6.MP3",
+     "id": "1vqJenVPEibVQeqa5jgcHEqsRYVWB-Vax",
+     "mb": 52.2
+    },
+    {
+     "name": "출애굽기영해설교34장7-9.MP3",
+     "id": "1XIcQUfA-PHrP1j-sV97GloYJHi0EdNHe",
+     "mb": 46.4
+    },
+    {
+     "name": "출애굽기영해설교35장1-3.MP3",
+     "id": "1MpWMzkG7XDZRgacbFv-FxjlkDlQzRuNj",
+     "mb": 52.5
+    },
+    {
+     "name": "출애굽기영해설교3장1-6.MP3",
+     "id": "1xuz4G3J6sEdA4bACEYaT9idmfBcBkxDI",
+     "mb": 85.6
+    },
+    {
+     "name": "출애굽기영해설교3장11-14.MP3",
+     "id": "1T1NVXUtwxt34WGDQ_9dblD7q6h-jjUeO",
+     "mb": 73.9
+    },
+    {
+     "name": "출애굽기영해설교3장15-18.MP3",
+     "id": "1ya3TgpdYS-pIMDJSDNkcYZ-RUmzgJz8D",
+     "mb": 64.2
+    },
+    {
+     "name": "출애굽기영해설교3장19-22.MP3",
+     "id": "1Pjnpu10mq_en7ujX5j5oVgSsZYak3nYF",
+     "mb": 64.4
+    },
+    {
+     "name": "출애굽기영해설교3장7-10.MP3",
+     "id": "1Qb_pYQ1hKEL1EopnHgFK3h3dWgGT2anT",
+     "mb": 74.0
+    },
+    {
+     "name": "출애굽기영해설교4장1-5.MP3",
+     "id": "1d0bqIpkOGvR12tj81-Yx13svC_E9H3Sl",
+     "mb": 67.4
+    },
+    {
+     "name": "출애굽기영해설교4장10-14.MP3",
+     "id": "1xGU2Muh8J_XJIQAKO4hIKYt2pARdu1AT",
+     "mb": 79.3
+    },
+    {
+     "name": "출애굽기영해설교4장15-18.MP3",
+     "id": "1_Zw5ervedmle6Qsu4rYximrxIReeH42Z",
+     "mb": 71.2
+    },
+    {
+     "name": "출애굽기영해설교4장19-23.MP3",
+     "id": "1k3_cSQvldwzbSVzaXWDfzVFdwZzwKvTE",
+     "mb": 79.7
+    },
+    {
+     "name": "출애굽기영해설교4장24-31.MP3",
+     "id": "1qJqbDd9ppStQojkT36QiqPj_jDV8Tq7p",
+     "mb": 69.2
+    },
+    {
+     "name": "출애굽기영해설교4장6-9.MP3",
+     "id": "14tz7XWpmvJPhenzukFXippgp3PynUEEx",
+     "mb": 70.7
+    },
+    {
+     "name": "출애굽기영해설교5장1-4.MP3",
+     "id": "1ldzRZ-q6qG_PxKqg840rlE5K47z2y9t4",
+     "mb": 72.2
+    },
+    {
+     "name": "출애굽기영해설교5장10-14.MP3",
+     "id": "1TfDNpKl6rStDn37WYm6BnXvASVe7LI5q",
+     "mb": 75.6
+    },
+    {
+     "name": "출애굽기영해설교5장15-19.MP3",
+     "id": "1Lo_CZSe9xFbZW0DG-Q_gj6i9Fl7TuQsJ",
+     "mb": 62.4
+    },
+    {
+     "name": "출애굽기영해설교5장20-23.MP3",
+     "id": "1XL973G7SeA88I9c1T6ngvEXEjhq-7dUQ",
+     "mb": 77.1
+    },
+    {
+     "name": "출애굽기영해설교5장5-9.MP3",
+     "id": "1HSi1F2rsFhz7W5ZXDrQ_r08LE9TnBcAY",
+     "mb": 63.5
+    },
+    {
+     "name": "출애굽기영해설교6장1-8.MP3",
+     "id": "1fpV-uNzJE5_TXsblORFu8EaBA030x1Ts",
+     "mb": 69.2
+    },
+    {
+     "name": "출애굽기영해설교6장14-30.MP3",
+     "id": "1uzPZlkaDJ5WJ430TGBH1I5M2zDzial0F",
+     "mb": 80.1
+    },
+    {
+     "name": "출애굽기영해설교6장9-13.MP3",
+     "id": "1u0xQ8mD-0QGYnneprpbULtb9wvdKN4VG",
+     "mb": 63.1
+    },
+    {
+     "name": "출애굽기영해설교7장1-7.MP3",
+     "id": "16CeOgBz4QuNQUgvylHRx22KYVh_WjENE",
+     "mb": 64.7
+    },
+    {
+     "name": "출애굽기영해설교7장14-18.MP3",
+     "id": "1Ad9jVrpHOM6CS-ju5ZORn-h0lS97gMUQ",
+     "mb": 79.3
+    },
+    {
+     "name": "출애굽기영해설교7장19-25.MP3",
+     "id": "1B0b5a8TKFdtdwSgHVjy0amuPesWOZTUv",
+     "mb": 79.0
+    },
+    {
+     "name": "출애굽기영해설교7장8-13.MP3",
+     "id": "17mznWTQecBkMEhCmQsIDnIsX8Ud7msaT",
+     "mb": 72.3
+    },
+    {
+     "name": "출애굽기영해설교8장1-7.MP3",
+     "id": "1AaSVmsrU5GYiVh9fYiQU8n_xXdwmcGZ-",
+     "mb": 64.4
+    },
+    {
+     "name": "출애굽기영해설교8장16-19.MP3",
+     "id": "1Rbcg5Qc2Izcl02zh30sMDgi5OiTjANFt",
+     "mb": 51.3
+    },
+    {
+     "name": "출애굽기영해설교8장20-24.MP3",
+     "id": "1xx3bkGxVZWU7tHoAMsMuFBuaYnjVmJUY",
+     "mb": 49.4
+    },
+    {
+     "name": "출애굽기영해설교8장25-32.MP3",
+     "id": "1ap3RWuHhfwPJsMgwBzNVrqbym10m_XRe",
+     "mb": 62.3
+    },
+    {
+     "name": "출애굽기영해설교8장8-15.MP3",
+     "id": "1es6P0E6AZS4QvAZHOp7vL9qPqP8C5GV8",
+     "mb": 50.6
+    },
+    {
+     "name": "출애굽기영해설교9장1-7.MP3",
+     "id": "1s98hqRAaCeUdAuvEPM4mMpZPnbqPTLc0",
+     "mb": 64.4
+    },
+    {
+     "name": "출애굽기영해설교9장13-21.MP3",
+     "id": "1lBTdS6VssWBrXmtSsnG_jjwsr7NN76xc",
+     "mb": 60.7
+    },
+    {
+     "name": "출애굽기영해설교9장22-26.MP3",
+     "id": "1uyyDnDpgoAzXfN_CUU-Nfa8DZXEOOOYH",
+     "mb": 54.9
+    },
+    {
+     "name": "출애굽기영해설교9장27-32.MP3",
+     "id": "13WMwSJH6duW8MiBmA1-YfNnJOlAkDQG3",
+     "mb": 45.2
+    },
+    {
+     "name": "출애굽기영해설교9장31-35.MP3",
+     "id": "1CK99_iUx_hRCvWsZy8ssHNv684oXuyn4",
+     "mb": 57.2
+    },
+    {
+     "name": "출애굽기영해설교9장8-12.MP3",
+     "id": "1zIUY2Dhd__HFC-rp9SuZJQuKD0iArYAI",
+     "mb": 53.1
+    }
+   ]
+  },
+  "주기도문": {
+   "folder_id": "1DiIQwnygW2N9Z7i4x48yc4DLSglMDW9V",
+   "files": [
+    {
+     "name": "주기도문영해설교특강.1.mp3",
+     "id": "1p7_hFNTUFIF7WlBOdvxmKFmasUuSfZKb",
+     "mb": 28.5
+    },
+    {
+     "name": "주기도문영해설교특강.2.mp3",
+     "id": "12mhgSXg2L41NrH3VdDkYQk_TQQ_8z7Pd",
+     "mb": 27.3
+    }
+   ]
+  },
+  "십계명": {
+   "folder_id": "1IiaHqyilPtjoph8Z1UHuXhbC_dg2egok",
+   "files": [
+    {
+     "name": "십계명영해설교 특강.1.mp3",
+     "id": "1p4b34gJOV2aFNMIl5eV2KsOXANingUty",
+     "mb": 73.8
+    },
+    {
+     "name": "십계명영해설교 특강.10.mp3",
+     "id": "1ePLPFOYmbHffRqgEYHaYeQeyvSO_QCQZ",
+     "mb": 34.9
+    },
+    {
+     "name": "십계명영해설교 특강.2.mp3",
+     "id": "1GWrgdTCtJOcmhm93242S4VY1lYlVLy1F",
+     "mb": 28.5
+    },
+    {
+     "name": "십계명영해설교 특강.3.mp3",
+     "id": "1d37_4h5BQOuxhM1S9V4JMJ6Uns9821YQ",
+     "mb": 38.4
+    },
+    {
+     "name": "십계명영해설교 특강.4.mp3",
+     "id": "13nVDhVgLFgLGODHHQ8uGyH3MheIXAWEq",
+     "mb": 46.1
+    },
+    {
+     "name": "십계명영해설교 특강.5.mp3",
+     "id": "1tS_YM1nECQF-8Qnk8PjAZz5o9rXzo0el",
+     "mb": 49.8
+    },
+    {
+     "name": "십계명영해설교 특강.6.mp3",
+     "id": "12s-CMTDLc8QxAUFZfe6CxQauycen702t",
+     "mb": 46.4
+    },
+    {
+     "name": "십계명영해설교 특강.7.mp3",
+     "id": "1IOKgzekgWg5IggQ6jL4d5zPRJ3LHZr-D",
+     "mb": 37.8
+    },
+    {
+     "name": "십계명영해설교 특강.8.mp3",
+     "id": "1zuDZkBzE1YEISPQtd6MLZDmRX02NKg2H",
+     "mb": 35.6
+    },
+    {
+     "name": "십계명영해설교 특강.9.mp3",
+     "id": "1-5o2Kgy1q52KxP0hA50JlFq29-73HLwk",
+     "mb": 32.5
+    }
+   ]
+  },
+  "창세기": {
+   "folder_id": "1Ei160ckW_3pZJwd4LXpQi4KEs55_oIbi",
+   "files": [
+    {
+     "name": "창세기1장1절.mp3",
+     "id": "1dpZ1xn3BOxBve2fON4qDAq0Tyzqfm09p",
+     "mb": 18.6
+    },
+    {
+     "name": "창세기영해설교10장1-32.mp3",
+     "id": "1eGNmvleGjoLtZI1PsOkdvOLIuMreFNAO",
+     "mb": 28.2
+    },
+    {
+     "name": "창세기영해설교11장1-9.mp3",
+     "id": "1bK3ng2lFHpUtnMma0EUZL2jNsPd44RGp",
+     "mb": 27.8
+    },
+    {
+     "name": "창세기영해설교11장10-32.mp3",
+     "id": "1vSLaoKt1yGIpdwrccnP7-a2huckvXy8b",
+     "mb": 29.3
+    },
+    {
+     "name": "창세기영해설교12장1-9.mp3",
+     "id": "1glRGPXZXj8jcZqVT1_6YlDuwgmuNFQjS",
+     "mb": 32.3
+    },
+    {
+     "name": "창세기영해설교12장10-20.mp3",
+     "id": "1UfXCzTBBkq8loB_m9NbDx-egLfdPB0ic",
+     "mb": 36.9
+    },
+    {
+     "name": "창세기영해설교13장1-10.mp3",
+     "id": "1jLYumqJvAnTaiKOnM470zyE6Lgj8-vee",
+     "mb": 30.3
+    },
+    {
+     "name": "창세기영해설교13장11-18.mp3",
+     "id": "1QMN0eozg3VyPaXf7bbnaabhWYZF2CHyu",
+     "mb": 27.7
+    },
+    {
+     "name": "창세기영해설교14장1-12.mp3",
+     "id": "1V9_DySpWz4X-ZHX6UJ-WsiUw0dzkaSqe",
+     "mb": 31.2
+    },
+    {
+     "name": "창세기영해설교14장13-24.mp3",
+     "id": "1B1GE01lyTbqCgSqD30nQaEe06hfqR3hv",
+     "mb": 24.8
+    },
+    {
+     "name": "창세기영해설교14장17-24.mp3",
+     "id": "1KHf0aVAxbsT0ihfoTxbyd3FdHw5aqoDE",
+     "mb": 30.3
+    },
+    {
+     "name": "창세기영해설교15장1-11.mp3",
+     "id": "1SvnyIwklm7GzjAGpSjhcLEo28YTHsPF4",
+     "mb": 77.3
+    },
+    {
+     "name": "창세기영해설교15장12-21.mp3",
+     "id": "1J1X3LNd4fVUzuSNKrLYAHnVQktGJr_c0",
+     "mb": 28.0
+    },
+    {
+     "name": "창세기영해설교16장1-6.mp3",
+     "id": "1_hB4lalzjHicuE3rPe-zjsaJY_IkpPAt",
+     "mb": 31.7
+    },
+    {
+     "name": "창세기영해설교16장7-16.mp3",
+     "id": "1-lumldt2S5FkfstPYX6cG-F285vh2zqm",
+     "mb": 30.4
+    },
+    {
+     "name": "창세기영해설교17장1-3.mp3",
+     "id": "1b47ZW3fHVXtGHcb_QL8KknROXJDNiAFr",
+     "mb": 26.3
+    },
+    {
+     "name": "창세기영해설교17장15-19.mp3",
+     "id": "1HGnW-KlyxOOCo57v-qimpoejkUxP74oV",
+     "mb": 27.7
+    },
+    {
+     "name": "창세기영해설교17장20-27.mp3",
+     "id": "1Zxw5RSO3TT-5mgz4eijx_ziTdCI9xPVP",
+     "mb": 29.4
+    },
+    {
+     "name": "창세기영해설교17장4-8.mp3",
+     "id": "1-r-LQalWQhvmUfLPdV727KWM728Yp0EG",
+     "mb": 26.6
+    },
+    {
+     "name": "창세기영해설교17장9-14.mp3",
+     "id": "1d8vhB7vC5yZBvJyEXqkuJ4KvwOAL0jxG",
+     "mb": 29.8
+    },
+    {
+     "name": "창세기영해설교18장1-8.mp3",
+     "id": "1I0CnQTxWnvyNisI22AbkBQ-U426vF79J",
+     "mb": 31.4
+    },
+    {
+     "name": "창세기영해설교18장16-22.mp3",
+     "id": "1uW2CTRTNdoSHv1is8OZspykiZituEy4B",
+     "mb": 26.4
+    },
+    {
+     "name": "창세기영해설교18장23-33.mp3",
+     "id": "1JqVdo9dj_OCxT3-0tkovxxIlXF72km0v",
+     "mb": 25.4
+    },
+    {
+     "name": "창세기영해설교18장9-18.mp3",
+     "id": "1gxJBQ9ehjOd1nixjNETzgrxvM3SsO6z1",
+     "mb": 26.5
+    },
+    {
+     "name": "창세기영해설교19장1-11.mp3",
+     "id": "1XNYN8WmrST5tzkZ8C_2IxDObFMracAMa",
+     "mb": 30.0
+    },
+    {
+     "name": "창세기영해설교19장12-22.mp3",
+     "id": "1Dzw3FcDHHjqJ6xMe8G9kFIbp0GWtcFX-",
+     "mb": 30.1
+    },
+    {
+     "name": "창세기영해설교19장23-29.mp3",
+     "id": "1FVXGKli4IWuEQoq-lUoF_fL75pGMUquM",
+     "mb": 22.6
+    },
+    {
+     "name": "창세기영해설교19장30-38.mp3",
+     "id": "122Tmv3mUghF7H8bRb0M8gjXHwuPfIc6G",
+     "mb": 26.5
+    },
+    {
+     "name": "창세기영해설교1장1-5.mp3",
+     "id": "1wVH_t46Bj6uI6CJVFqIgOHpSkJbnqYRU",
+     "mb": 24.7
+    },
+    {
+     "name": "창세기영해설교1장14-25.mp3",
+     "id": "1T8DlFfH0W5B7wmwjvxBjGeLKAYyyScNi",
+     "mb": 22.7
+    },
+    {
+     "name": "창세기영해설교1장26-31.mp3",
+     "id": "1vyO57UBLNUH-3uu0TDv8y-JPDxxurGTf",
+     "mb": 23.3
+    },
+    {
+     "name": "창세기영해설교1장6-13.mp3",
+     "id": "1mKFhkUWdoJB0HoKX85lannd2RkFQ-HHm",
+     "mb": 25.3
+    },
+    {
+     "name": "창세기영해설교20장1-8.mp3",
+     "id": "1Q4sJDPACDxjf3QBOZ_Qi0djZf-m-VFV5",
+     "mb": 29.2
+    },
+    {
+     "name": "창세기영해설교20장9-18.mp3",
+     "id": "1HFDyyqHt9FjUmMTG3b2jmdqAe7Q5jHMV",
+     "mb": 29.0
+    },
+    {
+     "name": "창세기영해설교21장1-8.mp3",
+     "id": "1TtIu-35Rz2PVETq0ys4RK31ThIuC-JwD",
+     "mb": 27.8
+    },
+    {
+     "name": "창세기영해설교21장15-21.mp3",
+     "id": "158TNJ3fWX7PXcGQu3c4fz0kGMCO0iZdh",
+     "mb": 32.8
+    },
+    {
+     "name": "창세기영해설교21장22-34.mp3",
+     "id": "1-jkffZkZPlzbt0aA0T4-iaTKkjlqSDdY",
+     "mb": 27.3
+    },
+    {
+     "name": "창세기영해설교21장9-14.mp3",
+     "id": "1tpzC_3qBgzkFdTnHlP5_wPMB0H6NOPmK",
+     "mb": 28.9
+    },
+    {
+     "name": "창세기영해설교22장1-8.mp3",
+     "id": "1xVmgiU4unyUMX5wMaMHYlBTR1fSC5HEl",
+     "mb": 29.1
+    },
+    {
+     "name": "창세기영해설교22장15-24.mp3",
+     "id": "1tO8lLWOTsg840SRa0kkygSITc35mJ9lC",
+     "mb": 31.1
+    },
+    {
+     "name": "창세기영해설교22장9-14.mp3",
+     "id": "1ZroMEoKrVy9tAWeCz-0qXiaZPTHm3xjg",
+     "mb": 29.4
+    },
+    {
+     "name": "창세기영해설교23장1-7.mp3",
+     "id": "1XS0hHIgC9XtXS0_f6DLqIFxtf-wxQqa2",
+     "mb": 35.8
+    },
+    {
+     "name": "창세기영해설교23장14-20.mp3",
+     "id": "1cePq3hd0GBevhE0_jqgHKjvZp565iRYL",
+     "mb": 35.8
+    },
+    {
+     "name": "창세기영해설교23장8-13.mp3",
+     "id": "1K-Ay8Tka3_qS7icK59n1L8MGU_ESlYn-",
+     "mb": 40.6
+    },
+    {
+     "name": "창세기영해설교24장1-6.mp3",
+     "id": "1wvFN2eqJxhrobF_2TGF-xcQetWysQMOF",
+     "mb": 34.2
+    },
+    {
+     "name": "창세기영해설교24장11-15...mp3",
+     "id": "1k36f4wWx6OBS3K5SLaS3TNoMo647Mn2J",
+     "mb": 86.1
+    },
+    {
+     "name": "창세기영해설교24장16-21.mp3",
+     "id": "1PYWGZxH4t79aPvMo4rUbeTeBlsrurZs7",
+     "mb": 29.6
+    },
+    {
+     "name": "창세기영해설교24장22-28.mp3",
+     "id": "1-WH5qRa843bwUtICKOXDDjvTTsk5u8Lu",
+     "mb": 25.8
+    },
+    {
+     "name": "창세기영해설교24장29-33.mp3",
+     "id": "1RQpE6sNUqD2Y8JYW4uQG3TiieSSjG6IW",
+     "mb": 38.4
+    },
+    {
+     "name": "창세기영해설교24장34-55.mp3",
+     "id": "1JWgf1nrLm-i8ZmRGE5mjz0dA2wAh6jm_",
+     "mb": 35.2
+    },
+    {
+     "name": "창세기영해설교24장56-61.mp3",
+     "id": "1Ja4nlUu_1nio3-bFRCO5fDwZcwAqCckH",
+     "mb": 33.9
+    },
+    {
+     "name": "창세기영해설교24장62-67.mp3",
+     "id": "13cZ5kM8wB4nJm85-9XRu8soy8NR0wHYn",
+     "mb": 36.6
+    },
+    {
+     "name": "창세기영해설교24장7-10.mp3",
+     "id": "12nGaMhS6hJIfTu7rux57YSO220zQ-MMb",
+     "mb": 34.8
+    },
+    {
+     "name": "창세기영해설교25장1-6.mp3",
+     "id": "1r75CYKduLOe4_cqwMD6ugzXt6GxgbyIX",
+     "mb": 35.8
+    },
+    {
+     "name": "창세기영해설교25장19-26.mp3",
+     "id": "1uTG6t1TDMOgWkB7Dq-t0wIXxvNb7B7wX",
+     "mb": 39.2
+    },
+    {
+     "name": "창세기영해설교25장27-30.mp3",
+     "id": "1yLWR7jU97v7ijSuE0G93k6CTdOi01mJR",
+     "mb": 35.9
+    },
+    {
+     "name": "창세기영해설교25장31-34.mp3",
+     "id": "1fe-qRtQjU2UZvMO3Zg9Q6u00IE0GsXIv",
+     "mb": 41.5
+    },
+    {
+     "name": "창세기영해설교25장7-18.mp3",
+     "id": "1mbmqPcJwYKhnx-F7vEi3gD6MgJ-8nGzz",
+     "mb": 37.8
+    },
+    {
+     "name": "창세기영해설교26장1-5.mp3",
+     "id": "1jZik1jEcd-znk2WHVU6vDDJ1lURubjYJ",
+     "mb": 39.5
+    },
+    {
+     "name": "창세기영해설교26장12-16.mp3",
+     "id": "1dsewhUZPC_26OXYDKWIBgk5tTIfeS-zA",
+     "mb": 36.5
+    },
+    {
+     "name": "창세기영해설교26장17-25.mp3",
+     "id": "1YWbGIBGD9AnV39J2N5I6tVIxLJ9gqls6",
+     "mb": 38.0
+    },
+    {
+     "name": "창세기영해설교26장26-35.mp3",
+     "id": "15-_D4E_KLGaThOuO2AvgHM3fRhzC2DNY",
+     "mb": 61.6
+    },
+    {
+     "name": "창세기영해설교26장6-11.mp3",
+     "id": "1CBi4cmtoUWthb6WWjAe1AkH7mMpfoJcf",
+     "mb": 36.7
+    },
+    {
+     "name": "창세기영해설교27장1-7.mp3",
+     "id": "1JqL31K9B0fGBZy51VahwoRHs6EYp92pi",
+     "mb": 50.2
+    },
+    {
+     "name": "창세기영해설교27장18-25.MP3",
+     "id": "1Wh7yEQ02m5ppCy8JeZZ6jAdeirL-bsV0",
+     "mb": 69.4
+    },
+    {
+     "name": "창세기영해설교27장26-29.mp3",
+     "id": "13mSmrMIdRN82TREgRIjZuLnJUjaXicie",
+     "mb": 74.8
+    },
+    {
+     "name": "창세기영해설교27장30-40.mp3",
+     "id": "1FruqiRbTLB6bNPnIG4fJGyXobYt8fQx3",
+     "mb": 63.6
+    },
+    {
+     "name": "창세기영해설교27장41-46.mp3",
+     "id": "1bRZ09tlINsil085F5CMlCNH-wv1Y95Eq",
+     "mb": 68.1
+    },
+    {
+     "name": "창세기영해설교27장8-17.MP3",
+     "id": "1AsfyoW7GkaFBiLL-i9XnpUaE3YLpZ4yh",
+     "mb": 72.2
+    },
+    {
+     "name": "창세기영해설교28장1-5.mp3",
+     "id": "1UcVY0GYejvVwFjcIu8VaPf8QTFf6gmlf",
+     "mb": 56.7
+    },
+    {
+     "name": "창세기영해설교28장10-15.mp3",
+     "id": "14dqeievT8m60_zdEf9f_I6brPCfbGiA7",
+     "mb": 70.1
+    },
+    {
+     "name": "창세기영해설교28장16-22.mp3",
+     "id": "11AwZFLmhTYVwVHWXXKDmcbLJA340PsbS",
+     "mb": 51.4
+    },
+    {
+     "name": "창세기영해설교28장6-9.mp3",
+     "id": "1QgSu5p_E4GYFFKFbg2HKhoFQcNCd5YE-",
+     "mb": 64.3
+    },
+    {
+     "name": "창세기영해설교29장1-9.mp3",
+     "id": "1ErVA9o73yYThghigrqrM22YBoohdBkqP",
+     "mb": 62.1
+    },
+    {
+     "name": "창세기영해설교29장15-24.mp3",
+     "id": "12aYpuIAEKQU4cUPshfXszRN2pOBV7z-2",
+     "mb": 64.4
+    },
+    {
+     "name": "창세기영해설교29장25-30.mp3",
+     "id": "15-_YANyO0Qkx9vaIp4EU9ogh8-M_GnBF",
+     "mb": 53.4
+    },
+    {
+     "name": "창세기영해설교29장31-35.mp3",
+     "id": "1MAnJoCx7R2FXqLuYiBLkYip33queLyX_",
+     "mb": 64.5
+    },
+    {
+     "name": "창세기영해설교29장9-14.mp3",
+     "id": "19vdC4SGKz7cN4GUQw--JCAiivGqJybP4",
+     "mb": 66.8
+    },
+    {
+     "name": "창세기영해설교2장1-7.mp3",
+     "id": "1tR7x0WmVIOEOqZsOc2TIKeW3ZbZwr5QD",
+     "mb": 25.3
+    },
+    {
+     "name": "창세기영해설교2장18-25.mp3",
+     "id": "1HhJJUAVdkda3-H9KdJdVXqymo1ahbnpW",
+     "mb": 27.9
+    },
+    {
+     "name": "창세기영해설교2장8-17.mp3",
+     "id": "1vt9u6n7HJ89ZjBO1CaommoBojBb7Q42D",
+     "mb": 25.3
+    },
+    {
+     "name": "창세기영해설교30장1-6.mp3",
+     "id": "1S0pPpSViV5xsVvzGdZWQL-D7QCcwJ4FD",
+     "mb": 62.2
+    },
+    {
+     "name": "창세기영해설교30장14-16.MP3",
+     "id": "1t_SCTGojWpm5QmHW5f1l1T83o7maQ3gn",
+     "mb": 89.9
+    },
+    {
+     "name": "창세기영해설교30장17-24.MP3",
+     "id": "1b77r2HDPWBkBOhRhjSCFU-XjLJxNwsCY",
+     "mb": 91.0
+    },
+    {
+     "name": "창세기영해설교30장25-31.MP3",
+     "id": "14r1v1O-DWZWq06f8SFvmaEAM3uHKslKU",
+     "mb": 80.5
+    },
+    {
+     "name": "창세기영해설교30장32-36.MP3",
+     "id": "1M2Zgx1koH3imIcTAks0rAQgWbHRdlfWQ",
+     "mb": 82.5
+    },
+    {
+     "name": "창세기영해설교30장7-13.mp3",
+     "id": "1Z939W86lEMj4-TG5COX0_wrrPU0_OU4Z",
+     "mb": 75.3
+    },
+    {
+     "name": "창세기영해설교31장1-13.MP3",
+     "id": "1pzKIHqR3T6hMpRtwcAbQ-x3N4Q1v1trZ",
+     "mb": 81.3
+    },
+    {
+     "name": "창세기영해설교31장14-25.MP3",
+     "id": "16EqPvleRvFtuRGgTwCObEJur1RmNsBYC",
+     "mb": 80.9
+    },
+    {
+     "name": "창세기영해설교31장26-35.MP3",
+     "id": "1pj3W7AfEKbaircY7caJYZG4kxYqc_YFN",
+     "mb": 80.0
+    },
+    {
+     "name": "창세기영해설교31장36-42.MP3",
+     "id": "1a8D2vnKVHUNir5PDhG5eJR8VFWnEhLiq",
+     "mb": 76.0
+    },
+    {
+     "name": "창세기영해설교31장43-55.MP3",
+     "id": "1SpbQuRZArSKHR7HWchDExxEDg4H8tb99",
+     "mb": 75.5
+    },
+    {
+     "name": "창세기영해설교32장1-8.MP3",
+     "id": "1vZmTHhbjJjYlUC_nagnSNSbb7spy3yjm",
+     "mb": 72.5
+    },
+    {
+     "name": "창세기영해설교32장17-25.MP3",
+     "id": "1QOk79v15y-lJKlGKbNpXbS9gvclUwNN_",
+     "mb": 73.7
+    },
+    {
+     "name": "창세기영해설교32장26-32.MP3",
+     "id": "1LdaPVKLA3cAwzurynjZ2dddKNwIoroEB",
+     "mb": 85.5
+    },
+    {
+     "name": "창세기영해설교32장9-16.MP3",
+     "id": "1ytbDChL292ouCdl5E5Cqk2hgpl1YUUyY",
+     "mb": 89.0
+    },
+    {
+     "name": "창세기영해설교33장1-11.MP3",
+     "id": "1z5DfuxEtiysQwJ2tbxd97Bwz3K4ZK-X1",
+     "mb": 78.4
+    },
+    {
+     "name": "창세기영해설교33장12-20.MP3",
+     "id": "16XDG-xgifmX_vY5cP56ZOfmNUKRBbrl-",
+     "mb": 90.3
+    },
+    {
+     "name": "창세기영해설교34장1-7.MP3",
+     "id": "1he5npauIDRQvl6dVLujTkVnPMcTELA7c",
+     "mb": 97.4
+    },
+    {
+     "name": "창세기영해설교34장18-24.MP3",
+     "id": "1dHvy9H4-i5qW3tJKScMcyRrQk7WmdHvd",
+     "mb": 78.5
+    },
+    {
+     "name": "창세기영해설교34장25-31.MP3",
+     "id": "1RAZNRcGtnKYbYlGkYdkGzesGhlH1R0BF",
+     "mb": 96.4
+    },
+    {
+     "name": "창세기영해설교34장8-17.MP3",
+     "id": "1cTihNuhMVQlLrk2QCvO9TVbTaH7mKJtC",
+     "mb": 86.6
+    },
+    {
+     "name": "창세기영해설교35장1-8.MP3",
+     "id": "1I3xUHC9g8P_-azwWVqjWCjnvLpdz9f2U",
+     "mb": 90.7
+    },
+    {
+     "name": "창세기영해설교35장21-29.MP3",
+     "id": "1aamz-HFy5M1sTnNscv6N2fsob_Nnb48V",
+     "mb": 79.9
+    },
+    {
+     "name": "창세기영해설교35장9-20.MP3",
+     "id": "1G4_O0t_fE_5ErkFUFWJ1LxpsBpoxWKGV",
+     "mb": 94.8
+    },
+    {
+     "name": "창세기영해설교36장1-43.MP3",
+     "id": "1PbGYgovrO0Tb8rNSlf7uEaFdZWvg2QSa",
+     "mb": 78.9
+    },
+    {
+     "name": "창세기영해설교37장1-4.MP3",
+     "id": "1c6MHuVR6NJCTq5ogJzl-wsBs-mZA94jR",
+     "mb": 90.2
+    },
+    {
+     "name": "창세기영해설교37장12-19.MP3",
+     "id": "1ZRg3LogyBJ9nijJDfyWnzf6Y_3SNE1cb",
+     "mb": 85.5
+    },
+    {
+     "name": "창세기영해설교37장20-28.MP3",
+     "id": "1O8TcALu3r4U78597cs5XC9q0Mzx_qHL9",
+     "mb": 79.8
+    },
+    {
+     "name": "창세기영해설교37장29-36.MP3",
+     "id": "1HvTMbaRpglex0JczeTpCJ02PXhp7_SUt",
+     "mb": 94.3
+    },
+    {
+     "name": "창세기영해설교37장5-11.MP3",
+     "id": "19LTwwqNG8atHHRUhBECEVjmerhum5udw",
+     "mb": 81.7
+    },
+    {
+     "name": "창세기영해설교38장1-11.MP3",
+     "id": "1TNsbeatjYIW2jKEmj_oFA05CtMdWk_m7",
+     "mb": 80.4
+    },
+    {
+     "name": "창세기영해설교38장12-18.MP3",
+     "id": "1DrY-zrIYB3ASVRHL7xVx7C97MMFMiEjK",
+     "mb": 82.9
+    },
+    {
+     "name": "창세기영해설교38장19-26.MP3",
+     "id": "1WhcdeDe1v33Tm8YkPCqwxd_7TDzuv5QO",
+     "mb": 81.3
+    },
+    {
+     "name": "창세기영해설교38장27-30.MP3",
+     "id": "1wrbL8UNvgzo_fjBbBq-3T6USePe2B91D",
+     "mb": 84.6
+    },
+    {
+     "name": "창세기영해설교39장1-6.MP3",
+     "id": "1WOBbGq-09xRgyyX_KpoYilcjD--xZY3i",
+     "mb": 88.2
+    },
+    {
+     "name": "창세기영해설교39장16-23.MP3",
+     "id": "1LsganmpRr3qx608y7mGoPUFrq5Tn7Sg5",
+     "mb": 83.0
+    },
+    {
+     "name": "창세기영해설교39장7-15.MP3",
+     "id": "11-GBLzH4joRmnsZF64GTdt7aXTDjMD5v",
+     "mb": 87.7
+    },
+    {
+     "name": "창세기영해설교3장1-7.mp3",
+     "id": "1mfe0QgA7OpVFys83mp5Wctesgmhz7XiS",
+     "mb": 22.9
+    },
+    {
+     "name": "창세기영해설교3장14-24.mp3",
+     "id": "1JvhR1p_u2upygmlcKmm8AFvI4rOUQFBN",
+     "mb": 27.2
+    },
+    {
+     "name": "창세기영해설교3장8-13.mp3",
+     "id": "12-0VPEuILb-FYsh__NBi0DYOpvpD3aU2",
+     "mb": 14.4
+    },
+    {
+     "name": "창세기영해설교40장1-8.MP3",
+     "id": "1dR80kQ_7CsjeN8WOtUj--AEt5EJrwH05",
+     "mb": 88.4
+    },
+    {
+     "name": "창세기영해설교40장16-23.MP3",
+     "id": "1C6grMZw1WRgCO-p5CtT_gThMykhHZ1q6",
+     "mb": 81.8
+    },
+    {
+     "name": "창세기영해설교40장9-15.MP3",
+     "id": "1u-1OGz4vz3y0xbkOoayCKwmkVbu6R47v",
+     "mb": 78.1
+    },
+    {
+     "name": "창세기영해설교41장1-8.MP3",
+     "id": "1JKJOzZIm1R0BqlbiljWlGt7mPkRk_fTu",
+     "mb": 85.9
+    },
+    {
+     "name": "창세기영해설교41장25-36.MP3",
+     "id": "1HaQXh2J4Chwe_K2zbGMJkDH9oc_-ES7U",
+     "mb": 90.9
+    },
+    {
+     "name": "창세기영해설교41장37-45.MP3",
+     "id": "1kpE4UmmwpBezlvXOeNcfq2Jrekm3PhDS",
+     "mb": 81.6
+    },
+    {
+     "name": "창세기영해설교41장46-52.MP3",
+     "id": "1682BMyZTU1gaRBh90RtvyXDyIBYY0sgT",
+     "mb": 79.6
+    },
+    {
+     "name": "창세기영해설교41장53-57.MP3",
+     "id": "1dY_PFEtNq7z0BoUawxPEmpu9domkgn1G",
+     "mb": 74.8
+    },
+    {
+     "name": "창세기영해설교41장9-24.MP3",
+     "id": "1EjpE-CnGzR9Xoy6lX28To0PajN7FYrrh",
+     "mb": 88.2
+    },
+    {
+     "name": "창세기영해설교42장1-5.MP3",
+     "id": "1ip2SokNiuEXL2_lM7_t5xsT3S6ScpSFr",
+     "mb": 77.6
+    },
+    {
+     "name": "창세기영해설교42장12-17.MP3",
+     "id": "1Yrqn1hM3TgaCnMdxrACmHVxCOsH14PE4",
+     "mb": 80.1
+    },
+    {
+     "name": "창세기영해설교42장18-24.MP3",
+     "id": "1qa2ihFIr8QofqzltoZgNGSaxUSG9mr9m",
+     "mb": 86.6
+    },
+    {
+     "name": "창세기영해설교42장25-34.MP3",
+     "id": "1QXl85w4GfkxnycN3loMfufoOOsnwbbM9",
+     "mb": 82.9
+    },
+    {
+     "name": "창세기영해설교42장35-38.MP3",
+     "id": "1wn8JPuianshEXaUXzK5_v2-muYIQCp6g",
+     "mb": 82.4
+    },
+    {
+     "name": "창세기영해설교42장6-11.MP3",
+     "id": "1_Q072UbPL9wW-kEdmsiZT_Wn7lNxdn5S",
+     "mb": 81.2
+    },
+    {
+     "name": "창세기영해설교43장1-7.MP3",
+     "id": "1-eaZ5CkY-wUeg9jP520o1wDLOybsld6g",
+     "mb": 76.0
+    },
+    {
+     "name": "창세기영해설교43장15-23.MP3",
+     "id": "1ElwGJkmfGiy6osgim49SdtvXZKRkKq5v",
+     "mb": 83.4
+    },
+    {
+     "name": "창세기영해설교43장24-34.MP3",
+     "id": "1kxsgvByjb1H050lvnTNs9w-MWbgpdiDC",
+     "mb": 64.8
+    },
+    {
+     "name": "창세기영해설교43장8-14.MP3",
+     "id": "17_hypHYbJxMk-UuzrLGKTaJz160xA--w",
+     "mb": 88.6
+    },
+    {
+     "name": "창세기영해설교44장1-10.MP3",
+     "id": "1PIDeDHJvUHG7Zm4SfRPtOrlUy15XfU3q",
+     "mb": 77.5
+    },
+    {
+     "name": "창세기영해설교44장11-17.MP3",
+     "id": "1dZFjcxBw_QmovctW9F4n3GDOQjfAzs5j",
+     "mb": 65.8
+    },
+    {
+     "name": "창세기영해설교44장18-34.MP3",
+     "id": "1o4sh7tBeMB0oYca5-WuYJ3RV0fMtHL9m",
+     "mb": 73.7
+    },
+    {
+     "name": "창세기영해설교45장1-8.MP3",
+     "id": "1ljxOgizm5gRDkeumdvs9_wPC-FHuHuy_",
+     "mb": 68.7
+    },
+    {
+     "name": "창세기영해설교45장16-24.MP3",
+     "id": "1WguVBSWzWreoohEBwfsY_tx1CHaR-O3K",
+     "mb": 84.5
+    },
+    {
+     "name": "창세기영해설교45장25-28.MP3",
+     "id": "1qvDlooxDD_1amwUQCTYyIpbjfLe13u_L",
+     "mb": 69.6
+    },
+    {
+     "name": "창세기영해설교45장9-15.MP3",
+     "id": "1XUz0CVB1bTkNh-iuG1XPqDxnNc7TNeCv",
+     "mb": 78.1
+    },
+    {
+     "name": "창세기영해설교46장1-7.MP3",
+     "id": "1sDzE4w5pSJNd36Di5M24iDErclhPefZE",
+     "mb": 64.9
+    },
+    {
+     "name": "창세기영해설교46장28-34.MP3",
+     "id": "1shcW94XiBq6xZsfnGnQ-1gGivdqGjotv",
+     "mb": 68.8
+    },
+    {
+     "name": "창세기영해설교46장8-27.MP3",
+     "id": "10xTOwcKosEhYYuz_WmnHN-QXvcSUlw8G",
+     "mb": 89.6
+    },
+    {
+     "name": "창세기영해설교47장1-10.MP3",
+     "id": "15a22kYMPDwmHCIVCQ3D3Vz2mqB_D9gd4",
+     "mb": 80.2
+    },
+    {
+     "name": "창세기영해설교47장11-19.MP3",
+     "id": "1YiWnXYX0aIybYI4073bFWQn_N1XAWzDH",
+     "mb": 77.8
+    },
+    {
+     "name": "창세기영해설교47장20-26.MP3",
+     "id": "1M-M0oUtrnrgg7LivmyG4xdprwZT8_pmS",
+     "mb": 80.9
+    },
+    {
+     "name": "창세기영해설교47장27-31.MP3",
+     "id": "1jtMpJZo9_KcKhynHM6vz5TU4Wydz9MO_",
+     "mb": 56.3
+    },
+    {
+     "name": "창세기영해설교48장1-7.MP3",
+     "id": "14g7Zj9S15K4KYDsgi4CqrjoXzcWWadY_",
+     "mb": 68.7
+    },
+    {
+     "name": "창세기영해설교48장15-22.MP3",
+     "id": "1NCFDkjirU8b30XTLJ6F0vQWwpu3q5nFw",
+     "mb": 80.3
+    },
+    {
+     "name": "창세기영해설교48장8-14.MP3",
+     "id": "1rRkPWhFlABaIdQEXtiEBXjdhUxndCw_o",
+     "mb": 73.7
+    },
+    {
+     "name": "창세기영해설교49장1-7.MP3",
+     "id": "1g6EiZj-m47TVZ62e7xL_SH0vI6rfzIay",
+     "mb": 70.8
+    },
+    {
+     "name": "창세기영해설교49장13-21.MP3",
+     "id": "1WW7Nar8KsqJbhzvdZhHSSZtk9V1sbwSg",
+     "mb": 81.4
+    },
+    {
+     "name": "창세기영해설교49장22-27.MP3",
+     "id": "1vUhqYx5nmnrcdnrjtH_JSiPf4urUYiKE",
+     "mb": 90.3
+    },
+    {
+     "name": "창세기영해설교49장28-33.MP3",
+     "id": "1nWTk5SRGmbxDKy2JQAcoaSRNtTFMvVxf",
+     "mb": 71.4
+    },
+    {
+     "name": "창세기영해설교49장8-12.MP3",
+     "id": "1AK6jE8RXepb34ArngI9aXG8OmuSVP5zc",
+     "mb": 84.0
+    },
+    {
+     "name": "창세기영해설교4장1-7.mp3",
+     "id": "1lO4vsdTo7zIcEXKK4-_JdbIjBONObbPe",
+     "mb": 25.2
+    },
+    {
+     "name": "창세기영해설교4장16-26.mp3",
+     "id": "1VLn6mgIge__J5Vd6G0NfgL_sl9uuVz9e",
+     "mb": 25.3
+    },
+    {
+     "name": "창세기영해설교4장8-15.mp3",
+     "id": "1uBuSMr5PufXP4hU8c0ZwvPCBNGPmyRE6",
+     "mb": 30.5
+    },
+    {
+     "name": "창세기영해설교50장1-6.MP3",
+     "id": "15rDOHQiQ6bbxfs1qXxunCJr2NjZtHDEM",
+     "mb": 74.2
+    },
+    {
+     "name": "창세기영해설교50장14-21.MP3",
+     "id": "1u7CvByT3skehdlQoWuhZ5M3oVXZa3OLb",
+     "mb": 76.2
+    },
+    {
+     "name": "창세기영해설교50장22-26.MP3",
+     "id": "1mjwhqkWm1lohjM5cPIsB6reQg6RVRJED",
+     "mb": 71.0
+    },
+    {
+     "name": "창세기영해설교50장7-13.MP3",
+     "id": "1CD5MPxrUGAUOlcIxakiEaSmJZ0CMdPOc",
+     "mb": 75.5
+    },
+    {
+     "name": "창세기영해설교5장1-32.mp3",
+     "id": "18D_U-yto6GGUc248MNr3B1b7WpnSC6_V",
+     "mb": 26.6
+    },
+    {
+     "name": "창세기영해설교6장1-13.mp3",
+     "id": "1CGUXkXd292gxXZv6Y4G9o8GM0GvCc2ez",
+     "mb": 31.6
+    },
+    {
+     "name": "창세기영해설교6장14-22.mp3",
+     "id": "1AP3iS38qfXG8UVMUpPDWBpymaaqFgUQ-",
+     "mb": 29.3
+    },
+    {
+     "name": "창세기영해설교7장1-12.mp3",
+     "id": "1IQUeAe2P0spIr6p5Nzv-1ByuZhsDrnAP",
+     "mb": 28.8
+    },
+    {
+     "name": "창세기영해설교7장13-24.mp3",
+     "id": "1ROG_lwtICupib-_VUhKDu-t4wBT4K-0h",
+     "mb": 29.9
+    },
+    {
+     "name": "창세기영해설교8장1-14.mp3",
+     "id": "1VsBHoDf8ISM5gmRvUxD7fJAuuGLi8ZWL",
+     "mb": 29.0
+    },
+    {
+     "name": "창세기영해설교8장15-22.mp3",
+     "id": "1aAmwFKNVKiOERtzNPi1aTH8OCQr8qH5a",
+     "mb": 30.3
+    },
+    {
+     "name": "창세기영해설교9장1-10.mp3",
+     "id": "1q0eaG6TFDKALeVKQCHFAC0krdKFDjHHz",
+     "mb": 31.2
+    },
+    {
+     "name": "창세기영해설교9장18-29.mp3",
+     "id": "1t1QViVyqfcRJpc20wmAQJds9tTphv94s",
+     "mb": 31.6
+    }
+   ]
+  }
+ }
+}
