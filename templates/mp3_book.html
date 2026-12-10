@@ -36,8 +36,9 @@
     btn.dataset.opened='1';
     var f=document.createElement('iframe');
     f.src='https://drive.google.com/file/d/'+btn.dataset.id+'/preview';
-    f.className='mp3-frame'; f.allow='autoplay'; f.loading='lazy'; f.title=btn.parentNode.querySelector('.mp3-t').textContent;
-    btn.parentNode.appendChild(f);
+    f.className='mp3-frame'; f.allow='autoplay'; f.title=btn.parentNode.querySelector('.mp3-t').textContent;
+    var box=document.createElement('div'); box.className='mp3-box'; box.appendChild(f);
+    btn.parentNode.appendChild(box);
     btn.textContent='재생기 열림'; btn.disabled=true;
   }
   document.addEventListener('click',function(e){var b=e.target.closest('.mp3-play');if(b)open(b);});

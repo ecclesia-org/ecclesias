@@ -1,5 +1,5 @@
 // 새 예루살렘 선교회 앱 — 인터넷이 약하거나 끊겨도 한 번 본 화면은 다시 열리도록
-const VERSION = 'v21';
+const VERSION = 'v22';
 const CORE = ['/', '/offline/', '/assets/style.css?v=1', '/assets/app.js?v=1', '/assets/icons/icon-192.png', '/manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {
