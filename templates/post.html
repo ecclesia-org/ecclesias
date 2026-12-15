@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% block title %}{{ post.title }} · {{ site.name }}{% endblock %}
+{% block title %}{{ post.seo_title or post.title }} · {{ site.name }}{% endblock %}
 {% block description %}{{ post.excerpt }}{% endblock %}
 {% block ogimage %}{% if post.youtube %}https://i.ytimg.com/vi/{{ post.youtube }}/hqdefault.jpg{% else %}{{ site.domain }}/assets/og-main.jpg{% endif %}{% endblock %}
 {% block main %}

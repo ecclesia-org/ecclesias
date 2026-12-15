@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% from "_macros.html" import video, postlist %}
-{% block title %}{{ book.name }} 영해설교 · {{ site.name }}{% endblock %}
-{% block description %}{{ book.name }} 영해설교 {{ book.count }}편 — 스베덴보리의 영적 해설에 기초한 성경 영해{% endblock %}
+{% set chs = book.groups|selectattr("chapter")|map(attribute="chapter")|list %}{% block title %}{{ book.name }} 영해설교 — {% if book.chaptered and chs %}{{ chs|min }}~{{ chs|max }}장 장·절별 {% endif %}설교 영상 {{ book.count }}편 · {{ site.name }}{% endblock %}
+{% block description %}{{ book.name }} {% if book.chaptered and chs %}{{ chs|min }}장부터 {{ chs|max }}장까지 장·절별 {% endif %}영해설교 {{ book.count }}편 — 라정채 목자가 스베덴보리의 영적 해설에 기초해 {{ book.name }} 말씀의 속뜻을 풀이합니다.{% endblock %}
 {% block main %}
 <section class="pagehead"><div class="wrap">
   <a class="crumb" href="/sermons/">← 영해설교 전체</a>

@@ -347,6 +347,15 @@ def main():
     render("library_index.html", "/library/")
     for c in site["categories"]:
         render("library_cat.html", c["url"], cat=c)
+    for p in posts:
+        # 검색 결과에 보이는 제목: 성경 구절과 갈래를 함께 보여 클릭을 돕습니다 (본문 제목은 그대로)
+        t = p["title"]
+        if p.get("scripture") and p["scripture"].split()[0] not in t:
+            t += f" — {p['scripture']}장 " + ("영해" if p["category"] == "arcana" else "해설")
+        if len(t) < 22:
+            c = cats.get(p["category"])
+            t += " — " + (p.get("sub") or (c["name"] if c else "말씀 자료실"))
+        p["seo_title"] = t
     for i, p in enumerate(posts):
         same = [q for q in posts if q["category"] == p["category"] and q.get("sub") == p.get("sub")]
         k = same.index(p)
