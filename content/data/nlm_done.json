@@ -1353,6 +1353,86 @@
    "date": "2026-12-15",
    "notebook": "계시록21.22장 새 예루살렘",
    "kind": "보고서"
+  },
+  {
+   "file": "nlm-b4e58e.md",
+   "title": "마태복음 1장의 영적 비의: 예수의 탄생과 인류의 구원 (슬라이드 15장)",
+   "sub": "요약 노트",
+   "date": "2026-12-21",
+   "notebook": "Divine Humanity: The Spiritual Mystery of Christ’s Advent",
+   "kind": "슬라이드(The Spiritual Birth of Immanuel)"
+  },
+  {
+   "file": "nlm-5f156c.md",
+   "title": "교회의 종말과 새 시작: 마태복음 24장의 영적 실체 (한 장 그림)",
+   "sub": "요약 노트",
+   "date": "2026-12-21",
+   "notebook": "마태복음 24장 영적 해설: 교회 종말과 새 시작",
+   "kind": "인포그래픽(교회의 종말과 새 시작)"
+  },
+  {
+   "file": "nlm-fe6e84.md",
+   "title": "[가이드] 영적 재탄생을 향한 여정: 중생(重生) 과정 안내서",
+   "sub": "학습 가이드",
+   "date": "2026-12-21",
+   "notebook": "마태복음 24장1-31절 영적 해설: 교회 종말과 새 시작",
+   "kind": "보고서(중생 과정 안내서)"
+  },
+  {
+   "file": "nlm-06000d.md",
+   "title": "영적 성장 로드맵: 낡은 자아의 종말과 새 생명의 탄생",
+   "sub": "쉬운 해설",
+   "date": "2026-12-21",
+   "notebook": "마태복음 24장 영적 해설: 교회 종말과 새 시작",
+   "kind": "보고서(영적 성장 로드맵)"
+  },
+  {
+   "file": "nlm-ff901e.md",
+   "title": "The Heart’s Apocalypse: A Beginner’s Guide to the Symbols of Matthew 24",
+   "sub": "English Notes",
+   "date": "2026-12-21",
+   "notebook": "마태복음 24장1-31절 영적 해설: 교회 종말과 새 시작",
+   "kind": "보고서(영어, 영적 상징 사전)"
+  },
+  {
+   "file": "nlm-b976df.md",
+   "title": "성경 속에 숨겨진 놀라운 비밀 보물찾기 (어린이와 함께 읽는 글)",
+   "sub": "쉬운 해설",
+   "date": "2026-12-21",
+   "notebook": "요한복음과 창세기1장모음",
+   "kind": "보고서(직접 만들기, 어린이용)"
+  },
+  {
+   "file": "nlm-0ee91d.md",
+   "title": "성경의 상징적 언어 다시 읽기: 『교회비의』에 기반한 영적 의미 분석",
+   "sub": "요약 노트",
+   "date": "2026-12-21",
+   "notebook": "요한복음과 창세기1장모음",
+   "kind": "보고서(주제별 분석 보고서)"
+  },
+  {
+   "file": "nlm-b08126.md",
+   "title": "유전악, 중생, 그리고 영적 혼인: 세 가지 핵심 교리 풀이",
+   "sub": "요약 노트",
+   "date": "2026-12-21",
+   "notebook": "Genesis One: Creation as Spiritual Rebirth",
+   "kind": "보고서(주해 보고서)"
+  },
+  {
+   "file": "nlm-5e7cc9.md",
+   "title": "영적 타락의 4단계 변화 해설서: 에덴의 안식에서 감관적 지배까지",
+   "sub": "학습 가이드",
+   "date": "2026-12-21",
+   "notebook": "Genesis 3: Spiritual States and Divine Inquiry",
+   "kind": "보고서(단계별 변화 해설서)"
+  },
+  {
+   "file": "nlm-714e12.md",
+   "title": "요한계시록의 영적 상징과 중생: 새 예루살렘의 문과 성벽, 생명수의 강과 생명나무",
+   "sub": "요약 노트",
+   "date": "2026-12-21",
+   "notebook": "계시록21.22장 새 예루살렘",
+   "kind": "보고서(성경 상징 분석 보고서)"
   }
  ],
  "쓰지않은자료": [
@@ -1518,65 +1598,164 @@
    "reason": "노트북이 '소스 0개'로 나와 규칙대로 건너뜀(보고서는 남아 있음)"
   },
   {
-   "notebook": "(여러 노트북)",
-   "item": "인포그래픽·슬라이드 전체",
-   "kind": "그림 자료",
-   "date": "2026-12-15",
-   "reason": "그림 파일을 목자님 다운로드 폴더를 거치지 않고 작업 공간으로 옮길 길이 없어 이번 주는 보류(글자 확인도 못 함). 다음에 방법을 마련해 다시 시도"
+   "notebook": "마태복음 24장 영적 해설: 교회 종말과 새 시작",
+   "item": "시대의 끝과 주님 재림의 영적 실체",
+   "kind": "인포그래픽",
+   "date": "2026-12-21",
+   "reason": "그림 속 글자 오류: '민은'(믿음은), '영적 재한항(종성)', '숭겨진'"
+  },
+  {
+   "notebook": "마태복음 24장 영적 해설: 교회 종말과 새 시작",
+   "item": "시대의 끝과 재림의 영적 의미",
+   "kind": "인포그래픽",
+   "date": "2026-12-21",
+   "reason": "그림 속 글자 오류: '순중하고', '선완', '선과 편리', '지식의 소팰'"
+  },
+  {
+   "notebook": "Genesis One: Creation as Spiritual Rebirth",
+   "item": "영혼의 재창조: 창세기 6일 여정",
+   "kind": "인포그래픽",
+   "date": "2026-12-21",
+   "reason": "그림 속 글자 오류: '유잔악', '미칠네', '영적 촌인' 등 깨진 글자, 제목 일부 잘림"
+  },
+  {
+   "notebook": "Genesis One: Creation as Spiritual Rebirth",
+   "item": "유전악과 영적 혼인의 이해",
+   "kind": "인포그래픽",
+   "date": "2026-12-21",
+   "reason": "그림 속 글자 오류: '이 약한 성향을'(악한), '실제 최가 됩니다'(죄가)"
+  },
+  {
+   "notebook": "Genesis One: Creation as Spiritual Rebirth",
+   "item": "영적 교리의 핵심: 진리와 선",
+   "kind": "인포그래픽",
+   "date": "2026-12-21",
+   "reason": "그림 속 글자 오류: '사링할 때 죄가 성탑됩니다', '나티날 매'"
+  },
+  {
+   "notebook": "Genesis One: Creation as Spiritual Rebirth",
+   "item": "창세기 천지 창조: 영혼이 다시 태어나는 6일간의 여정",
+   "kind": "보고서",
+   "date": "2026-12-21",
+   "reason": "이미 올린 '7일간의 영혼 재창조 여정'(nlm-afd12f)과 거의 같음(중복)"
+  },
+  {
+   "notebook": "Genesis One: Creation as Spiritual Rebirth",
+   "item": "창세기 1장에 나타난 영적 재창조: '중생' 교리에 대한 논평",
+   "kind": "보고서",
+   "date": "2026-12-21",
+   "reason": "이번에 올린 '유전악, 중생, 그리고 영적 혼인'(nlm-b08126) 및 7일 여정 글과 내용이 겹침(중복)"
+  },
+  {
+   "notebook": "Genesis 3: Spiritual States and Divine Inquiry",
+   "item": "감관적 사고방식과 영적 타락의 근원",
+   "kind": "인포그래픽",
+   "date": "2026-12-21",
+   "reason": "그림 속 글자 대부분 깨짐('육제적', '신형 진러를 민단', '뱀(감관의 주론)')"
+  },
+  {
+   "notebook": "계시록21.22장 새 예루살렘",
+   "item": "요한계시록 영해와 중생의 여정",
+   "kind": "인포그래픽",
+   "date": "2026-12-21",
+   "reason": "그림 속 글자 오류: '가짓된 지식의 수용 치소', '신랑한 빛', '인애대(In-ae)'"
+  },
+  {
+   "notebook": "계시록21.22장 새 예루살렘",
+   "item": "Spiritual Regeneration Journey Map",
+   "kind": "인포그래픽",
+   "date": "2026-12-21",
+   "reason": "영어 그림: 4단계 가운데 2단계가 빠지고 같은 문단이 두 번 들어감"
+  },
+  {
+   "notebook": "Divine Humanity: The Spiritual Mystery of Christ’s Advent",
+   "item": "임마누엘, 살아있는 예배의 비결",
+   "kind": "인포그래픽",
+   "date": "2026-12-21",
+   "reason": "그림 속 글자 오류: '순중하는', '지혜(전리)', '시장과 인애', '형상 빛나고'"
+  },
+  {
+   "notebook": "마태복음 6장 5-18절의 신령한 해석",
+   "item": "영적 완성을 위한 주기도문 청사진",
+   "kind": "인포그래픽",
+   "date": "2026-12-21",
+   "reason": "같은 그림이 좌우로 겹쳐 들어가고 '챙동(땅)' 등 글자 오류"
+  },
+  {
+   "notebook": "마태복음 6장 5-18절의 신령한 해석",
+   "item": "참된 기도 vs. 외식적인 형식",
+   "kind": "인포그래픽",
+   "date": "2026-12-21",
+   "reason": "그림 속 글자 오류: '주복받기', '풋할을 의미랍니다', '지매가 드리남을'"
+  },
+  {
+   "notebook": "마태복음 6장 5-18절의 신령한 해석",
+   "item": "천계적 삶: 기도와 위선자의 길",
+   "kind": "인포그래픽",
+   "date": "2026-12-21",
+   "reason": "그림 속 글자 오류: '외면(망)', '은전히', '영척 교류'"
+  },
+  {
+   "notebook": "요한복음 3장1-36절: 거듭남과 신령한 해석",
+   "item": "중생의 두 가지 열쇠",
+   "kind": "인포그래픽",
+   "date": "2026-12-21",
+   "reason": "그림 속 작은 글자가 대부분 깨짐"
+  },
+  {
+   "notebook": "예루살렘으로 가는 길, 네게 하나가 부족하나니",
+   "item": "(전체)",
+   "kind": "-",
+   "date": "2026-12-21",
+   "reason": "소스 0개 노트북이라 건너뜀"
   }
  ],
  "남은후보": [
   {
    "notebook": "마태복음 24장1-31절 영적 해설: 교회 종말과 새 시작",
    "items": [
-    "[신학 분석 보고서] 교회의 종말과 새 교회의 설립",
+    "[신학 분석 보고서] 교회의 종말과 새 교회의 설립(보고서에 'AC 35xx'로 적힌 번호는 천계비의가 아니라 『교회비의』 본서 항 번호임)",
     "목회 지침서: 거짓 교리와 영적 미혹으로부터의 공동체 보호 가이드",
-    "[가이드] 영적 재탄생을 향한 여정: 중생 과정 안내서",
-    "영어 보고서 4편(The Heart’s Apocalypse, Theological Analysis, The Map of the Heart, The Path of New Birth)",
-    "인포그래픽 2, 슬라이드 2"
+    "영어 보고서 3편(Theological Analysis, The Map of the Heart, The Path of New Birth)",
+    "인포그래픽 2, 슬라이드 2(글자 확인 전)"
    ]
   },
   {
    "notebook": "마태복음 24장 영적 해설: 교회 종말과 새 시작",
    "items": [
-    "마태복음 24장의 영적 재구성: 황폐화의 필연성과 내적 진리의 계시",
-    "영적 성장 로드맵: 낡은 자아의 종말과 새 생명의 탄생",
-    "영어 보고서 2편(The Heart’s Weather Map, The Spiritual Apocalypse)",
-    "인포그래픽 3, 슬라이드 1"
+    "슬라이드 Matthew 24 Decoded Regeneration Road Map(한글 15장, 글자 깨끗함 — 4·6·10번 장만 고칠 곳 있어 글로만 실을 것) ★다음 주 우선",
+    "마태복음 24장의 영적 재구성(번호 대부분이 틀림, 로드맵과 일부 겹침)",
+    "영어 보고서 2편(The Heart’s Weather Map, The Spiritual Apocalypse)"
    ]
   },
   {
    "notebook": "Genesis One: Creation as Spiritual Rebirth",
    "items": [
-    "창세기 1장에 나타난 영적 재창조: 스베덴보리 신학의 '중생' 교리에 대한 논평",
-    "스베덴보리 신학의 핵심 교리: 유전악, 중생, 그리고 영적 혼인에 대한 주해 보고서",
-    "창세기 천지 창조: 영혼이 다시 태어나는 6일간의 여정(이미 올린 7일 여정 글과 겹치는지 확인 필요)",
-    "강론: 우리 영혼의 혼인 예식(설교체라 신중히)",
-    "인포그래픽 3, 슬라이드 2"
+    "슬라이드 Genesis A Psychological Map(한글 15장, 6·9·12번 장은 글로만 실을 것) ★",
+    "슬라이드 Genesis A Spiritual Map(글자 확인 전)",
+    "강론: 우리 영혼의 혼인 예식(설교체라 신중히)"
    ]
   },
   {
    "notebook": "Genesis 2: The Birth of the Celestial Church",
    "items": [
     "[목회 사역 가이드북] 창세기 1~2장의 영적 해석과 교회 재건의 실제",
-    "인포그래픽 2, 슬라이드 2"
+    "인포그래픽 2, 슬라이드 2(글자 확인 전)"
    ]
   },
   {
    "notebook": "Genesis 3: Spiritual States and Divine Inquiry",
    "items": [
-    "영적 타락의 4단계 변화 해설서: 에덴의 안식에서 감관적 지배까지",
-    "영어 보고서 2편(From Celestial Peace to Sensual Evil, The Architecture of the Heart)",
-    "인포그래픽 1, 슬라이드 1"
+    "슬라이드 Sensuous Reasoning Spiritual Descent(한글 15장, 글자 깨끗한 편) ★",
+    "영어 보고서 2편(From Celestial Peace to Sensual Evil, The Architecture of the Heart)"
    ]
   },
   {
    "notebook": "계시록21.22장 새 예루살렘",
    "items": [
-    "[신학 교육 매뉴얼] 새 예루살렘의 영적 실상과 신령 인성 교리 체계화",
-    "요한계시록의 영적 상징과 중생의 역동성 분석 보고서",
+    "[신학 교육 매뉴얼] 새 예루살렘의 영적 실상과 신령 인성 교리 체계화(이번에 올린 nlm-714e12와 일부 겹침)",
     "영어 보고서 2편(The Map of the Heart, Beyond the Walls)",
-    "인포그래픽 2, 슬라이드 2"
+    "슬라이드 Spiritual Architecture of the Soul(한글 14장), The Illuminated Blueprint(확인 전)"
    ]
   },
   {
@@ -1584,28 +1763,22 @@
    "items": [
     "하나님의 진노인가, 우리 안의 재앙인가?: 계시록 16장 '일곱 대접'의 영적 탐구",
     "영어 보고서 3편",
-    "인포그래픽 1, 슬라이드 2",
+    "인포그래픽 1, 슬라이드 2(글자 확인 전)",
     "데이터 표 1(사용 종류 아님)"
-   ]
-  },
-  {
-   "notebook": "요한복음과 창세기1장모음",
-   "items": [
-    "성경 속에 숨겨진 놀라운 비밀 보물찾기",
-    "성경의 상징적 언어 재해석: '교회비의' 자료에 기반한 영적 의미 분석 보고서"
    ]
   },
   {
    "notebook": "요한복음 1장1-51 강해: 신령한 말씀과 주님",
    "items": [
-    "인포그래픽 1, 슬라이드 1"
+    "인포그래픽 1, 슬라이드 1(말씀이 육신이 되다)(글자 확인 전)"
    ]
   },
   {
-   "notebook": "Matthew 1 / Divine Humanity / 마태복음 6장 5-18절 / 요한복음 2·3장 노트북",
+   "notebook": "요한복음 2장·3장 노트북",
    "items": [
-    "인포그래픽·슬라이드만 남음(약 12편)"
+    "인포그래픽 2(멸망된 교회에서 영적인 교회로, 중생으로 가는 두 가지 길)(글자 확인 전)"
    ]
   }
- ]
+ ],
+ "그림자료_옮기는방법": "내장 브라우저에서 그림을 화면 가득 띄운 뒤 화면 사진(screenshot)을 찍으면 작업 공간에 jpg로 저장된다. 슬라이드는 장마다 한 번, 인포그래픽은 네 조각으로 찍어 이어 붙인다(2026-12-21 처음 씀). 목자님 다운로드 폴더를 거치지 않는다."
 }
