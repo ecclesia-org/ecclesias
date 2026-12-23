@@ -279,3 +279,12 @@
     });
   });
 })();
+
+// 맨 위로 단추
+document.querySelectorAll('.to-top').forEach(function (a) {
+  a.addEventListener('click', function (e) {
+    e.preventDefault();
+    window.scrollTo({top: 0, behavior: 'smooth'});
+    if (history.replaceState) history.replaceState(null, '', location.pathname + location.search);
+  });
+});

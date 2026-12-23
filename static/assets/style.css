@@ -345,3 +345,7 @@ html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-r
 .mp3-dl:hover{background:var(--navy);color:#fff;text-decoration:none}
 .mp3-note{margin-top:18px;font-size:14px;color:var(--mute)}
 .vmp3{display:inline-block;margin-top:6px;font-size:13px;color:var(--navy)}
+
+.to-top-row{display:flex;justify-content:center;padding-top:26px}
+.to-top{display:inline-block;padding:12px 30px;border:1px solid var(--gold);border-radius:999px;color:var(--gold)!important;font-weight:700;font-size:16px;text-decoration:none;letter-spacing:.02em}
+.to-top:hover,.to-top:focus-visible{background:var(--gold);color:var(--navy)!important}
