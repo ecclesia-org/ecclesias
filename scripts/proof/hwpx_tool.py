@@ -65,11 +65,15 @@ def apply(f, fx, out):
             done = [False]
             def sub_t(tm):
                 inner = tm.group(1)
-                if done[0] or '<' in inner: return tm.group(0)
-                t = html.unescape(inner)
-                if t.count(x['old']) == 1:
-                    done[0] = True
-                    return '<hp:t>' + html.escape(t.replace(x['old'], x['new']), quote=False) + '</hp:t>'
+                if done[0]: return tm.group(0)
+                segs = re.split(r'(<[^>]+>)', inner)   # 줄바꿈·탭 같은 부호 사이의 글 조각
+                for j, sg in enumerate(segs):
+                    if sg.startswith('<'): continue
+                    t = html.unescape(sg)
+                    if t.count(x['old']) == 1:
+                        done[0] = True
+                        segs[j] = html.escape(t.replace(x['old'], x['new']), quote=False)
+                        return '<hp:t>' + ''.join(segs) + '</hp:t>'
                 return tm.group(0)
             parts = re.split(r'(<hp:ctrl>.*?</hp:ctrl>)', p, flags=re.S)
             p = ''.join(x if x.startswith('<hp:ctrl>') else T.sub(sub_t, x) for x in parts)
