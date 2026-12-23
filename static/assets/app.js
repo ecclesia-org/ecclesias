@@ -284,7 +284,17 @@
 document.querySelectorAll('.to-top').forEach(function (a) {
   a.addEventListener('click', function (e) {
     e.preventDefault();
+    var start = window.scrollY;
     window.scrollTo({top: 0, behavior: 'smooth'});
+    // 부드러운 스크롤이 움직이지 않는 브라우저에서는 바로 맨 위로
+    setTimeout(function () {
+      if (window.scrollY >= start - 2) {
+        var h = document.documentElement, old = h.style.scrollBehavior;
+        h.style.scrollBehavior = 'auto';
+        window.scrollTo(0, 0);
+        h.style.scrollBehavior = old;
+      }
+    }, 350);
     if (history.replaceState) history.replaceState(null, '', location.pathname + location.search);
   });
 });
