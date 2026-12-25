@@ -10,6 +10,7 @@
       <div class="btns">
         <a class="btn btn-gold" href="/sermons/">영해설교 보기</a>
         <a class="btn btn-line" href="/books/">『교회비의』 소개</a>
+        {% if site.ebook %}<a class="btn btn-line btn-ebook" href="#ebook">한글 전자책 구매</a>{% endif %}
       </div>
     </div>
     <div class="hero-stats">
@@ -19,6 +20,8 @@
     </div>
   </div>
 </section>
+
+{% include "_ebook.html" %}
 
 {% if pastor %}
 <section class="wrap sec pastor-sec" id="pastor">

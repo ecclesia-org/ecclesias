@@ -349,3 +349,22 @@ html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-r
 .to-top-row{display:flex;justify-content:center;padding-top:26px}
 .to-top{display:inline-block;padding:12px 30px;border:1px solid var(--gold);border-radius:999px;color:var(--gold)!important;font-weight:700;font-size:16px;text-decoration:none;letter-spacing:.02em}
 .to-top:hover,.to-top:focus-visible{background:var(--gold);color:var(--navy)!important}
+
+/* 한글 전자책 안내 (네이버 스마트스토어) */
+.btn-ebook{border-color:var(--gold);color:var(--gold)}
+.ebook-sec{padding-top:48px;scroll-margin-top:12px}
+.ebook{background:#fff;border:2px solid var(--gold);border-radius:8px;padding:40px;display:flex;flex-wrap:wrap;gap:32px 48px;align-items:center;box-shadow:0 12px 30px rgba(28,37,56,.1)}
+.ebook-text{flex:1 1 420px;min-width:0}
+.ebook-text h2{font-size:clamp(25px,3.2vw,32px);margin-bottom:16px}
+.ebook-text p{margin:0 0 12px;color:var(--ink2)}
+.ebook-text p:last-child{margin-bottom:0}
+.ebook-text .ebook-q{font-family:var(--serif);font-weight:700;font-size:19px;color:var(--navy)}
+.ebook-text ul{margin:0 0 14px;padding-left:20px;color:var(--ink2)}
+.ebook-text li{margin:2px 0}.ebook-text li::marker{color:var(--gold-ink)}
+.ebook-side{flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:14px}
+.ebook-covers{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.ebook-covers img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 16px rgba(28,37,56,.25)}
+.ebook-kakao{margin:6px 0 0;background:#FEE500;color:#191600;font-weight:700;font-size:18px;line-height:1.5;text-align:center;border-radius:6px;padding:12px 14px}
+.ebook-buy{font-size:19px;padding:16px 20px}
+.ebook-ask{text-align:center;font-size:15px;color:var(--mute)}
+@media (max-width:600px){.ebook-sec{padding-top:28px}.ebook{padding:26px 20px}.ebook-text,.ebook-side{flex-basis:100%}.ebook-covers{grid-template-columns:repeat(2,1fr);max-width:300px;margin:0 auto}}

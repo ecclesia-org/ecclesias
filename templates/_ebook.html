@@ -1,0 +1,28 @@
+{% if site.ebook %}
+<section class="wrap ebook-sec" id="ebook">
+  <div class="ebook">
+    <div class="ebook-text">
+      <span class="eyebrow">네이버 스마트스토어</span>
+      <h2>『교회비의(Arcana Ecclesia)』<br>한글 전자책</h2>
+      <p class="ebook-q">성경을 읽어도 그 깊은 뜻이 잡히지 않아 답답하셨습니까?</p>
+      <p>『교회비의』는 사복음서의 말씀을 한 절 한 절 풀어, 글자 속에 담긴 영적인 뜻을 밝힌 해설서입니다.</p>
+      <ul>
+        <li>원어에서 직접 옮긴 마태복음 본문</li>
+        <li>절마다 이어지는 상세한 영적 해설</li>
+        <li>히브리어와 헬라어 낱말의 뜻풀이</li>
+        <li>누르면 바로 넘어가는 차례</li>
+        <li>읽고 싶은 장만 골라 볼 수 있는 장별 전자책(PDF)</li>
+      </ul>
+      <p>지금 {{ site.ebook.range }}을 만나실 수 있으며, 다음 장도 차례로 나옵니다.</p>
+    </div>
+    <div class="ebook-side">
+      <a class="ebook-covers" href="{{ site.ebook.url }}" target="_blank" rel="noopener" aria-label="네이버 스마트스토어에서 전자책 보기">
+        {% for c in site.ebook.chapters %}<img src="{{ c.cover }}" alt="『교회비의』 {{ c.name }} 한글 전자책 표지" width="360" height="467">{% endfor %}
+      </a>
+      <p class="ebook-kakao">💬 구매하시면 바로 카톡에서 열립니다</p>
+      <a class="btn btn-gold btn-block ebook-buy" href="{{ site.ebook.url }}" target="_blank" rel="noopener">스마트스토어에서 구매하기</a>
+      <span class="ebook-ask">책 문의 <a href="tel:{{ site.phone }}">{{ site.phone }}</a></span>
+    </div>
+  </div>
+</section>
+{% endif %}

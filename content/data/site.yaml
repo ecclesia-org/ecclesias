@@ -36,6 +36,18 @@ stores:
     url: https://www.aladin.co.kr/search/wsearchresult.aspx?SearchTarget=All&SearchWord=%EA%B5%90%ED%9A%8C%EB%B9%84%EC%9D%98
   - name: 쿠팡
     url: https://www.coupang.com/np/search?q=%EA%B5%90%ED%9A%8C%EB%B9%84%EC%9D%98
+  - name: 네이버 스마트스토어 (한글 전자책)
+    url: https://smartstore.naver.com/arcanaecclesia
+
+# 한글 전자책(네이버 스마트스토어) — 첫 화면과 교회비의 화면의 안내 칸. 새 장이 나오면 range와 chapters만 고치면 됩니다.
+ebook:
+  url: https://smartstore.naver.com/arcanaecclesia
+  range: 마태복음 1~4장
+  chapters:
+    - {name: 마태복음 1장, cover: /assets/ebooks/matthew1.jpg}
+    - {name: 마태복음 2장, cover: /assets/ebooks/matthew2.jpg}
+    - {name: 마태복음 3장, cover: /assets/ebooks/matthew3.jpg}
+    - {name: 마태복음 4장, cover: /assets/ebooks/matthew4.jpg}
 
 # 말씀 자료실 분류 — 세부 칸(subs)은 글의 sub 값과 같아야 합니다.
 categories:
