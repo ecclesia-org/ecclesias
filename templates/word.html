@@ -25,6 +25,7 @@
   <div class="wd-more">
     <a href="/search/?q={{ w.word|urlencode }}">“{{ w.word }}”이 나오는 영해설교·자료 찾기 →</a>
     <a href="/books/">『교회비의』에서 더 깊이 읽기 →</a>
+    {% if en %}<a href="{{ en.url }}" lang="en" hreflang="en">Read in English: {{ en.word }} →</a>{% endif %}
   </div>
   <nav class="wd-pn">{% if prev %}<a href="{{ prev.url }}">← {{ prev.word }}</a>{% else %}<span></span>{% endif %}{% if next %}<a href="{{ next.url }}">{{ next.word }} →</a>{% endif %}</nav>
 </section>

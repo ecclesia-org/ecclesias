@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}{{ w.q }} | Bible Word Dictionary{% endblock %}
+{% block description %}{{ w.a }}{% endblock %}
+{% block main %}
+<section class="pagehead"><div class="wrap">
+  <a class="crumb" href="/en/words/">← Bible Word Dictionary</a>
+  <h1 class="wd-title">{{ w.q }}</h1>
+  <p>The spiritual meaning of “{{ w.word }}” in the Word</p>
+</div></section>
+<article class="wrap sec we">
+  <p class="we-a">{{ w.a }}</p>
+  <h2>The layers of meaning</h2>
+  <dl>
+    {% if w.high %}<dt>Highest sense, of the Lord</dt><dd>{{ w.high }}</dd>{% endif %}
+    {% if w.inner %}<dt>Inner sense, of the church and each person</dt><dd>{{ w.inner }}</dd>{% endif %}
+    {% if w.opp %}<dt>Opposite sense</dt><dd>{{ w.opp }}</dd>{% endif %}
+    <dt>Original word</dt><dd>{{ w.root }}</dd>
+  </dl>
+  <h2>Where to see it in Scripture</h2>
+  <ul>{% for r, t in w.ex %}<li><b>{{ r }}.</b> {{ t }}</li>{% endfor %}</ul>
+  <h2>For your own life</h2>
+  <p>{{ w.life }}</p>
+  <h2>Related words</h2>
+  <div class="we-rel">{% for r in rel %}<a href="{{ r.url }}">{{ r.word }}</a>{% endfor %}</div>
+  <p class="we-src">Based on <i>Arcana Ecclesia</i> by Jeong-chae Ra, a spiritual commentary on the four Gospels (nos. {{ w.nos|join(', ') }}){% if w.ac %}, and on Emanuel Swedenborg’s <i>Arcana Coelestia</i> (nos. {{ w.ac|map('replace','AC ','')|join(', ') }}){% endif %}. This English article was written with the help of AI from the Korean commentary, which remains the authoritative text.
+  {% if site.kindle %}<br><a href="{{ site.kindle }}" rel="noopener">Read the commentary on Kindle →</a>{% endif %}
+  {% if w.ko_url %}<br><a href="{{ w.ko_url }}" lang="ko" hreflang="ko">한국어: {{ w.ko }} →</a>{% endif %}</p>
+</article>
+{% endblock %}

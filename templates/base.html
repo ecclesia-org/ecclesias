@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko">
+<html lang="{{ lang or 'ko' }}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,7 +10,7 @@
 <meta property="og:description" content="{{ self.description() }}">
 <meta property="og:type" content="{% if page_path.startswith('/posts/') %}article{% else %}website{% endif %}">
 <meta property="og:url" content="{{ site.domain }}{{ page_path }}">
-<meta property="og:locale" content="ko_KR">
+<meta property="og:locale" content="{{ 'en_US' if lang == 'en' else 'ko_KR' }}">
 <meta property="og:image" content="{% block ogimage %}{{ site.domain }}/assets/og-main.jpg{% endblock %}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -18,6 +18,8 @@
 {% if page_path == "/" %}<meta name="msvalidate.01" content="162800A89EEB8A210EE74B4C13BC80AC">
 <meta name="naver-site-verification" content="9e2f42be9fac56a777a25139ae3847a3aa9b55d4">
 {% endif %}<link rel="canonical" href="{{ site.domain }}{{ page_path }}">
+{% for l, u in (alts or []) %}<link rel="alternate" hreflang="{{ l }}" href="{{ site.domain }}{{ u }}">
+{% endfor %}
 {% if jsonld %}<script type="application/ld+json">{{ jsonld|tojson }}</script>{% endif %}
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="/manifest.webmanifest">
@@ -29,22 +31,28 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=23">
+<link rel="stylesheet" href="/assets/style.css?v=24">
 </head>
 <body>
-<a class="skip" href="#main">본문으로 바로 가기</a>
+<a class="skip" href="#main">{{ 'Skip to content' if lang == 'en' else '본문으로 바로 가기' }}</a>
 <header class="top">
   <div class="wrap top-in">
     <div class="top-left">
-    <a class="logo" href="/">
+    <a class="logo" href="{{ '/en/' if lang == 'en' else '/' }}">
       <span class="logo-en">ARCANA ECCLESIA</span>
-      <span class="logo-ko">{{ site.name }}</span>
+      <span class="logo-ko">{{ site.name_en if lang == 'en' else site.name }}</span>
     </a>
-    <button type="button" class="share-btn" aria-label="이 페이지 링크 공유"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4L12 18.4"/></svg><span>링크 공유</span></button>
+    <button type="button" class="share-btn" aria-label="이 페이지 링크 공유"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4L12 18.4"/></svg><span>{{ 'Share' if lang == 'en' else '링크 공유' }}</span></button>
     </div>
     <div class="menu">
-      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="mainnav"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>메뉴</span></button>
+      <button type="button" class="menu-btn" aria-expanded="false" aria-controls="mainnav"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>{{ 'Menu' if lang == 'en' else '메뉴' }}</span></button>
       <nav aria-label="주 메뉴" id="mainnav">
+        {% if lang == 'en' %}
+        <a href="/en/"{% if page_path == '/en/' %} aria-current="page"{% endif %}>Home</a>
+        <a href="/en/words/"{% if page_path.startswith('/en/words') %} aria-current="page"{% endif %}>Bible Word Dictionary</a>
+        <a href="{{ site.channels.en.url }}" rel="noopener">YouTube</a>
+        <a href="/" class="nav-en" lang="ko">한국어</a>
+        {% else %}
         <a href="/about/"{% if page_path.startswith('/about') %} aria-current="page"{% endif %}>선교회 소개</a>
         <a href="/sermons/"{% if page_path.startswith('/sermons') %} aria-current="page"{% endif %}>영해설교</a>
         <a href="/mp3/"{% if page_path.startswith('/mp3') %} aria-current="page"{% endif %}>설교 MP3</a>
@@ -55,6 +63,7 @@
         <a href="/search/" class="nav-search" aria-label="검색"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg> 찾기</a>
         <a href="/en/" class="nav-en">English</a>
         <a href="#app-install" class="nav-app">📱 핸드폰 앱 설치</a>
+        {% endif %}
       </nav>
     </div>
   </div>
@@ -63,6 +72,21 @@
 {% block main %}{% endblock %}
 </main>
 <footer class="foot">
+  {% if lang == 'en' %}
+  <div class="wrap to-top-row"><a class="to-top" href="#">▲ Back to top</a></div>
+  <div class="wrap foot-in">
+    <div class="foot-col">
+      <span class="foot-name">{{ site.name_en }}</span>
+      <span>Arcana Ecclesia · Ansan, Republic of Korea</span>
+      <span>{{ site.email }}</span>
+    </div>
+    <div class="foot-col">
+      <span class="foot-h">Read and watch</span>
+      <a class="foot-ch" href="/en/words/">Bible Word Dictionary</a>
+      <a class="foot-ch" href="{{ site.channels.en.url }}" rel="noopener">YouTube: Arcana Ecclesia</a>
+    </div>
+  </div>
+  {% else %}
   <div class="wrap to-top-row"><a class="to-top" href="#" aria-label="이 페이지 맨 위로 돌아가기">▲ 처음으로 (맨 위로)</a></div>
   <div class="wrap foot-in">
     <div class="foot-col">
@@ -88,22 +112,23 @@
     <div><b>핸드폰에 앱으로 설치하기</b><span id="app-install-text">바탕화면에 아이콘이 생겨, 한 번 눌러 바로 여실 수 있습니다.</span></div>
     <button type="button" class="btn btn-gold" id="app-install-btn">앱 설치</button>
   </div>
-  <div class="wrap foot-copy">© {{ year }} {{ site.name }}. All rights reserved.</div>
+  {% endif %}
+  <div class="wrap foot-copy">© {{ year }} {{ site.name_en if lang == 'en' else site.name }}. All rights reserved.</div>
 </footer>
 <script src="/assets/app.js?v=11" defer></script>
 {% if site.goatcounter %}<script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>{% endif %}
 <div class="share-panel" hidden>
   <div class="share-box" role="dialog" aria-modal="true" aria-labelledby="share-h">
-    <div class="share-head"><b id="share-h">이 페이지 공유하기</b><button type="button" class="share-x" aria-label="닫기">✕</button></div>
+    <div class="share-head"><b id="share-h">{% if lang == 'en' %}Share this page{% else %}이 페이지 공유하기{% endif %}</b><button type="button" class="share-x" aria-label="닫기">✕</button></div>
     <div class="share-grid">
-      <button type="button" data-s="kakao" class="sh kakao"><i>K</i><span>카카오톡</span></button>
-      <button type="button" data-s="facebook" class="sh facebook"><i>f</i><span>페이스북</span></button>
-      <button type="button" data-s="instagram" class="sh instagram"><i>◎</i><span>인스타그램</span></button>
-      <button type="button" data-s="band" class="sh band"><i>B</i><span>밴드</span></button>
-      <button type="button" data-s="x" class="sh xx"><i>X</i><span>X(트위터)</span></button>
-      <button type="button" data-s="sms" class="sh sms"><i>✉</i><span>메시지</span></button>
-      <button type="button" data-s="copy" class="sh copy"><i>🔗</i><span>주소 복사</span></button>
-      <button type="button" data-s="more" class="sh more"><i>⋯</i><span>다른 앱</span></button>
+      <button type="button" data-s="kakao" class="sh kakao"><i>K</i>{% if lang == 'en' %}<span>KakaoTalk</span>{% else %}<span>카카오톡</span>{% endif %}</button>
+      <button type="button" data-s="facebook" class="sh facebook"><i>f</i>{% if lang == 'en' %}<span>Facebook</span>{% else %}<span>페이스북</span>{% endif %}</button>
+      <button type="button" data-s="instagram" class="sh instagram"><i>◎</i>{% if lang == 'en' %}<span>Instagram</span>{% else %}<span>인스타그램</span>{% endif %}</button>
+      <button type="button" data-s="band" class="sh band"><i>B</i>{% if lang == 'en' %}<span>Band</span>{% else %}<span>밴드</span>{% endif %}</button>
+      <button type="button" data-s="x" class="sh xx"><i>X</i>{% if lang == 'en' %}<span>X</span>{% else %}<span>X(트위터)</span>{% endif %}</button>
+      <button type="button" data-s="sms" class="sh sms"><i>✉</i>{% if lang == 'en' %}<span>Message</span>{% else %}<span>메시지</span>{% endif %}</button>
+      <button type="button" data-s="copy" class="sh copy"><i>🔗</i>{% if lang == 'en' %}<span>Copy link</span>{% else %}<span>주소 복사</span>{% endif %}</button>
+      <button type="button" data-s="more" class="sh more"><i>⋯</i>{% if lang == 'en' %}<span>More</span>{% else %}<span>다른 앱</span>{% endif %}</button>
     </div>
     <p class="share-url"></p>
   </div>

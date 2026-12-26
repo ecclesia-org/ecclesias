@@ -1,0 +1,2225 @@
+{
+ "updated": "2026-12-26",
+ "note": "영문 표징어 사전 — words.json 과 『교회비의』 1~3권 해설을 바탕으로 새로 쓴 글. nos=교회비의 항, ac=스베덴보리 저작 항(원전에서 확인한 것만).",
+ "groups": [
+  {
+   "name": "Food and Drink",
+   "slugs": [
+    "bread",
+    "water",
+    "wine",
+    "oil",
+    "salt",
+    "manna"
+   ]
+  },
+  {
+   "name": "Light and Sky",
+   "slugs": [
+    "light",
+    "darkness",
+    "fire",
+    "sun",
+    "star",
+    "cloud",
+    "rain",
+    "heaven"
+   ]
+  },
+  {
+   "name": "Land and Sea",
+   "slugs": [
+    "earth",
+    "mountain",
+    "wilderness",
+    "sea",
+    "rock"
+   ]
+  },
+  {
+   "name": "Trees and Fruit",
+   "slugs": [
+    "tree",
+    "fig-tree",
+    "vine",
+    "olive-tree",
+    "seed",
+    "fruit"
+   ]
+  },
+  {
+   "name": "Animals",
+   "slugs": [
+    "sheep",
+    "lamb",
+    "wolf",
+    "lion",
+    "serpent",
+    "dove",
+    "fish",
+    "locust"
+   ]
+  },
+  {
+   "name": "People and the Body",
+   "slugs": [
+    "father",
+    "shepherd",
+    "bride",
+    "hand",
+    "eye",
+    "blood"
+   ]
+  },
+  {
+   "name": "Home and Everyday Things",
+   "slugs": [
+    "house",
+    "door",
+    "sword",
+    "garment",
+    "gold"
+   ]
+  },
+  {
+   "name": "Places",
+   "slugs": [
+    "jerusalem",
+    "egypt",
+    "babylon"
+   ]
+  },
+  {
+   "name": "Rites and Numbers",
+   "slugs": [
+    "baptism",
+    "fasting",
+    "twelve"
+   ]
+  }
+ ],
+ "words": [
+  {
+   "slug": "water",
+   "word": "Water",
+   "ko": "물",
+   "root": "Greek ὕδωρ (hydōr) · Hebrew מַיִם (mayim)",
+   "q": "Why does water mean truth in the Bible?",
+   "a": "In the Word, water means truth, and especially the truths and knowledges that belong to faith. Water washes the body and keeps it alive; truth does the same for the mind, cleansing it from what is false and carrying life to it.",
+   "high": "",
+   "inner": "The truths and knowledges of faith that a person learns from the Word and puts to use. The “water of life” is the Word itself, the Divine truth that comes from the Lord.",
+   "opp": "Falsity, or knowledge that has been turned to a false use. Flood waters that cover and drown carry this meaning.",
+   "ex": [
+    [
+     "John 3:5",
+     "To be born “of water and the Spirit” is to be made new by the truths of faith, and by the good of charity that comes from holy truth."
+    ],
+    [
+     "Mark 9:41",
+     "A cup of water given in the Lord’s name is truth that is from Him, shared with someone who needs it."
+    ],
+    [
+     "Jonah 2:5",
+     "The waters that close around Jonah are the falsities that surround a person in temptation."
+    ]
+   ],
+   "life": "When Scripture speaks of thirst, ask what you are longing to understand. The thirst is the desire for truth, and the Lord never blames anyone for it. He gives the water. What is left to us is to drink, that is, to take in what we have learned and live from it.",
+   "nos": [
+    104,
+    350,
+    427,
+    678
+   ],
+   "ac": [
+    "AC 680",
+    "AC 2702",
+    "AC 5668"
+   ],
+   "rel": [
+    "rain",
+    "sea",
+    "baptism",
+    "rock"
+   ]
+  },
+  {
+   "slug": "bread",
+   "word": "Bread",
+   "ko": "빵",
+   "root": "Greek ἄρτος (artos) · Hebrew לֶחֶם (lechem)",
+   "q": "What does bread mean spiritually in the Bible?",
+   "a": "Bread means the good that belongs to love. Food keeps the body alive, and what keeps the spirit alive is love received from the Lord and lived toward others.",
+   "high": "The Divine good that belongs to Divine love, that is, the Lord’s own love giving itself to be received.",
+   "inner": "The good of love to the Lord and the good of charity toward the neighbor.",
+   "opp": "The evil that belongs to infernal love, when a person feeds on self-love instead.",
+   "ex": [
+    [
+     "Matthew 6:11",
+     "“Our daily bread” is the good of love, which has to be received from the Lord day by day."
+    ],
+    [
+     "Matthew 26:26",
+     "At the Holy Supper the bread is the Divine good of the Lord’s love, and to eat it is to make that love one’s own."
+    ],
+    [
+     "Matthew 2:1",
+     "Bethlehem means “house of bread” in Hebrew. The Lord was born where good is received."
+    ]
+   ],
+   "life": "To ask for bread is to ask for a heart that can love today. We cannot store up love for next year any more than Israel could store up manna. It is given for this day, and it becomes ours when we act from it.",
+   "nos": [
+    14,
+    99,
+    105,
+    465,
+    915
+   ],
+   "ac": [
+    "AC 2165",
+    "AC 2342",
+    "AC 3332"
+   ],
+   "rel": [
+    "wine",
+    "manna",
+    "fasting"
+   ]
+  },
+  {
+   "slug": "blood",
+   "word": "Blood",
+   "ko": "피",
+   "root": "Greek αἷμα (haima) · Hebrew דָּם (dam)",
+   "q": "What does blood symbolize in the Bible?",
+   "a": "In a good sense, blood means Divine truth. Blood carries life to every part of the body, and Divine truth from the Lord carries life to every part of the mind.",
+   "high": "The Divine truth that proceeds from the Lord’s Divine good.",
+   "inner": "Holy truth: the truth that comes from good.",
+   "opp": "Truth that has been falsified and defiled, or violence done to truth. This is the blood of bloodshed.",
+   "ex": [
+    [
+     "Exodus 12:22",
+     "The blood put on the doorposts at the Passover is holy truth, which guards the mind from what would destroy it."
+    ],
+    [
+     "John 19:34",
+     "The blood and water from the Lord’s side are the Divine truth that comes from Him to the human race."
+    ],
+    [
+     "Isaiah 1:15",
+     "Hands full of blood are the power by which truth is injured, even while a person goes on praying."
+    ]
+   ],
+   "life": "“The blood of the Lord” is often heard only as the price of a debt. In the inner sense it is something the Lord still gives now. His truth enters, circulates, and brings each part of our life back to health, as far as we let it into what we actually do.",
+   "nos": [
+    120,
+    743,
+    783,
+    930
+   ],
+   "ac": [
+    "AC 4735",
+    "AC 9127"
+   ],
+   "rel": [
+    "wine",
+    "bread",
+    "lamb"
+   ]
+  },
+  {
+   "slug": "wine",
+   "word": "Wine",
+   "ko": "포도주",
+   "root": "Greek οἶνος (oinos) · Hebrew יַיִן (yayin)",
+   "q": "What does wine mean in the Bible’s spiritual sense?",
+   "a": "Wine means Divine truth, and the spiritual good that such truth brings forth, which is charity toward the neighbor. It stands beside bread as truth stands beside love.",
+   "high": "The Divine truth that belongs to Divine wisdom.",
+   "inner": "Internal truth, and the good of charity that comes from it.",
+   "opp": "Falsity that intoxicates, as in the “cup of the wine of anger.”",
+   "ex": [
+    [
+     "Matthew 26:27–28",
+     "The wine of the Holy Supper is the Divine truth from the Lord. It is given together with the bread, because truth without love cannot nourish."
+    ],
+    [
+     "Genesis 14:18",
+     "Melchizedek brings out bread and wine: Divine good and Divine truth, offered together."
+    ],
+    [
+     "Revelation 6:6",
+     "“Do not harm the oil and the wine” means that the good of love and the good of charity are to be protected."
+    ]
+   ],
+   "life": "Grapes have to be pressed before there is wine. Truth that we have only heard is still the grape. It becomes wine when it has passed through trial and has turned into kindness toward someone.",
+   "nos": [
+    66,
+    466,
+    840,
+    915,
+    942
+   ],
+   "ac": [
+    "AC 1071",
+    "AC 4581",
+    "AC 5120"
+   ],
+   "rel": [
+    "bread",
+    "vine",
+    "blood"
+   ]
+  },
+  {
+   "slug": "oil",
+   "word": "Oil",
+   "ko": "기름",
+   "root": "Greek ἔλαιον (elaion) · Hebrew שֶׁמֶן (shemen)",
+   "q": "Why was oil used for anointing in the Bible?",
+   "a": "Oil means the good of love. Kings, priests and holy things were anointed with oil because everything holy is holy from love, and that love is the Lord’s.",
+   "high": "The Divine good that belongs to the Lord’s Divine love.",
+   "inner": "Celestial good, which is the good of love to the Lord, and truth that has its place within love.",
+   "opp": "",
+   "ex": [
+    [
+     "Matthew 25:3–4",
+     "The foolish virgins have lamps without oil: they know the truths of faith but do not have love in them."
+    ],
+    [
+     "Psalm 23:5",
+     "“You anoint my head with oil” describes wisdom that is filled with the good of love."
+    ],
+    [
+     "John 12:3",
+     "Mary’s costly ointment on the Lord’s feet is good that comes from love and is given back to Him."
+    ]
+   ],
+   "life": "A lamp is made to give light, and it can be polished and beautiful and still be dark. What we know about God is the lamp. The oil is whether we love. No one can lend us theirs at the last moment, because love grows only by being lived.",
+   "nos": [
+    68,
+    466,
+    589,
+    991,
+    995
+   ],
+   "ac": [
+    "AC 886",
+    "AC 3728",
+    "AC 9780"
+   ],
+   "rel": [
+    "olive-tree",
+    "light",
+    "bread"
+   ]
+  },
+  {
+   "slug": "salt",
+   "word": "Salt",
+   "ko": "소금",
+   "root": "Greek ἅλας (halas) · Hebrew מֶלַח (melach)",
+   "q": "What does “you are the salt of the earth” mean?",
+   "a": "Salt means the longing of truth to be joined with good. It is the desire not only to know what is right but to have it become love and life.",
+   "high": "",
+   "inner": "The affection for truth that yearns to be united with good.",
+   "opp": "The desire that belongs to falsity, which lays truth waste. This is the salt of barren land.",
+   "ex": [
+    [
+     "Matthew 5:13",
+     "Those who are the salt of the earth are those in whom truth longs to become good. Salt that has lost its savor is truth without that longing."
+    ],
+    [
+     "2 Kings 2:20–21",
+     "Elisha heals the bad waters with salt: knowledges become living when the desire for good enters them."
+    ],
+    [
+     "Deuteronomy 29:23",
+     "A land burned with salt is a church or a mind in which truth has been laid waste."
+    ]
+   ],
+   "life": "It is possible to know a great deal of Scripture and feel no wish to live by it. That is salt without savor. The question the Lord asks is a gentle one: does what you know make you want to love?",
+   "nos": [
+    677,
+    678,
+    679,
+    1130
+   ],
+   "ac": [
+    "AC 2455",
+    "AC 9207"
+   ],
+   "rel": [
+    "water",
+    "earth",
+    "light"
+   ]
+  },
+  {
+   "slug": "fire",
+   "word": "Fire",
+   "ko": "불",
+   "root": "Greek πῦρ (pyr) · Hebrew אֵשׁ (esh)",
+   "q": "What does fire represent in the Bible, love or punishment?",
+   "a": "Fire means love. In a good sense it is the Lord’s Divine love and the love that comes from it. In the opposite sense it is self-love and its cravings. The same word serves for heaven and for hell because both are made of what a person loves.",
+   "high": "The Divine good that belongs to the Lord’s Divine love.",
+   "inner": "The good of love and of charity.",
+   "opp": "The evil of the love of self and the love of the world, with the cravings that burn in it. This is what “hell fire” is.",
+   "ex": [
+    [
+     "Matthew 3:11",
+     "To be baptized “with the Holy Spirit and with fire” is to be made new by Divine truth and by Divine good, which is love."
+    ],
+    [
+     "Revelation 4:5",
+     "The lamps of fire before the throne are truths shining from the good of love."
+    ],
+    [
+     "Revelation 9:18",
+     "The fire from the horses’ mouths is self-love, and the smoke is the conceit that comes from it."
+    ]
+   ],
+   "life": "God does not light the fire of hell. A person who loves only himself already carries a heat that is never satisfied. The Lord’s fire is different. It warms, it gives light, and it wants to give itself to others. We come to be what we love.",
+   "nos": [
+    386,
+    395,
+    406,
+    509,
+    1180
+   ],
+   "ac": [
+    "AC 934",
+    "AC 2446",
+    "AC 2799"
+   ],
+   "rel": [
+    "light",
+    "sun",
+    "oil"
+   ]
+  },
+  {
+   "slug": "light",
+   "word": "Light",
+   "ko": "빛",
+   "root": "Greek φῶς (phōs) · Hebrew אוֹר (or)",
+   "q": "Why is God called light in the Bible?",
+   "a": "Light means Divine truth. As the eye sees by the light of the sun, the mind sees by the truth that proceeds from the Lord, who is the sun of heaven.",
+   "high": "The Divine truth that belongs to the Lord’s Divine wisdom, and therefore the Word.",
+   "inner": "Truth, and the wisdom and intelligence that come with it.",
+   "opp": "",
+   "ex": [
+    [
+     "John 1:4–5",
+     "The life that was “the light of men” is the Lord as Divine truth, which gives understanding to everyone."
+    ],
+    [
+     "Isaiah 9:2",
+     "A great light seen by people walking in darkness is Divine truth revealed to those who had none."
+    ],
+    [
+     "Matthew 5:14",
+     "“You are the light of the world” is said of those in whom truth from the Lord is received and lived."
+    ]
+   ],
+   "life": "We do not make light; we turn toward it or away. When a passage of Scripture suddenly becomes clear, that clearness is not our cleverness. It is the Lord giving sight, and He gives it so that we can see where to put our feet.",
+   "nos": [
+    344,
+    386,
+    686,
+    698
+   ],
+   "ac": [
+    "AC 3195",
+    "AC 9467",
+    "AC 9548"
+   ],
+   "rel": [
+    "sun",
+    "darkness",
+    "fire",
+    "star"
+   ]
+  },
+  {
+   "slug": "darkness",
+   "word": "Darkness",
+   "ko": "어두움",
+   "root": "Greek σκότος (skotos) · Hebrew חֹשֶׁךְ (choshek)",
+   "q": "What does darkness mean in the Bible?",
+   "a": "Darkness means falsity, or a state in which a person cannot see what is good and true. It is not always blame. Some darkness is only ignorance that is waiting for light.",
+   "high": "",
+   "inner": "A state of obscurity about the goods and truths of the church, as with those who have never been taught.",
+   "opp": "Falsities that come from evil, chosen by someone who does not want the light.",
+   "ex": [
+    [
+     "Matthew 4:16",
+     "“The people who sat in darkness” are those whose life was obscure in regard to what is good and true, and they were ready to see."
+    ],
+    [
+     "Genesis 1:2",
+     "Darkness on the face of the deep is a person’s state before being born again."
+    ],
+    [
+     "Exodus 10:21–22",
+     "The thick darkness of Egypt is the state of a mind closed up in evil and falsity."
+    ]
+   ],
+   "life": "Two people can stand in the same dark room, one looking for the door and the other closing the shutters. The Lord came for the first, and He goes on knocking for the second. If you know that you do not see, you are already nearer the light than you think.",
+   "nos": [
+    533,
+    1022,
+    1023,
+    1024
+   ],
+   "ac": [
+    "AC 1839",
+    "AC 1860",
+    "AC 7711"
+   ],
+   "rel": [
+    "light",
+    "sun",
+    "egypt"
+   ]
+  },
+  {
+   "slug": "cloud",
+   "word": "Cloud",
+   "ko": "구름",
+   "root": "Greek νεφέλη (nephelē) · Hebrew עָנָן (anan)",
+   "q": "What does it mean that the Lord will come in the clouds?",
+   "a": "Clouds mean the Word in its letter, its literal sense. The Lord’s coming “in the clouds” is His being revealed within the letter of the Word through its inner meaning.",
+   "high": "",
+   "inner": "The literal sense of the Word, which covers the inner sense and also lets its light through.",
+   "opp": "",
+   "ex": [
+    [
+     "Matthew 24:30",
+     "The Son of Man coming on the clouds is the Lord as Divine truth, made known in the letter of the Word."
+    ],
+    [
+     "Genesis 9:13",
+     "The rainbow set in the cloud is spiritual light appearing within the literal sense."
+    ],
+    [
+     "Exodus 34:5",
+     "The Lord comes down in a cloud to speak with Moses: He meets us in the letter of the Word."
+    ]
+   ],
+   "life": "Many have watched the sky for this coming. The inner sense asks us to look at the page. A verse we have read a hundred times opens, and behind the plain words Someone is speaking. That is how He comes to a person, and He can come this way to anyone who reads.",
+   "nos": [
+    246,
+    253,
+    400,
+    653
+   ],
+   "ac": [
+    "AC 6752",
+    "AC 8106",
+    "AC 8781"
+   ],
+   "rel": [
+    "light",
+    "heaven",
+    "rain"
+   ]
+  },
+  {
+   "slug": "rain",
+   "word": "Rain",
+   "ko": "비",
+   "root": "Greek βροχή (brochē) · Hebrew מָטָר (matar)",
+   "q": "What does rain symbolize in the Bible?",
+   "a": "Rain means Divine truth coming down from heaven. It falls on the ground of the mind and makes it able to bear fruit, so it is a blessing.",
+   "high": "Divine truth flowing in from the Lord.",
+   "inner": "Truth, and the blessing that comes with it.",
+   "opp": "Falsities that pour in and overwhelm, like the rain that beat on the house built on sand.",
+   "ex": [
+    [
+     "Deuteronomy 11:14",
+     "The early and the latter rain are Divine truth, given so that good can grow."
+    ],
+    [
+     "Isaiah 30:23",
+     "Rain for the seed is truth from the Lord that brings faith to life."
+    ],
+    [
+     "Matthew 7:27",
+     "The rain that brings down the house on the sand is the inflow of falsities into a life that has nothing firm beneath it."
+    ]
+   ],
+   "life": "A field cannot order rain; it can only be plowed. Our part is to have the ground ready, by turning from what we know to be wrong and staying open to the Word. The Lord sends rain on the just and on the unjust, and He is not sparing with it.",
+   "nos": [
+    994,
+    1033,
+    1064,
+    1084,
+    1202
+   ],
+   "ac": [
+    "AC 2445",
+    "AC 8416",
+    "AC 10570"
+   ],
+   "rel": [
+    "water",
+    "cloud",
+    "seed",
+    "earth"
+   ]
+  },
+  {
+   "slug": "sun",
+   "word": "Sun",
+   "ko": "해",
+   "root": "Greek ἥλιος (hēlios) · Hebrew שֶׁמֶשׁ (shemesh)",
+   "q": "What does the sun mean in the Bible?",
+   "a": "The sun means the Lord as Divine love. In heaven the Lord Himself is seen as a sun: its warmth is His love and its light is His wisdom. In people, the sun means the love that comes from Him.",
+   "high": "The Lord as Divine love itself.",
+   "inner": "Love to the Lord, and good.",
+   "opp": "The love of self, when a person puts himself in the place of the sun.",
+   "ex": [
+    [
+     "Matthew 5:45",
+     "The Father makes His sun rise on the evil and on the good: His love goes out to all alike."
+    ],
+    [
+     "Malachi 4:2",
+     "The sun of righteousness that rises with healing is the Lord in His Divine love."
+    ],
+    [
+     "Matthew 24:29",
+     "The sun darkened at the end of the age is love to the Lord dying out in the church."
+    ]
+   ],
+   "life": "Clouds can hide the sun, but they do not put it out. When love seems to have gone from your life, what has changed is the weather in the mind and not the Lord. He does not stop shining, even on those who have turned their backs to Him.",
+   "nos": [
+    386,
+    831,
+    877,
+    878,
+    879
+   ],
+   "ac": [
+    "AC 1837",
+    "AC 2495",
+    "AC 4696"
+   ],
+   "rel": [
+    "light",
+    "star",
+    "fire",
+    "heaven"
+   ]
+  },
+  {
+   "slug": "star",
+   "word": "Star",
+   "ko": "별",
+   "root": "Greek ἀστήρ (astēr) · Hebrew כּוֹכָב (kokab)",
+   "q": "What does the star of Bethlehem mean spiritually?",
+   "a": "Stars mean the knowledges of what is good and true. The star that the wise men followed is the knowledge that leads a person to the Lord.",
+   "high": "The shining that belongs to Divine wisdom and Divine intelligence.",
+   "inner": "Wisdom, intelligence, and the knowledges of good and truth.",
+   "opp": "",
+   "ex": [
+    [
+     "Matthew 2:2",
+     "The star in the east is knowledge from heaven, seen by those who love truth and are willing to travel for it."
+    ],
+    [
+     "Matthew 24:29",
+     "Stars falling from heaven are the knowledges of good and truth perishing in the church."
+    ],
+    [
+     "Revelation 1:20",
+     "The seven stars in the Lord’s hand are wisdom and intelligence that come from love, and He holds them."
+    ]
+   ],
+   "life": "A star is small, and it shines at night. A single thing you know to be true, a verse or a word from someone who loved you, may be all the light you have at the moment. The wise men had one star, and it was enough, because they set out.",
+   "nos": [
+    156,
+    157,
+    159,
+    400,
+    538
+   ],
+   "ac": [
+    "AC 2849",
+    "AC 4697",
+    "AC 7988"
+   ],
+   "rel": [
+    "light",
+    "sun",
+    "heaven"
+   ]
+  },
+  {
+   "slug": "heaven",
+   "word": "Heaven",
+   "ko": "하늘",
+   "root": "Greek οὐρανός (ouranos) · Hebrew שָׁמַיִם (shamayim)",
+   "q": "What does “heaven and earth” mean in the inner sense of the Bible?",
+   "a": "Heaven means the angelic heaven, and in each person the internal man, the inner self that can be open to God. When Scripture says “heaven and earth” it means the inner and the outer self together.",
+   "high": "The Lord’s Divine Human, from which heaven has all that makes it heaven.",
+   "inner": "Heaven, and in the individual the internal man in good.",
+   "opp": "",
+   "ex": [
+    [
+     "Matthew 6:10",
+     "“On earth as it is in heaven” asks that the outer life be brought into order from the inner."
+    ],
+    [
+     "Matthew 3:16",
+     "The heavens opened at the Lord’s baptism are the union of His Human with the Divine within Him."
+    ],
+    [
+     "Isaiah 49:13",
+     "“Sing, O heavens, and rejoice, O earth” speaks of heaven and the church as one."
+    ]
+   ],
+   "life": "Heaven is not only a place we may go to later. It is a state that begins inside, wherever love to the Lord and to others is made welcome. The prayer “as in heaven, so on earth” asks for something that can start today, in how we speak at our own table.",
+   "nos": [
+    443,
+    497,
+    508,
+    672,
+    818
+   ],
+   "ac": [
+    "AC 1733",
+    "AC 8891"
+   ],
+   "rel": [
+    "earth",
+    "sun",
+    "cloud",
+    "jerusalem"
+   ]
+  },
+  {
+   "slug": "earth",
+   "word": "Earth (Land)",
+   "ko": "땅",
+   "root": "Greek γῆ (gē) · Hebrew אֶרֶץ (erets)",
+   "q": "What does “earth” or “land” mean in the Bible?",
+   "a": "Earth, or land, means the church, and in each person the external man, the ground of daily life where truth is sown and good is to grow.",
+   "high": "The Lord’s natural Human in truth, united with the Divine.",
+   "inner": "The church in general, and in the individual the external or natural man.",
+   "opp": "A church, or a person, laid waste and empty of what is good and true.",
+   "ex": [
+    [
+     "Matthew 5:5",
+     "The meek who inherit the earth are those who receive the church, and heaven through it, as the Lord’s gift."
+    ],
+    [
+     "Genesis 1:11",
+     "The earth bringing forth grass and fruit is a person beginning to bear what is true and then what is good."
+    ],
+    [
+     "Isaiah 26:19",
+     "The earth casting out its dead is new life for those who had none."
+    ]
+   ],
+   "life": "Ground becomes a field only when someone works it. So when the Bible speaks of the land, it speaks of the plainest part of us: habits, words, work, money. The Lord does not ask us to leave that ground. He wants to make it fruitful.",
+   "nos": [
+    84,
+    152,
+    275,
+    372,
+    627
+   ],
+   "ac": [
+    "AC 662",
+    "AC 1066",
+    "AC 1262"
+   ],
+   "rel": [
+    "heaven",
+    "seed",
+    "wilderness"
+   ]
+  },
+  {
+   "slug": "mountain",
+   "word": "Mountain",
+   "ko": "산",
+   "root": "Greek ὄρος (oros) · Hebrew הַר (har)",
+   "q": "Why do so many things in the Bible happen on a mountain?",
+   "a": "A mountain means the good of love, and above all love to the Lord, because love is the highest thing in a person. What happens on a mountain happens in a state of love.",
+   "high": "The Divine good that belongs to the Lord’s Divine love.",
+   "inner": "Celestial love, the good of love that comes from the Lord.",
+   "opp": "The love of self, which wants to be higher than everyone else.",
+   "ex": [
+    [
+     "Matthew 5:1",
+     "The Lord goes up a mountain to teach: the blessings are spoken from Divine love."
+    ],
+    [
+     "Psalm 121:1",
+     "Lifting one’s eyes to the mountains is looking to the good of love, from which help comes."
+    ],
+    [
+     "Isaiah 40:4",
+     "The mountain that must be made low is self-love."
+    ]
+   ],
+   "life": "There are two mountains in each of us. One is climbed by love, and from it we see others more clearly. The other is climbed by pride, and from it other people look small. The Lord waits for us on the first, and He promises to level the second.",
+   "nos": [
+    30,
+    488,
+    496,
+    499,
+    908
+   ],
+   "ac": [
+    "AC 795",
+    "AC 1250",
+    "AC 1691",
+    "AC 6435"
+   ],
+   "rel": [
+    "earth",
+    "rock",
+    "jerusalem"
+   ]
+  },
+  {
+   "slug": "wilderness",
+   "word": "Wilderness",
+   "ko": "광야",
+   "root": "Greek ἔρημος (erēmos) · Hebrew מִדְבָּר (midbar)",
+   "q": "Why was Jesus led into the wilderness?",
+   "a": "A wilderness means a state in which goodness and truth seem to be gone, and so a state of temptation. The Lord entered it to meet every evil that attacks the human race and to overcome it for us.",
+   "high": "The state of the Lord’s natural man emptied in respect to the Divine, in which He was tempted.",
+   "inner": "A church, or a person, laid waste and in temptation.",
+   "opp": "",
+   "ex": [
+    [
+     "Matthew 4:1",
+     "The Lord is led into the wilderness to be tempted: He takes on Himself our own emptiness and trial."
+    ],
+    [
+     "Matthew 3:3",
+     "The voice crying in the wilderness is the Word speaking where truth has been lost."
+    ],
+    [
+     "Psalm 78:15",
+     "The rock split in the wilderness is truth of faith given in the middle of temptation."
+    ]
+   ],
+   "life": "Dry seasons come to everyone who is being made new. God feels absent and prayer feels like talking to the air. In the Bible the wilderness is where the road goes, between Egypt and the promised land, and the Lord has walked it first.",
+   "nos": [
+    304,
+    387,
+    450,
+    467
+   ],
+   "ac": [
+    "AC 1927",
+    "AC 2708",
+    "AC 6828"
+   ],
+   "rel": [
+    "manna",
+    "fasting",
+    "rock",
+    "egypt"
+   ]
+  },
+  {
+   "slug": "sea",
+   "word": "Sea",
+   "ko": "바다",
+   "root": "Greek θάλασσα (thalassa) · Hebrew יָם (yam)",
+   "q": "What does the sea represent in the Bible?",
+   "a": "The sea means memory-knowledge in general, the great gathering of everything a person has taken in from outside. It serves the outer self. When it rises against the spirit, it is the sea of falsity, and hell.",
+   "high": "",
+   "inner": "Knowledge gathered in the memory, and the external things of the church.",
+   "opp": "Hell, and the falsities that belong to it.",
+   "ex": [
+    [
+     "Matthew 4:18",
+     "Fishermen beside the sea are those who draw out of common knowledge the truths that lead to the Lord."
+    ],
+    [
+     "Psalm 74:13",
+     "The sea divided and the monsters broken are false reasonings from the senses overcome by the Lord."
+    ],
+    [
+     "Revelation 21:1",
+     "“There was no more sea”: what belongs to hell has been removed from the new church."
+    ]
+   ],
+   "life": "We live in a sea of information, wider than any earlier age has known. The sea is good for sailing and bad for drowning. The Lord walked on it. Knowledge finds its right place when it is under His feet, serving what is good.",
+   "nos": [
+    431,
+    466,
+    547,
+    552,
+    553
+   ],
+   "ac": [
+    "AC 2850",
+    "AC 8155"
+   ],
+   "rel": [
+    "fish",
+    "water",
+    "babylon"
+   ]
+  },
+  {
+   "slug": "rock",
+   "word": "Rock",
+   "ko": "반석",
+   "root": "Greek πέτρα (petra) · Hebrew צוּר (tsur)",
+   "q": "What does it mean to build your house on the rock?",
+   "a": "The rock means the Lord as Divine truth, and faith in Him that comes from that truth. To build on the rock is to hear the Lord’s words and do them, so that life rests on truth and not on opinion.",
+   "high": "The Divine truth that is present in doctrine, which is the Lord Himself.",
+   "inner": "Faith, and the truth that belongs to faith.",
+   "opp": "",
+   "ex": [
+    [
+     "Matthew 7:24",
+     "The house on the rock is a mind built on truths that are lived."
+    ],
+    [
+     "Exodus 17:6",
+     "Water comes from the rock at Horeb: from the Lord as Divine truth come all the truths that satisfy the thirsty."
+    ],
+    [
+     "Psalm 40:2",
+     "“He set my feet upon a rock” describes being given faith to stand on."
+    ]
+   ],
+   "life": "Both builders in the Lord’s story heard the same words, and the same storm came to both. The only difference was in the doing. A truth we have never acted on lies loose like sand. When we live by it, it hardens under us.",
+   "nos": [
+    340,
+    431,
+    486,
+    1198,
+    1200,
+    1201
+   ],
+   "ac": [
+    "AC 8581",
+    "AC 10580",
+    "AC 10582"
+   ],
+   "rel": [
+    "water",
+    "house",
+    "mountain"
+   ]
+  },
+  {
+   "slug": "tree",
+   "word": "Tree",
+   "ko": "나무",
+   "root": "Greek δένδρον (dendron) · Hebrew עֵץ (ets)",
+   "q": "What do trees represent in the Bible?",
+   "a": "A tree means a person as to what is good in him, with the perception and knowledge that belong to it. As a tree has root, leaves and fruit, a person has love, truths and deeds.",
+   "high": "",
+   "inner": "A person who is in good, and the good itself.",
+   "opp": "Knowledges that serve evil and idolatry.",
+   "ex": [
+    [
+     "Matthew 7:17",
+     "“Every good tree bears good fruit”: the deed is like the love it grows from."
+    ],
+    [
+     "Leviticus 26:4",
+     "The trees of the field yielding their fruit are people in good, whose life becomes useful."
+    ],
+    [
+     "Isaiah 55:12",
+     "The trees clapping their hands are what is good in the church, full of joy."
+    ]
+   ],
+   "life": "No tree strains to make an apple. Fruit comes when the tree is alive and drawing water. If good works feel forced, it may help to look below the branches and ask what the root is drinking from.",
+   "nos": [
+    657,
+    1075,
+    1077,
+    1078
+   ],
+   "ac": [
+    "AC 102",
+    "AC 885",
+    "AC 2163"
+   ],
+   "rel": [
+    "fruit",
+    "fig-tree",
+    "vine",
+    "olive-tree"
+   ]
+  },
+  {
+   "slug": "fig-tree",
+   "word": "Fig Tree",
+   "ko": "무화과나무",
+   "root": "Greek συκῆ (sykē) · Hebrew תְּאֵנָה (te'enah)",
+   "q": "Why did Jesus curse the fig tree?",
+   "a": "The fig tree means natural good: the ordinary kindness and decency of the outer life. A fig tree with leaves and no fruit is a religion that has words and forms but no good in daily life, and what has no good in it withers.",
+   "high": "",
+   "inner": "Natural good, the good of the external church.",
+   "opp": "",
+   "ex": [
+    [
+     "Matthew 21:19",
+     "The tree with leaves only is a church in which nothing is left but the outward knowledge of truth."
+    ],
+    [
+     "1 Kings 4:25",
+     "Everyone dwelling under his vine and under his fig tree is a life at peace in both spiritual and natural good."
+    ],
+    [
+     "Matthew 7:16",
+     "“Do men gather figs from thistles?” Natural good does not come out of a life of evil."
+    ]
+   ],
+   "life": "The Lord came to the fig tree hungry. What He looks for in us at the plainest level is ordinary goodness: patience in the kitchen, honesty at work. If there is no fruit there, the leaves will not satisfy Him, and they will not feed anyone else.",
+   "nos": [
+    831,
+    846,
+    880,
+    944,
+    1113
+   ],
+   "ac": [
+    "AC 217",
+    "AC 5113",
+    "AC 9337"
+   ],
+   "rel": [
+    "tree",
+    "vine",
+    "olive-tree",
+    "fruit"
+   ]
+  },
+  {
+   "slug": "vine",
+   "word": "Vine",
+   "ko": "포도나무",
+   "root": "Greek ἄμπελος (ampelos) · Hebrew גֶּפֶן (gephen)",
+   "q": "What does “I am the vine, you are the branches” mean?",
+   "a": "The vine means the Lord as the source of spiritual good, and the spiritual church that lives from Him. The branches are people of faith, who bear the fruit of charity only while they stay joined to Him.",
+   "high": "The Lord as the Divine spiritual Being.",
+   "inner": "The spiritual church, spiritual good, and the person whose faith is in the good of charity.",
+   "opp": "",
+   "ex": [
+    [
+     "John 15:4–5",
+     "“Without Me you can do nothing”: faith and charity have no life of their own apart from the Lord."
+    ],
+    [
+     "Psalm 80:8",
+     "The vine brought out of Egypt is the spiritual person, led by the Lord out of mere knowledge into life."
+    ],
+    [
+     "Joel 1:7",
+     "The vine laid waste is the spiritual church destroyed."
+    ]
+   ],
+   "life": "A branch does not hold on to the vine by gripping it. It stays, and the life flows. To abide in the Lord is less a matter of effort than of not cutting oneself off: keep His words, turn from what He forbids, and let the rest be His work.",
+   "nos": [
+    252,
+    846,
+    944,
+    1113,
+    1171
+   ],
+   "ac": [
+    "AC 1069",
+    "AC 5113",
+    "AC 9139"
+   ],
+   "rel": [
+    "wine",
+    "fruit",
+    "tree",
+    "olive-tree"
+   ]
+  },
+  {
+   "slug": "olive-tree",
+   "word": "Olive Tree",
+   "ko": "올리브 나무",
+   "root": "Greek ἐλαία (elaia) · Hebrew זַיִת (zayith)",
+   "q": "What does the olive tree or olive leaf mean in the Bible?",
+   "a": "The olive tree means celestial good, the good of love to the Lord, and a person whose faith lives in that love. Its oil is love, and so the olive is the richest of the trees of Scripture.",
+   "high": "",
+   "inner": "The celestial church, and the good of celestial love.",
+   "opp": "",
+   "ex": [
+    [
+     "Genesis 8:11",
+     "The dove brings an olive leaf: a first small truth of faith that comes from the good of love, after the flood of temptation."
+    ],
+    [
+     "Psalm 52:8",
+     "“I am like a green olive tree in the house of God” is said of one who lives in love to the Lord."
+    ],
+    [
+     "Matthew 26:30",
+     "The Lord goes out to the Mount of Olives, which stands for the good of Divine love from which He acts."
+    ]
+   ],
+   "life": "After a hard season we often want the whole tree at once. Noah was given one leaf. A small wish to forgive, or a moment of real thankfulness, is the olive leaf. The flood is going down, and the ground is still there.",
+   "nos": [
+    944,
+    1113,
+    1178,
+    1595
+   ],
+   "ac": [
+    "AC 886",
+    "AC 9277",
+    "AC 10261"
+   ],
+   "rel": [
+    "oil",
+    "dove",
+    "vine",
+    "fig-tree"
+   ]
+  },
+  {
+   "slug": "seed",
+   "word": "Seed",
+   "ko": "씨",
+   "root": "Greek σπέρμα (sperma) · Hebrew זֶרַע (zera)",
+   "q": "What does seed mean in the Bible’s inner sense?",
+   "a": "Seed means the truth of faith that the Lord sows in a person, and those who live in that faith. Everything that will grow later is already present in it.",
+   "high": "",
+   "inner": "The truth of faith, and those who are in the faith of charity.",
+   "opp": "",
+   "ex": [
+    [
+     "Genesis 26:4",
+     "Seed as many as the stars are those who are in faith from the Lord, and the truths of that faith, multiplied beyond counting."
+    ],
+    [
+     "Isaiah 44:3",
+     "“I will pour out My Spirit on your seed” promises life from the Lord to those who are in the faith of charity."
+    ],
+    [
+     "2 Samuel 7:12",
+     "The seed raised up after David is faith that comes from the glorified Lord."
+    ]
+   ],
+   "life": "A seed does its first work out of sight. If you have heard something true and nothing seems to have changed, do not dig it up to look. Give it good soil, which is the willingness to live by it, and leave the growing to the Lord.",
+   "nos": [
+    156,
+    157,
+    532,
+    810,
+    1092
+   ],
+   "ac": [
+    "AC 1940",
+    "AC 3373",
+    "AC 10249"
+   ],
+   "rel": [
+    "fruit",
+    "earth",
+    "rain"
+   ]
+  },
+  {
+   "slug": "fruit",
+   "word": "Fruit",
+   "ko": "열매",
+   "root": "Greek καρπός (karpos) · Hebrew פְּרִי (peri)",
+   "q": "What does it mean to know people by their fruits?",
+   "a": "Fruit means the good of love and charity when it has come into act. It is what a person’s life actually brings forth, and so it shows what he loves.",
+   "high": "",
+   "inner": "The good of love and the good of charity, in the deeds of life.",
+   "opp": "",
+   "ex": [
+    [
+     "Matthew 7:16–18",
+     "“By their fruits you will know them”: good or evil love shows itself in what a person does."
+    ],
+    [
+     "Matthew 3:8",
+     "“Fruits worthy of repentance” are the good deeds that follow when a person turns from evil."
+    ],
+    [
+     "Revelation 22:2",
+     "The twelve fruits of the tree of life are all truths living in the good of love from the Lord."
+    ]
+   ],
+   "life": "Faith is not measured by how much we can explain. The seed is hidden in the fruit and the fruit carries the next seed, so each good deed done from the Lord leaves behind the beginning of another. No honest act of love is ever the end of the matter.",
+   "nos": [
+    124,
+    201,
+    372,
+    1165,
+    1166
+   ],
+   "ac": [
+    "AC 7690",
+    "AC 9553"
+   ],
+   "rel": [
+    "seed",
+    "tree",
+    "vine"
+   ]
+  },
+  {
+   "slug": "gold",
+   "word": "Gold and Silver",
+   "ko": "금",
+   "root": "Greek χρυσός (chrysos), ἄργυρος (argyros) · Hebrew זָהָב (zahab), כֶּסֶף (keseph)",
+   "q": "What do gold and silver mean in the Bible?",
+   "a": "Gold means good, the good of love, and silver means truth. They are named together so often because good and truth belong together.",
+   "high": "",
+   "inner": "Celestial good (gold) and truth (silver).",
+   "opp": "Evil and falsity that a person prizes as if they were good and true. This is the gold and silver of idols.",
+   "ex": [
+    [
+     "Matthew 2:11",
+     "The gold the wise men bring is celestial good, offered first because love is what the Lord receives first."
+    ],
+    [
+     "Malachi 3:3",
+     "To refine gold and silver is to purify what is good and true in a person through trial."
+    ],
+    [
+     "Psalm 115:4",
+     "Idols of silver and gold are falsities and evils that people have made for themselves and now serve."
+    ]
+   ],
+   "life": "Gold is tested by fire and is not hurt by it. The love you have for God and for others may go through hard fire, and what burns away there was never gold. What is left is worth more than before, and it is truly yours, though it was always from Him.",
+   "nos": [
+    222,
+    224,
+    438,
+    838
+   ],
+   "ac": [
+    "AC 113",
+    "AC 1551",
+    "AC 1552",
+    "AC 5658"
+   ],
+   "rel": [
+    "fire",
+    "house"
+   ]
+  },
+  {
+   "slug": "sheep",
+   "word": "Sheep",
+   "ko": "양",
+   "root": "Greek πρόβατον (probaton) · Hebrew צֹאן (tson)",
+   "q": "What do the sheep and the goats mean in Matthew 25?",
+   "a": "Sheep means those whose faith is in the good of love and charity. The goats of that parable are those whose faith is separated from charity: they believed, and they passed by the hungry.",
+   "high": "",
+   "inner": "People who live in charity, and the good of charity itself.",
+   "opp": "",
+   "ex": [
+    [
+     "Matthew 25:33",
+     "The Lord sets the sheep on His right: those who fed, clothed and visited, without counting it as merit."
+    ],
+    [
+     "John 10:3",
+     "The sheep hear the shepherd’s voice: those in charity recognize truth when it is spoken."
+    ],
+    [
+     "John 21:16",
+     "“Tend My sheep” is the charge to care for good in others."
+    ]
+   ],
+   "life": "The sheep in the parable are surprised: “Lord, when did we see You hungry?” They had not kept a record. Charity that belongs to the Lord forgets itself like that. It is worth asking not how much good we have done, but whether we still need to count it.",
+   "nos": [
+    885,
+    913,
+    1108,
+    1162
+   ],
+   "ac": [
+    "AC 4169",
+    "AC 10042"
+   ],
+   "rel": [
+    "lamb",
+    "shepherd",
+    "wolf"
+   ]
+  },
+  {
+   "slug": "lamb",
+   "word": "Lamb",
+   "ko": "어린양",
+   "root": "Greek ἀρνίον (arnion) · Hebrew כֶּבֶשׂ (kebes)",
+   "q": "Why is Jesus called the Lamb of God?",
+   "a": "The Lamb means the Lord in His Divine Human, the God who came as a man and made His humanity Divine. In people, a lamb means innocence: truth living in the good of love, and a willingness to be led.",
+   "high": "The Lord as to the Divine Human, and as the Word fulfilled.",
+   "inner": "Innocence, and truths that live in celestial love.",
+   "opp": "",
+   "ex": [
+    [
+     "John 1:36",
+     "“Behold the Lamb of God”: the Lord in His Human is here, and He can be approached."
+    ],
+    [
+     "Revelation 7:17",
+     "The Lamb in the midst of the throne who feeds them is the Lord in His Divine Human, at the center of heaven."
+    ],
+    [
+     "Isaiah 40:11",
+     "The lambs gathered in His arm are those in innocence, whom the Lord carries."
+    ]
+   ],
+   "life": "Innocence in the Bible is not the same as knowing nothing. It is being willing to be led by the Lord and not by ourselves. A child has it without knowing. An old person who has learned to trust has it again, with wisdom in it.",
+   "nos": [
+    55,
+    89,
+    185,
+    498,
+    1162
+   ],
+   "ac": [
+    "AC 3994",
+    "AC 4001",
+    "AC 7834"
+   ],
+   "rel": [
+    "sheep",
+    "blood",
+    "shepherd"
+   ]
+  },
+  {
+   "slug": "shepherd",
+   "word": "Shepherd",
+   "ko": "목자",
+   "root": "Greek ποιμήν (poimēn) · Hebrew רֹעֶה (ro'eh)",
+   "q": "What does “The Lord is my shepherd” mean in the inner sense?",
+   "a": "A shepherd means one who teaches truth in order to lead people to good. In the highest sense the shepherd is the Lord Himself, who does this through the Word.",
+   "high": "The Lord as the Word, teaching and leading.",
+   "inner": "Those who teach truths for the sake of the good of life.",
+   "opp": "Those who teach for their own gain, and who scatter the flock instead of feeding it.",
+   "ex": [
+    [
+     "Psalm 23:1",
+     "The Lord as shepherd teaches the truth that satisfies and leads to the good that gives rest."
+    ],
+    [
+     "Jeremiah 31:10",
+     "He who scattered Israel will gather him and keep him as a shepherd keeps his flock."
+    ],
+    [
+     "Jeremiah 23:1",
+     "Woe to the shepherds who destroy the sheep: teachers whose end is themselves."
+    ]
+   ],
+   "life": "A shepherd does not stop at pointing out the pasture; he walks there with the sheep. This is a test for anyone who teaches, whether parent, friend or pastor. Truth taught without the wish for another’s good is not yet shepherding.",
+   "nos": [
+    621,
+    660,
+    793,
+    844,
+    1357
+   ],
+   "ac": [
+    "AC 343",
+    "AC 3795",
+    "AC 5201"
+   ],
+   "rel": [
+    "sheep",
+    "lamb",
+    "wolf"
+   ]
+  },
+  {
+   "slug": "lion",
+   "word": "Lion",
+   "ko": "사자",
+   "root": "Greek λέων (leōn) · Hebrew אַרְיֵה (aryeh)",
+   "q": "What does the lion symbolize in the Bible?",
+   "a": "A lion means power. In a good sense it is the power of Divine truth from the Lord. In the opposite sense it is falsity or evil in its strength, preying on what is good.",
+   "high": "Divine truth in its power.",
+   "inner": "The power that truth has when it comes from good.",
+   "opp": "Falsity and evil in power, which lay the church waste.",
+   "ex": [
+    [
+     "Isaiah 31:4",
+     "The Lord coming down like a lion to fight for Zion is Divine truth, which no falsity can frighten."
+    ],
+    [
+     "Psalm 91:13",
+     "To tread on the lion and the cobra is to overcome falsity in its power, and the reasonings that serve it."
+    ],
+    [
+     "Isaiah 65:25",
+     "The lion eating straw like the ox is evil that has lost its power to harm."
+    ]
+   ],
+   "life": "Truth is strong, but it is strong only from good. The same words that defend someone can also tear someone apart. Before we use a truth on another person, it is good to ask which lion is speaking.",
+   "nos": [
+    123,
+    486,
+    498,
+    1269,
+    1379
+   ],
+   "ac": [
+    "AC 3923",
+    "AC 6367",
+    "AC 6369"
+   ],
+   "rel": [
+    "lamb",
+    "wolf",
+    "sword"
+   ]
+  },
+  {
+   "slug": "wolf",
+   "word": "Wolf",
+   "ko": "이리",
+   "root": "Greek λύκος (lykos) · Hebrew זְאֵב (ze'eb)",
+   "q": "What does “wolves in sheep’s clothing” mean?",
+   "a": "A wolf means the craving that belongs to evil, the appetite to seize and to devour. In sheep’s clothing it is that craving hidden under the words and manners of charity.",
+   "high": "",
+   "inner": "In a good sense, which is rare, zeal that snatches people out of danger, as in the blessing of Benjamin.",
+   "opp": "The greed and craving that destroy innocence.",
+   "ex": [
+    [
+     "Matthew 7:15",
+     "False prophets who come as sheep and inwardly are ravenous wolves are teachings that look like charity and serve self-love."
+    ],
+    [
+     "Isaiah 65:25",
+     "The wolf and the lamb feeding together is a state in which craving can no longer injure innocence."
+    ],
+    [
+     "Genesis 49:27",
+     "Benjamin as a wolf is truth that acts from the zeal of good to rescue."
+    ]
+   ],
+   "life": "It is easy to read this verse with other people in mind. The inner sense turns it around: is there anything in me that uses kind words to get what it wants? To see the wolf is already to begin to be free of it, because the wolf lives by not being seen.",
+   "nos": [
+    498,
+    1163,
+    1164
+   ],
+   "ac": [
+    "AC 3994",
+    "AC 6441"
+   ],
+   "rel": [
+    "sheep",
+    "lamb",
+    "lion",
+    "garment"
+   ]
+  },
+  {
+   "slug": "serpent",
+   "word": "Serpent",
+   "ko": "뱀",
+   "root": "Greek ὄφις (ophis) · Hebrew נָחָשׁ (nachash)",
+   "q": "What does the serpent in the Garden of Eden represent?",
+   "a": "The serpent means the level of our mind that trusts only the senses, and the reasoning that starts from there. In Eden it asks, “Did God really say?” It is the voice in us that will believe only what it can see and touch.",
+   "high": "",
+   "inner": "The sense-bound part of a person, and reasoning drawn from the senses.",
+   "opp": "Reasoning from the senses set against what is Divine.",
+   "ex": [
+    [
+     "Genesis 3:1–5",
+     "The serpent persuades the woman: reasoning from the senses draws the human heart away from trusting God."
+    ],
+    [
+     "Luke 10:19",
+     "Power to tread on serpents is power from the Lord over false reasonings that rise from the senses."
+    ],
+    [
+     "Exodus 4:2–4",
+     "The staff that becomes a serpent and is then taken by the tail is the senses brought back under the Lord’s power."
+    ]
+   ],
+   "life": "The senses are good servants. The trouble begins when they are asked to judge what they cannot see: love, conscience, God. The serpent need not be hated. It has to be put in its place, close to the ground, while we look up.",
+   "nos": [
+    362,
+    372,
+    498,
+    671,
+    1168
+   ],
+   "ac": [
+    "AC 197",
+    "AC 6398",
+    "AC 6949"
+   ],
+   "rel": [
+    "tree",
+    "dove",
+    "egypt"
+   ]
+  },
+  {
+   "slug": "dove",
+   "word": "Dove",
+   "ko": "비둘기",
+   "root": "Greek περιστερά (peristera) · Hebrew יוֹנָה (yonah)",
+   "q": "Why did the Holy Spirit come down like a dove?",
+   "a": "A dove means the holy things of faith: the truth and good that a person receives when being made new. At the Lord’s baptism it was seen because baptism stands for that new birth.",
+   "high": "The Divine things that belong to Divine truth.",
+   "inner": "The truths and goods of faith in one who is being regenerated.",
+   "opp": "",
+   "ex": [
+    [
+     "Matthew 3:16",
+     "The Spirit coming down like a dove is the holiness of faith given through regeneration, and with the Lord the inflow of the Divine into His Human."
+    ],
+    [
+     "Genesis 8:8–11",
+     "The dove sent out from the ark is faith looking for a place to rest: first nowhere, then an olive leaf, then home."
+    ],
+    [
+     "Hosea 11:11",
+     "The dove from Assyria is the understanding of faith returning."
+    ]
+   ],
+   "life": "Noah’s dove came back twice before it found a place. New faith is like that. It goes out, finds only water, and returns. The Lord puts out His hand and takes it in again. Send it out once more; the ground is drying.",
+   "nos": [
+    436,
+    441,
+    1058,
+    1595
+   ],
+   "ac": [
+    "AC 870",
+    "AC 1826",
+    "AC 8764"
+   ],
+   "rel": [
+    "olive-tree",
+    "baptism",
+    "serpent"
+   ]
+  },
+  {
+   "slug": "fish",
+   "word": "Fish",
+   "ko": "물고기",
+   "root": "Greek ἰχθύς (ichthys) · Hebrew דָּג (dag)",
+   "q": "What do fish and “fishers of men” mean spiritually?",
+   "a": "Fish means the truths and facts that live in the lower memory, the sea of what we have learned. To fish for people is to lift them, through truth, out of what is merely natural into spiritual life.",
+   "high": "",
+   "inner": "Truths of the natural mind that are joined to affection.",
+   "opp": "",
+   "ex": [
+    [
+     "Matthew 4:19",
+     "“I will make you fishers of men”: those who teach will raise others from natural knowledge to life from the Lord."
+    ],
+    [
+     "Matthew 14:17",
+     "Five loaves and two fish are a little good and a little truth, which the Lord multiplies when they are placed in His hands."
+    ],
+    [
+     "Ezekiel 47:9",
+     "Very many fish where the river flows are truths of the memory coming alive when the Word reaches them."
+    ]
+   ],
+   "life": "The disciples were embarrassed by two fish. What we know may seem to us just as small: a few verses, one or two things learned the hard way. The Lord did not ask them to find more. He asked them to bring what they had.",
+   "nos": [
+    560,
+    930,
+    959,
+    1145
+   ],
+   "ac": [
+    "AC 991",
+    "AC 6394"
+   ],
+   "rel": [
+    "sea",
+    "bread",
+    "water"
+   ]
+  },
+  {
+   "slug": "locust",
+   "word": "Locust",
+   "ko": "메뚜기",
+   "root": "Greek ἀκρίς (akris) · Hebrew אַרְבֶּה (arbeh)",
+   "q": "Why did John the Baptist eat locusts and wild honey?",
+   "a": "Locusts mean truth in its crudest and most external form, as the senses take it in; and in the opposite sense, the swarm of falsities that come from the senses. John stands for the Word in its letter, and his food shows how plain and outward that letter can be.",
+   "high": "",
+   "inner": "In a good sense, very external truth, such as the outermost letter of the Word provides.",
+   "opp": "Falsities in the outermost things, and the reasoning that comes from them, which eats up everything green.",
+   "ex": [
+    [
+     "Matthew 3:4",
+     "John’s locusts are the most external truth, by which the Word meets people whose thinking is still tied to the senses."
+    ],
+    [
+     "Exodus 10:14–15",
+     "The locusts that cover Egypt and leave nothing green are falsities that consume every truth."
+    ],
+    [
+     "Revelation 9:3",
+     "Locusts from the pit are reasonings from the senses in people whose faith has left charity behind."
+    ]
+   ],
+   "life": "The Word speaks at the level where we are. Some of its stories are as rough as John’s camel hair, and they are meant to reach us there. Taken as food for the road, they strengthen us. Taken as the whole of truth, they can swarm.",
+   "nos": [
+    337,
+    338,
+    373,
+    1075
+   ],
+   "ac": [
+    "AC 7643",
+    "AC 7646",
+    "AC 7674"
+   ],
+   "rel": [
+    "wilderness",
+    "serpent",
+    "garment"
+   ]
+  },
+  {
+   "slug": "hand",
+   "word": "Hand",
+   "ko": "손",
+   "root": "Greek χείρ (cheir) · Hebrew יָד (yad)",
+   "q": "What does the hand of God mean in the Bible?",
+   "a": "The hand means power. The hand of the Lord is Divine power, and a person’s hand is the power that comes from good through truth, since what we will and think comes into act through the hands.",
+   "high": "Divine power, from the Lord’s Divine good.",
+   "inner": "Spiritual power that comes from good.",
+   "opp": "The power that falsity has when it acts from evil.",
+   "ex": [
+    [
+     "Matthew 8:3",
+     "The Lord stretches out His hand and touches the leper: Divine power reaching what is unclean, to heal it."
+    ],
+    [
+     "Exodus 7:5",
+     "“When I stretch out My hand” is the power of Divine truth going into act."
+    ],
+    [
+     "Isaiah 1:15",
+     "Hands full of blood are power that has been used to injure what is true."
+    ]
+   ],
+   "life": "We tend to pray for a sign of God’s hand somewhere above us. Often it is closer. A person who acts from love, and knows that the love is not his own, is lending the Lord a hand, and the strength in that hand is the Lord’s.",
+   "nos": [
+    399,
+    400,
+    778,
+    790
+   ],
+   "ac": [
+    "AC 878",
+    "AC 5328",
+    "AC 5544"
+   ],
+   "rel": [
+    "eye",
+    "sword"
+   ]
+  },
+  {
+   "slug": "eye",
+   "word": "Eye",
+   "ko": "눈",
+   "root": "Greek ὀφθαλμός (ophthalmos) · Hebrew עַיִן (ayin)",
+   "q": "What does the eye mean in “the eye is the lamp of the body”?",
+   "a": "The eye means the understanding. The eye sees by the light of the world, and the understanding sees by the light of heaven, which is truth from the Lord.",
+   "high": "The Lord’s Divine wisdom, intelligence and all-knowing.",
+   "inner": "The understanding, and the faith that sees what is true.",
+   "opp": "",
+   "ex": [
+    [
+     "Matthew 6:22",
+     "When the eye is sound, that is, when the understanding looks to the Lord, the whole life has light."
+    ],
+    [
+     "Revelation 3:18",
+     "Salve to anoint the eyes is healing for an understanding that supposes it already sees."
+    ],
+    [
+     "Revelation 1:14",
+     "Eyes like a flame of fire are the Divine wisdom of the Lord’s love."
+    ]
+   ],
+   "life": "Every blind person who came to the Lord knew that he was blind, and that was the beginning. It is harder for those who say, “We see.” A prayer that is always answered in time is the shortest one: Lord, let me see what is really so.",
+   "nos": [
+    742,
+    781,
+    839,
+    844
+   ],
+   "ac": [
+    "AC 2148",
+    "AC 2701",
+    "AC 9051"
+   ],
+   "rel": [
+    "light",
+    "darkness",
+    "hand"
+   ]
+  },
+  {
+   "slug": "father",
+   "word": "Father",
+   "ko": "아버지",
+   "root": "Greek πατήρ (patēr) · Hebrew אָב (ab)",
+   "q": "What does “Our Father in heaven” mean in the inner sense?",
+   "a": "Father means good, and in the highest sense the Divine good, the Lord’s own infinite love, which is within Him as the soul is within the body. The Father is not a second person beside the Lord. He is the Divine within Him.",
+   "high": "The Lord as to the Divine Being itself, the Divine good.",
+   "inner": "Good, and the inner good of the church.",
+   "opp": "Inherited evil, the self-centered will we are born with.",
+   "ex": [
+    [
+     "John 14:9–10",
+     "“He who has seen Me has seen the Father”: Divine good is seen in Divine truth, and the two are one."
+    ],
+    [
+     "Matthew 6:9",
+     "To pray to the Father in heaven is to turn to Divine love, which has come near to us in the Lord."
+    ],
+    [
+     "John 8:44",
+     "“You are of your father the devil” is said of the evil will that a person has made his own."
+    ]
+   ],
+   "life": "If the word “father” is a painful one for you, it may help to know what it means here: the love from which you came, with nothing of the failings of any human father in it. When you look at Jesus Christ, you are looking at that love.",
+   "nos": [
+    138,
+    376,
+    570,
+    711,
+    949
+   ],
+   "ac": [
+    "AC 2803",
+    "AC 3703",
+    "AC 5902"
+   ],
+   "rel": [
+    "heaven",
+    "house",
+    "bread"
+   ]
+  },
+  {
+   "slug": "bride",
+   "word": "Bride",
+   "ko": "신부",
+   "root": "Greek νύμφη (nymphē) · Hebrew כַּלָּה (kallah)",
+   "q": "Who is the bride of Christ in the Book of Revelation?",
+   "a": "The bride means the church that is in Divine truth from the Lord and is being joined to Him in love. The bridegroom is the Lord as Divine good. Their wedding is the union of truth with good, in the church and in each person.",
+   "high": "",
+   "inner": "The church, made ready through truth to be joined with the Lord.",
+   "opp": "",
+   "ex": [
+    [
+     "Revelation 21:2",
+     "The holy city “prepared as a bride” is a new church that has truths of life from the Lord."
+    ],
+    [
+     "Revelation 22:17",
+     "“The Spirit and the bride say, Come”: heaven and the church together call everyone who thirsts."
+    ],
+    [
+     "Matthew 25:1",
+     "The virgins going out to meet the bridegroom are those in the church, whose faith does or does not have love within it."
+    ]
+   ],
+   "life": "The Bible begins with a marriage and ends with one. What the Lord wants from us is not first of all obedience or knowledge. He wants to be joined with us. Every truth we live by is a thread in the wedding garment.",
+   "nos": [
+    87,
+    427,
+    691,
+    931,
+    988
+   ],
+   "ac": [
+    "AC 9182"
+   ],
+   "rel": [
+    "jerusalem",
+    "garment",
+    "house"
+   ]
+  },
+  {
+   "slug": "house",
+   "word": "House",
+   "ko": "집",
+   "root": "Greek οἶκος (oikos), οἰκία (oikia) · Hebrew בַּיִת (bayith)",
+   "q": "What does a house represent in the Bible?",
+   "a": "A house means the mind, and especially the will, where our loves live. The house of God is heaven and the church, and in each person the inner place where the Lord can dwell.",
+   "high": "The Lord’s Divine Human.",
+   "inner": "The mind as to good, and heaven and the church as to good.",
+   "opp": "A mind in which evils and falsities have settled.",
+   "ex": [
+    [
+     "Matthew 7:24",
+     "The house built on the rock is a mind formed by hearing the Lord’s truths and doing them."
+    ],
+    [
+     "Matthew 2:11",
+     "The wise men entering the house is the Lord being received inwardly, in the will."
+    ],
+    [
+     "Psalm 101:2",
+     "To walk within one’s house with an upright heart is to live from good in the thoughts no one else sees."
+    ]
+   ],
+   "life": "Many people are welcomed in the front room of the mind while the back rooms stay locked. The Lord does not force the locks. He asks to be let in, one room at a time, and He knows already what is there. He comes to live in the house, not to inspect it.",
+   "nos": [
+    99,
+    181,
+    213,
+    695,
+    886
+   ],
+   "ac": [
+    "AC 2233",
+    "AC 3720",
+    "AC 4982"
+   ],
+   "rel": [
+    "rock",
+    "door",
+    "bread"
+   ]
+  },
+  {
+   "slug": "door",
+   "word": "Door",
+   "ko": "문",
+   "root": "Greek θύρα (thyra), πύλη (pylē) · Hebrew פֶּתַח (pethach), שַׁעַר (sha'ar)",
+   "q": "What does “I stand at the door and knock” mean?",
+   "a": "A door means communication, the place where inside and outside meet. The Lord stands at the door because He is always ready to join Himself to a person, and He waits for the person to open.",
+   "high": "The Lord Himself, as the Word: “I am the door.”",
+   "inner": "Communication between heaven and a person, and the truth that lets one in.",
+   "opp": "An opening toward hell, or communication that has been cut off.",
+   "ex": [
+    [
+     "Revelation 3:20",
+     "The Lord knocking is His constant presence, and opening is the person’s free consent to live by His truth."
+    ],
+    [
+     "John 10:9",
+     "The Lord is the door of the sheep: one enters heaven through Him, as He is in the Word."
+    ],
+    [
+     "Psalm 24:7",
+     "“Lift up your heads, O gates” is the outer mind being raised to receive the Lord."
+    ]
+   ],
+   "life": "Doors open from both sides, but this one He will not push. He has left the handle to us. When we give up something we know to be wrong because it is against Him, the door moves, and we find that He was standing there the whole time.",
+   "nos": [
+    703,
+    820,
+    905,
+    932
+   ],
+   "ac": [
+    "AC 2943",
+    "AC 8989"
+   ],
+   "rel": [
+    "house",
+    "bread",
+    "light"
+   ]
+  },
+  {
+   "slug": "sword",
+   "word": "Sword",
+   "ko": "칼",
+   "root": "Greek μάχαιρα (machaira) · Hebrew חֶרֶב (chereb)",
+   "q": "What did Jesus mean by “I did not come to bring peace but a sword”?",
+   "a": "A sword means truth that fights against what is false and evil. The sword the Lord brings is not for use against people. It is the truth that begins a struggle inside us, and real peace comes after it.",
+   "high": "",
+   "inner": "Truth fighting against falsities and evils.",
+   "opp": "Falsity that fights against truth and destroys it.",
+   "ex": [
+    [
+     "Matthew 10:34",
+     "The sword is the combat of truth against the evils we were born into. Peace with those evils would be no peace."
+    ],
+    [
+     "Psalm 45:3",
+     "The mighty one girding on the sword is the Lord fighting from Divine truth."
+    ],
+    [
+     "Revelation 6:4",
+     "The great sword given to the red horse is falsity destroying truth."
+    ]
+   ],
+   "life": "There is a kind of calm that means only that we have stopped resisting. The Lord loves us too well to leave us there. If following Him has started a battle in you, it is not a sign that you have lost the way. The sword is in His hand, and it is on your side.",
+   "nos": [
+    134,
+    333,
+    656,
+    791,
+    979
+   ],
+   "ac": [
+    "AC 2799",
+    "AC 6306",
+    "AC 8294"
+   ],
+   "rel": [
+    "lion",
+    "hand",
+    "rock"
+   ]
+  },
+  {
+   "slug": "garment",
+   "word": "Garment",
+   "ko": "옷",
+   "root": "Greek ἔνδυμα (endyma) · Hebrew בֶּגֶד (beged)",
+   "q": "What do clothes and white robes mean in the Bible?",
+   "a": "Garments mean truths. As clothing covers and protects the body, truth covers and protects what is good within a person.",
+   "high": "Divine truth joined with Divine good.",
+   "inner": "The truth that clothes and guards good, and the Word in its letter.",
+   "opp": "Falsities that a person wraps around himself.",
+   "ex": [
+    [
+     "Matthew 3:4",
+     "John’s rough clothing is natural truth, the letter of the Word in its outermost form."
+    ],
+    [
+     "Deuteronomy 10:18",
+     "The Lord who gives the stranger food and clothing gives both good and the truth that protects it."
+    ],
+    [
+     "Zechariah 3:3–4",
+     "Joshua’s filthy garments taken away are falsities removed, so that truth can be put on."
+    ]
+   ],
+   "life": "Goodness without truth is exposed; it means well and is easily hurt or misled. Truth without goodness is an empty coat. The Lord gives both: something warm inside, and something sound to wear over it when we go out into the weather.",
+   "nos": [
+    105,
+    330,
+    343,
+    839,
+    858
+   ],
+   "ac": [
+    "AC 2576",
+    "AC 5319"
+   ],
+   "rel": [
+    "wolf",
+    "bride",
+    "sword"
+   ]
+  },
+  {
+   "slug": "jerusalem",
+   "word": "Jerusalem",
+   "ko": "예루살렘",
+   "root": "Greek Ἱεροσόλυμα (Hierosolyma), Ἰερουσαλήμ (Hierousalēm) · Hebrew יְרוּשָׁלַיִם (Yerushalayim)",
+   "q": "What is the New Jerusalem in Revelation 21?",
+   "a": "Jerusalem means the church that lives in truth from the Lord. The New Jerusalem coming down from heaven is a new church that the Lord raises up on earth, and a new state of life in everyone who receives Him.",
+   "high": "The Divine rational of the Lord.",
+   "inner": "The spiritual church, which is in truth, beside Zion, which is the church in love.",
+   "opp": "A church that has perished through false belief.",
+   "ex": [
+    [
+     "Revelation 21:2",
+     "The city coming down from God is a church, with its teaching, that is given from heaven and not made by human effort."
+    ],
+    [
+     "Isaiah 52:1",
+     "“Awake, awake, O Zion”: the church in love and the church in truth are both called to rise."
+    ],
+    [
+     "Matthew 2:1",
+     "The wise men come to Jerusalem because those who look for the Lord look first where the truth is taught."
+    ]
+   ],
+   "life": "People have searched maps for this city. It has twelve gates, and none of them is ever shut. It stands wherever someone turns to the Lord alone and lives as He teaches. Its first stones may be laid in a single ordinary life.",
+   "nos": [
+    83,
+    117,
+    136,
+    151,
+    620
+   ],
+   "ac": [
+    "AC 2830",
+    "AC 6745",
+    "AC 9429"
+   ],
+   "rel": [
+    "bride",
+    "babylon",
+    "twelve",
+    "heaven"
+   ]
+  },
+  {
+   "slug": "egypt",
+   "word": "Egypt",
+   "ko": "애굽",
+   "root": "Greek Αἴγυπτος (Aigyptos) · Hebrew מִצְרַיִם (Mitsrayim)",
+   "q": "Why was the child Jesus taken to Egypt?",
+   "a": "Egypt means the knowledge stored in the memory. The child Jesus was taken there because He too, as a man, was first instructed. Knowledge is where everyone begins, and it is not where anyone is meant to stay.",
+   "high": "The Lord’s own learning in childhood.",
+   "inner": "The knowledges that help a person to be made new.",
+   "opp": "The natural person enslaved to what the senses know, and to evils and falsities.",
+   "ex": [
+    [
+     "Matthew 2:13",
+     "“Flee to Egypt” is the Lord’s being instructed in knowledges from the Word in His childhood."
+    ],
+    [
+     "Matthew 2:15",
+     "“Out of Egypt I called My Son” is His being raised from knowledge into the Divine life within Him."
+    ],
+    [
+     "Exodus 20:2",
+     "The house of bondage is the state of one who is held captive by false and evil things."
+    ]
+   ],
+   "life": "Egypt fed Israel, and later Egypt enslaved Israel. It is the same with everything we know. Learn all you can, for it is good grain. Then notice whether it is serving you on the way to God or keeping you building someone else’s cities.",
+   "nos": [
+    241,
+    272,
+    756,
+    1399
+   ],
+   "ac": [
+    "AC 1462",
+    "AC 1186",
+    "AC 5580"
+   ],
+   "rel": [
+    "wilderness",
+    "sea",
+    "serpent"
+   ]
+  },
+  {
+   "slug": "babylon",
+   "word": "Babylon",
+   "ko": "바벨론",
+   "root": "Greek Βαβυλών (Babylōn) · Hebrew בָּבֶל (Babel)",
+   "q": "What does Babylon mean in the Book of Revelation?",
+   "a": "Babylon means worship that looks holy outside while inside what is good has been profaned and what is true has been corrupted. At its root is the love of ruling over others by means of holy things.",
+   "high": "",
+   "inner": "",
+   "opp": "A church, and any state of mind, that uses religion for the sake of power over others.",
+   "ex": [
+    [
+     "Revelation 18:2",
+     "“Babylon the great is fallen” is the end of a church in which good was profaned and truth adulterated."
+    ],
+    [
+     "Matthew 1:11–12",
+     "The carrying away to Babylon in the Lord’s genealogy is a state in which holy things have been profaned, before the Lord comes to restore them."
+    ],
+    [
+     "Isaiah 47:1",
+     "The daughter of Babylon sitting in the dust is that love of ruling brought low."
+    ]
+   ],
+   "life": "It is tempting to give Babylon a name and an address. Scripture is more searching than that. Wherever I use God to get my own way, in a church or in a family, a small Babylon is standing. The voice from heaven says, “Come out of her, My people,” and the way out is open.",
+   "nos": [
+    17,
+    34,
+    35,
+    551
+   ],
+   "ac": [
+    "AC 1326",
+    "AC 2466",
+    "AC 3448"
+   ],
+   "rel": [
+    "jerusalem",
+    "egypt",
+    "wine"
+   ]
+  },
+  {
+   "slug": "baptism",
+   "word": "Baptism",
+   "ko": "세례",
+   "root": "Greek βάπτισμα (baptisma)",
+   "q": "What is the spiritual meaning of baptism?",
+   "a": "Baptism means regeneration, being made new by the Lord. The water is the truth of faith by which a person sees what must be washed away, and the washing is the turning from it.",
+   "high": "The Lord’s glorification: His making the human nature He took on Divine.",
+   "inner": "Regeneration, by means of the truths of faith.",
+   "opp": "",
+   "ex": [
+    [
+     "Matthew 3:11",
+     "John baptizes with water and the Lord with the Holy Spirit and fire: truths first, and then the good that comes from Him."
+    ],
+    [
+     "Matthew 3:16",
+     "The dove at the Lord’s baptism shows what baptism brings to a person: the holy things of faith."
+    ],
+    [
+     "Mark 10:38",
+     "“The baptism I am baptized with” is the Lord’s own path through temptations to full union with the Divine."
+    ]
+   ],
+   "life": "The rite takes a minute, and what it stands for takes a lifetime. Being baptized does not mean the work is finished. It means the Lord has promised to do it. Each time we see an evil in ourselves and turn from it with His help, the water touches us again.",
+   "nos": [
+    303,
+    395,
+    441,
+    1453
+   ],
+   "ac": [
+    "AC 9088",
+    "AC 10238",
+    "AC 10239"
+   ],
+   "rel": [
+    "water",
+    "dove",
+    "fire"
+   ]
+  },
+  {
+   "slug": "fasting",
+   "word": "Fasting",
+   "ko": "금식",
+   "root": "Greek νηστεύω (nēsteuō) · Hebrew צוּם (tsum)",
+   "q": "What is the spiritual meaning of fasting?",
+   "a": "Fasting means a state in which good and truth are lacking, and above all the honest acknowledgment of that lack. The body’s hunger is a picture of the soul’s hunger for what is good.",
+   "high": "",
+   "inner": "The state of being without good and truth, and the longing that comes from it.",
+   "opp": "",
+   "ex": [
+    [
+     "Matthew 4:2",
+     "The Lord fasting forty days is His being in temptation, in a state emptied of comfort, and hungering for the salvation of all."
+    ],
+    [
+     "Isaiah 58:6–7",
+     "The fast the Lord chooses, to loose bonds and feed the hungry, is turning from evil and beginning to do good."
+    ],
+    [
+     "Joel 2:12",
+     "“Return to Me with fasting” is coming to the Lord knowing that one has no good of one’s own."
+    ]
+   ],
+   "life": "The outward fast can be useful, but the Lord looks for the inward one, which is to admit, “I do not have the love I ought to have.” That confession hurts less than we fear, because the hunger itself is His gift, and He gives it only where He means to feed.",
+   "nos": [
+    457,
+    459,
+    460,
+    920,
+    980
+   ],
+   "ac": [],
+   "rel": [
+    "bread",
+    "manna",
+    "wilderness"
+   ]
+  },
+  {
+   "slug": "twelve",
+   "word": "Twelve",
+   "ko": "열둘",
+   "root": "Greek δώδεκα (dōdeka)",
+   "q": "What does the number twelve mean in the Bible?",
+   "a": "Twelve means all, everything of truth and faith taken together. The twelve tribes and the twelve disciples stand for all the truths and goods of the church.",
+   "high": "All the holy truth that belongs to the Divine.",
+   "inner": "All things of faith, and therefore all things of the church.",
+   "opp": "",
+   "ex": [
+    [
+     "Matthew 10:1",
+     "The twelve disciples are all the truths of the church, called together by the Lord and sent out."
+    ],
+    [
+     "Revelation 21:12",
+     "The twelve gates of the New Jerusalem are the truths of the Word’s letter, by which everyone may enter."
+    ],
+    [
+     "Revelation 22:2",
+     "Twelve kinds of fruit are every good that comes from living by the truth."
+    ]
+   ],
+   "life": "The disciples were very unlike one another, and the Lord wanted all of them. The same is true of the many sides of faith. Some truths comfort us and some correct us. To follow Him is to let the whole company come along, including the ones we would not have picked.",
+   "nos": [
+    596,
+    1125,
+    1166,
+    1554
+   ],
+   "ac": [
+    "AC 2129",
+    "AC 2130",
+    "AC 3272"
+   ],
+   "rel": [
+    "jerusalem",
+    "bread"
+   ]
+  },
+  {
+   "slug": "manna",
+   "word": "Manna",
+   "ko": "만나",
+   "root": "Hebrew מָן (man) · Greek μάννα (manna)",
+   "q": "What did the manna in the wilderness represent?",
+   "a": "Manna means good that comes from truth: the heavenly food the Lord gives to those who live by what they have been taught, even when they feel they are in a wilderness.",
+   "high": "The Lord Himself in His Divine Human, the living bread from heaven.",
+   "inner": "The good of truth, which is the life of the spiritual person.",
+   "opp": "",
+   "ex": [
+    [
+     "Exodus 16:14–15",
+     "It lay on the ground with the dew, small and unfamiliar, and they asked, “What is it?” Heavenly good is often not recognized at first."
+    ],
+    [
+     "John 6:50–51",
+     "The Lord says that He is the bread that comes down from heaven: He gives Himself."
+    ],
+    [
+     "Revelation 2:17",
+     "The hidden manna is good from the Lord that is given inwardly, after victory in temptation."
+    ]
+   ],
+   "life": "It could not be hoarded. What was kept overnight went bad. Yesterday’s nearness to God cannot be lived on today, and tomorrow’s cannot be secured in advance. But each morning it was there, for everyone who went out to gather it.",
+   "nos": [
+    837,
+    839,
+    1203
+   ],
+   "ac": [
+    "AC 2838",
+    "AC 8431",
+    "AC 8464"
+   ],
+   "rel": [
+    "bread",
+    "wilderness",
+    "fasting",
+    "rain"
+   ]
+  }
+ ]
+}

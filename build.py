@@ -39,6 +39,10 @@ def _is_avatar(v):
     return "#shorts" in v["title"] and re.search(r"#(마태|마가|누가|요한)복음", v["title"]) is not None
 words_data = json.load(open(ROOT / "content/data/words.json", encoding="utf-8")) if (ROOT / "content/data/words.json").exists() else {"words": []}
 
+words_en = json.load(open(ROOT / "content/data/words_en.json", encoding="utf-8"))
+for _w in words_en["words"]:
+    _w["url"] = f"/en/words/{_w['slug']}/"
+
 env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape(["html"]))
 env.policies["json.dumps_kwargs"] = {"ensure_ascii": False, "sort_keys": False}
 env.filters["num"] = lambda n: f"{n:,}"
@@ -266,6 +270,15 @@ def ld_word(w):
                                     "url": f"{site['domain']}/words/"}})
 
 
+def ld_word_en(w):
+    url = site["domain"] + w["url"]
+    dset = {"@type": "DefinedTermSet", "@id": f"{site['domain']}/en/words/", "name": "Bible Word Dictionary (Arcana Ecclesia)", "url": f"{site['domain']}/en/words/"}
+    return ld({"@type": "DefinedTerm", "@id": url, "name": w["word"], "url": url, "description": w["a"], "inLanguage": "en", "inDefinedTermSet": dset},
+              {"@type": "Article", "@id": url + "#article", "headline": w["q"][:110], "description": w["a"], "url": url, "mainEntityOfPage": url,
+               "inLanguage": "en", "datePublished": words_en["updated"], "image": f"{site['domain']}/assets/og-main.jpg", "about": {"@id": url},
+               "author": {"@id": f"{site['domain']}/#ra"}, "publisher": {"@id": f"{site['domain']}/#org"}}, ORG, AUTHOR)
+
+
 def ld_book(v):
     url = f"{site['domain']}/books/vol-{v['vol']}/"
     b = {"@type": "Book", "@id": url, "name": f"교회비의(敎會秘義) Arcana Ecclesia 제{v['vol']}권 — {v.get('range', '')}".strip(" —"),
@@ -340,10 +353,20 @@ def main():
         for p in posts:
             if p["category"] == "arcana" and p["id"].startswith("arcana-"):
                 p["body"] = pat.sub(lambda m: f'“<a class="wd-link" href="{wurl[m.group(1)]}">{m.group(1)}</a>', p["body"])
+    en_by_ko = {w["ko"]: w for w in words_en["words"]}
     for i, w in enumerate(words):
-        render("word.html", w["url"], w=w, jsonld=ld_word(w), prev=words[i - 1] if i else None, next=words[i + 1] if i + 1 < len(words) else None)
+        en = en_by_ko.get(w["word"])
+        render("word.html", w["url"], w=w, en=en, alts=[("ko", w["url"]), ("en", en["url"])] if en else None, jsonld=ld_word(w), prev=words[i - 1] if i else None, next=words[i + 1] if i + 1 < len(words) else None)
     inis = [c for c in "ㄱㄴㄷㄹㅁㅂㅅㅇㅈㅊㅋㅌㅍㅎ" if any(w["ini"] == c for w in words)]
     render("words.html", "/words/", words=words, inis=inis, source=words_data.get("source", ""))
+    # ── 영문 표징어 사전 (/en/words/) ──
+    by_slug = {w["slug"]: w for w in words_en["words"]}
+    for w in words_en["words"]:
+        w["ko_url"] = wurl.get(w["ko"], "")
+        render("word_en.html", w["url"], lang="en", w=w, rel=[by_slug[s] for s in w["rel"]], jsonld=ld_word_en(w),
+               alts=[("en", w["url"]), ("ko", w["ko_url"])] if w["ko_url"] else None)
+    render("words_en.html", "/en/words/", lang="en", alts=[("en", "/en/words/"), ("ko", "/words/")],
+           groups=[{"name": g["name"], "words": [by_slug[s] for s in g["slugs"]]} for g in words_en["groups"]])
     render("library_index.html", "/library/")
     for c in site["categories"]:
         render("library_cat.html", c["url"], cat=c)
@@ -364,7 +387,7 @@ def main():
     render("swedenborg.html", "/swedenborg/",
            items=[p for p in posts if p.get("sub") == "스베덴보리 생애와 신학사상"])
     render("about.html", "/about/")
-    render("en.html", "/en/")
+    render("en.html", "/en/", lang="en", words_en=words_en["words"], alts=[("en", "/en/"), ("ko", "/")])
     render("search.html", "/search/")
     render("404.html", "/404.html")
     render("offline.html", "/offline/")
@@ -389,6 +412,7 @@ def main():
     urls += [(f"/books/vol-{v["vol"]}/", "") for v in published]
     urls += [(p["url"], p["date"] if DATE_RE.match(p["date"]) else "") for p in posts]
     urls += [("/words/", "")] + [(w["url"], "") for w in words]
+    urls += [("/en/words/", words_en["updated"])] + [(w["url"], words_en["updated"]) for w in words_en["words"]]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sm += [f"<url><loc>{site['domain']}{u}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>" for u, d in urls]
     sm.append("</urlset>")
@@ -410,6 +434,9 @@ def main():
             f"- [스베덴보리]({d}/swedenborg/): 스베덴보리의 생애와 신학사상",
             f"- [선교회 소개]({d}/about/)", f"- [English]({d}/en/)", "",
             "## 분류별 목록"] + [f"- [{c['name']}]({d}{c['url']}): {len(c['posts'])}편" for c in site["categories"]] + [
+            "", "## English", "> The New Jerusalem Mission (Ansan, Korea) explains the inner, spiritual sense of the Bible in the light of Emanuel Swedenborg's writings.",
+            f"- [Bible Word Dictionary]({d}/en/words/): the spiritual meaning of {len(words_en['words'])} words of Scripture, each with a short answer, passages and sources"] + [
+            f"- [{w['q']}]({d}{w['url']})" for w in words_en["words"]] + [
             "", "## Optional", f"- [사이트맵]({d}/sitemap.xml)"]
     (OUT / "llms.txt").write_text("\n".join(llms) + "\n", encoding="utf-8")
     (OUT / "CNAME").write_text(site["domain"].replace("https://", "") + "\n", encoding="utf-8")
@@ -426,7 +453,7 @@ def add_base():
         t = re.sub(r'(href|src|action)="/(?!/)', rf'\1="{BASE}/', t)
         t = t.replace("'/posts/'", f"'{BASE}/posts/'").replace("'/sermons/'", f"'{BASE}/sermons/'").replace("to = '/'", f"to = '{BASE}/'")
         t = re.sub(r"(:|to = )'/(library|swedenborg|about)/", rf"\1'{BASE}/\2/", t)
-        t = t.replace("<html lang=\"ko\">", f"<html lang=\"ko\" data-base=\"{BASE}\">")
+        t = re.sub(r'<html lang="(\w+)">', rf'<html lang="\1" data-base="{BASE}">', t)
         f.write_text(t, encoding="utf-8")
     sj = OUT / "search.json"
     data = json.loads(sj.read_text(encoding="utf-8"))

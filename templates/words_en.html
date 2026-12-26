@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Bible Word Dictionary: the spiritual meaning of words in Scripture | Arcana Ecclesia{% endblock %}
+{% block description %}What do water, bread, fire, the rock or the dove mean in the inner sense of the Bible? Short answers with Scripture passages, from the commentary Arcana Ecclesia and the writings of Emanuel Swedenborg.{% endblock %}
+{% block main %}
+<section class="pagehead"><div class="wrap">
+  <h1>Bible Word Dictionary</h1>
+  <p>The words of Scripture speak of the earth and mean heaven. Choose a word to see what it says about the Lord, and about your own life with Him.</p>
+</div></section>
+<section class="wrap sec">
+  <div class="wd-search"><input id="wq" type="search" placeholder="Find a word, such as water or shepherd" aria-label="Find a word" autocomplete="off"></div>
+  {% for g in groups %}
+  <div class="wd-group">
+    <h2>{{ g.name }}</h2>
+    <ul class="wd-list">{% for w in g.words %}<li data-w="{{ (w.word ~ ' ' ~ w.q)|lower }}"><a href="{{ w.url }}"><b>{{ w.word }}</b><span>{{ w.q }}</span></a></li>{% endfor %}</ul>
+  </div>
+  {% endfor %}
+  <p class="wd-none" hidden>That word is not here yet. More are being added.</p>
+  <p class="wd-src">Why do these words have an inner meaning? Emanuel Swedenborg (1688–1772) showed that natural things in the Word correspond to spiritual ones, as the face corresponds to the feelings behind it. The explanations here follow <i>Arcana Ecclesia</i>, a commentary on the four Gospels by Jeong-chae Ra of the New Jerusalem Mission in Korea.</p>
+</section>
+<script>
+(function(){var q=document.getElementById('wq'),items=[].slice.call(document.querySelectorAll('.wd-list li')),groups=[].slice.call(document.querySelectorAll('.wd-group')),none=document.querySelector('.wd-none');
+q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),any=false;items.forEach(function(li){var ok=!v||li.dataset.w.indexOf(v)>=0;li.hidden=!ok;if(ok)any=true;});groups.forEach(function(g){g.hidden=!g.querySelector('li:not([hidden])');});none.hidden=any;});})();
+</script>
+{% endblock %}
