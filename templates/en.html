@@ -12,11 +12,16 @@
   <div class="sec-head"><h2>What does this word mean in the Bible?</h2><a href="/en/words/">All {{ words_en|length }} words →</a></div>
   <ul class="wd-list">{% for w in words_en if w.slug in ['water','bread','rock','dove','wilderness','sword','light','jerusalem'] %}<li><a href="{{ w.url }}"><b>{{ w.word }}</b><span>{{ w.q }}</span></a></li>{% endfor %}</ul>
 </section>
-<section class="wrap sec" lang="en">
+{% if site.kindle %}<section class="wrap sec" lang="en" id="kindle">
+  <div class="sec-head"><h2>Read Arcana Ecclesia on Kindle</h2></div>
+  <p>The commentary opens the Gospel of Matthew verse by verse, from the original Greek to the inner sense. Each chapter is its own eBook.</p>
+  <div class="ken">{% for k in site.kindle %}<a href="{{ k.url }}" rel="noopener"><img src="{{ k.cover }}" alt="Cover of Arcana Ecclesia, {{ k.name }}" loading="lazy"><b>{{ k.name }}</b><span>View on Amazon →</span></a>{% endfor %}</div>
+</section>
+{% endif %}<section class="wrap sec" lang="en">
   <div class="grid2">
     <div class="infocard">
       <h3>The book series</h3>
-      <p><i>Arcana Ecclesia</i> (Korean: 교회비의) is a spiritual commentary on the four Gospels — Matthew, Mark, Luke and John — planned in 20 volumes. It reads the Gospels as the story of the Lord's glorification and of our own regeneration. Volumes 1–3 (Matthew 1–10) were published in Korean in 2026.</p>
+      <p><i>Arcana Ecclesia</i> (Korean: 교회비의) is a spiritual commentary on the four Gospels — Matthew, Mark, Luke and John — planned in 20 volumes. It reads the Gospels as the story of the Lord's glorification and of our own regeneration. Volumes 1–3 (Matthew 1–10) were published in Korean in 2026. Matthew 1–4 is now available in English on Kindle.</p>
       <a href="/books/">See the volumes (Korean) →</a>
     </div>
     <div class="infocard">

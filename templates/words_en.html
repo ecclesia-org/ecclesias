@@ -14,6 +14,7 @@
     <ul class="wd-list">{% for w in g.words %}<li data-w="{{ (w.word ~ ' ' ~ w.q)|lower }}"><a href="{{ w.url }}"><b>{{ w.word }}</b><span>{{ w.q }}</span></a></li>{% endfor %}</ul>
   </div>
   {% endfor %}
+  {% if site.kindle %}<p class="wd-src"><a href="/en/#kindle">Read the full commentary on Matthew 1–4 on Kindle →</a></p>{% endif %}
   <p class="wd-none" hidden>That word is not here yet. More are being added.</p>
   <p class="wd-src">Why do these words have an inner meaning? Emanuel Swedenborg (1688–1772) showed that natural things in the Word correspond to spiritual ones, as the face corresponds to the feelings behind it. The explanations here follow <i>Arcana Ecclesia</i>, a commentary on the four Gospels by Jeong-chae Ra of the New Jerusalem Mission in Korea.</p>
 </section>

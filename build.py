@@ -363,6 +363,10 @@ def main():
     by_slug = {w["slug"]: w for w in words_en["words"]}
     for w in words_en["words"]:
         w["ko_url"] = wurl.get(w["ko"], "")
+        ks = site.get("kindle") or []
+        w["kindle"] = [k for k in ks if any(k["from"] <= n <= k["to"] for n in w["nos"])]
+        w["kindle_direct"] = bool(w["kindle"])
+        w["kindle"] = w["kindle"] or ks[:1]
         render("word_en.html", w["url"], lang="en", w=w, rel=[by_slug[s] for s in w["rel"]], jsonld=ld_word_en(w),
                alts=[("en", w["url"]), ("ko", w["ko_url"])] if w["ko_url"] else None)
     render("words_en.html", "/en/words/", lang="en", alts=[("en", "/en/words/"), ("ko", "/words/")],
@@ -436,6 +440,7 @@ def main():
             "## 분류별 목록"] + [f"- [{c['name']}]({d}{c['url']}): {len(c['posts'])}편" for c in site["categories"]] + [
             "", "## English", "> The New Jerusalem Mission (Ansan, Korea) explains the inner, spiritual sense of the Bible in the light of Emanuel Swedenborg's writings.",
             f"- [Bible Word Dictionary]({d}/en/words/): the spiritual meaning of {len(words_en['words'])} words of Scripture, each with a short answer, passages and sources"] + [
+            f"- [Arcana Ecclesia, {k['name']} (Kindle)]({k['url']}): verse-by-verse spiritual commentary in English" for k in site.get("kindle") or []] + [
             f"- [{w['q']}]({d}{w['url']})" for w in words_en["words"]] + [
             "", "## Optional", f"- [사이트맵]({d}/sitemap.xml)"]
     (OUT / "llms.txt").write_text("\n".join(llms) + "\n", encoding="utf-8")

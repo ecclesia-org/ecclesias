@@ -20,10 +20,12 @@
   <ul>{% for r, t in w.ex %}<li><b>{{ r }}.</b> {{ t }}</li>{% endfor %}</ul>
   <h2>For your own life</h2>
   <p>{{ w.life }}</p>
+  {% if w.kindle %}<h2>Read more in the commentary</h2>
+  <p>{% if w.kindle_direct %}These chapters take up “{{ w.word if w.slug in ['jerusalem','egypt','babylon'] else w.word|lower }}” in more detail. They are available on Amazon Kindle.{% else %}The commentary begins with Matthew 1, the first of the chapters now in English on Amazon Kindle.{% endif %}</p>
+  <div class="we-rel">{% for k in w.kindle %}<a href="{{ k.url }}" rel="noopener">Arcana Ecclesia: {{ k.name }}</a>{% endfor %}</div>{% endif %}
   <h2>Related words</h2>
   <div class="we-rel">{% for r in rel %}<a href="{{ r.url }}">{{ r.word }}</a>{% endfor %}</div>
   <p class="we-src">Based on <i>Arcana Ecclesia</i> by Jeong-chae Ra, a spiritual commentary on the four Gospels (nos. {{ w.nos|join(', ') }}){% if w.ac %}, and on Emanuel Swedenborg’s <i>Arcana Coelestia</i> (nos. {{ w.ac|map('replace','AC ','')|join(', ') }}){% endif %}. This English article was written with the help of AI from the Korean commentary, which remains the authoritative text.
-  {% if site.kindle %}<br><a href="{{ site.kindle }}" rel="noopener">Read the commentary on Kindle →</a>{% endif %}
   {% if w.ko_url %}<br><a href="{{ w.ko_url }}" lang="ko" hreflang="ko">한국어: {{ w.ko }} →</a>{% endif %}</p>
 </article>
 {% endblock %}

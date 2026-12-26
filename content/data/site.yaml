@@ -71,3 +71,11 @@ categories:
     name: 선교회 소식
     desc: 정기모임, 예배 안내, 새 책 출간 소식
     subs: [알림, 출간 소식]
+
+# 영문 전자책(아마존 킨들) — 영문 쪽과 영문 표징어 사전의 책 링크. 새 장이 나오면 한 덩어리를 더 붙이면 됩니다. from·to 는 그 장의 항 번호.
+# KDP Select(90일 아마존 독점)에 등록되어 있으므로 영문 책 본문은 홈페이지에 올리지 않습니다.
+kindle:
+  - {name: Matthew 1, url: "https://www.amazon.com/dp/B0HWTP4ZZM", cover: /assets/books/kindle-matthew1.jpg, from: 1, to: 91}
+  - {name: Matthew 2, url: "https://www.amazon.com/dp/B0HWZZJX4X", cover: /assets/books/kindle-matthew2.jpg, from: 92, to: 298}
+  - {name: Matthew 3, url: "https://www.amazon.com/dp/B0HX22JYDY", cover: /assets/books/kindle-matthew3.jpg, from: 299, to: 447}
+  - {name: Matthew 4, url: "https://www.amazon.com/dp/B0HXMYD6MS", cover: /assets/books/kindle-matthew4.jpg, from: 448, to: 589}
