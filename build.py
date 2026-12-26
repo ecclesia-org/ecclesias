@@ -54,6 +54,9 @@ for _w in q_en["items"]:
         _g.setdefault(_b, []).append(_n)
     _w["src_text"] = "; ".join(f"{_SRC[b]} {', '.join(n)}" for b, n in _g.items())
 
+q_ko = json.load(open(ROOT / "content/data/questions_ko.json", encoding="utf-8"))["items"]
+for _w in q_ko:
+    _w["url"] = f"/posts/q-{_w['slug']}/"
 easy_ko = json.load(open(ROOT / "content/data/words_easy_ko.json", encoding="utf-8"))["words"]
 _BK = {"1 Kings": "열왕기상", "2 Kings": "열왕기하", "2 Samuel": "사무엘하", "1 Samuel": "사무엘상", "Deuteronomy": "신명기", "Exodus": "출애굽기", "Ezekiel": "에스겔",
        "Genesis": "창세기", "Hosea": "호세아", "Isaiah": "이사야", "Jeremiah": "예레미야", "Joel": "요엘", "John": "요한복음", "Jonah": "요나", "Leviticus": "레위기",
@@ -337,7 +340,8 @@ def main():
         shutil.rmtree(OUT)
     shutil.copytree(ROOT / "static", OUT)
 
-    render("index.html", "/", jsonld=ld_home())
+    render("index.html", "/", jsonld=ld_home(), q_ko=q_ko)
+    render("questions_ko.html", "/questions/", q_ko=q_ko, alts=[("ko", "/questions/"), ("en", "/en/questions/")])
     # 공유용 영상 쪽 (/v/영상ID/) — 목자님 쇼츠와 세 채널 최근 영상
     seen = set()
     for v in pastor + [x for ch in home_channels for x in ch["videos"]]:
@@ -405,7 +409,7 @@ def main():
     for i, w in enumerate(qs):
         render("question_en.html", w["url"], lang="en", w=w, rel=[by_slug[s] for s in w["rel"]], others=[qs[(i + k) % len(qs)] for k in (1, 2, 3)],
                jsonld=ld_question_en(w), alts=[("en", w["url"]), ("ko", f"/posts/{w['ko_id']}/")])
-    render("questions_en.html", "/en/questions/", lang="en", items=qs)
+    render("questions_en.html", "/en/questions/", lang="en", items=qs, alts=[("en", "/en/questions/"), ("ko", "/questions/")])
     q_alts = {w["ko_id"]: [("ko", f"/posts/{w['ko_id']}/"), ("en", w["url"])] for w in qs}
     render("library_index.html", "/library/")
     for c in site["categories"]:
@@ -452,6 +456,7 @@ def main():
     urls += [(f"/books/vol-{v["vol"]}/", "") for v in published]
     urls += [(p["url"], p["date"] if DATE_RE.match(p["date"]) else "") for p in posts]
     urls += [("/words/", "")] + [(w["url"], "") for w in words]
+    urls += [("/questions/", q_en["updated"])]
     urls += [("/en/questions/", q_en["updated"])] + [(w["url"], q_en["updated"]) for w in q_en["items"]]
     urls += [("/en/words/", words_en["updated"])] + [(w["url"], words_en["updated"]) for w in words_en["words"]]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
@@ -467,6 +472,7 @@ def main():
             "성경 낱말의 영적인 뜻을 모은 표징어 사전을 담고 있습니다.", "",
             "## 주요 자료",
             f"- [표징어 사전]({d}/words/): 성경 낱말(표징어)의 영적인 뜻 풀이 {len(words)}개 — 최고의 뜻·속뜻·반대의 뜻",
+            f"- [삶과 믿음의 질문]({d}/questions/): 죽음, 고난, 기도, 천국과 지옥 등 {len(q_ko)}가지 질문과 답",
             f"- [무료 한글 소책자 「성경 낱말에 담긴 뜻」]({d}/assets/free/bible-words-ko.pdf): 성경 낱말 50개의 속뜻과 삶의 질문 10가지(PDF)",
             f"- [영해설교]({d}/sermons/): 창세기·출애굽기·사복음서·계시록 등 1시간 영해설교 {len(sermons)}편",
             f"- [교회비의]({d}/books/): 사복음서 영적 해설서 — 지금까지 {len(published)}권 출간 ("
