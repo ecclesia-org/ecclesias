@@ -72,6 +72,11 @@ categories:
     desc: 정기모임, 예배 안내, 새 책 출간 소식
     subs: [알림, 출간 소식]
 
+# 「질문 보내기」 구글 설문지(선교회 TV 계정 nebaero2010@gmail.com). 받은 질문은 그 계정의 설문지 「응답」에 모입니다.
+ask:
+  ko: "https://docs.google.com/forms/d/e/1FAIpQLSfKT67DLyw6Rqp7jP099VE0WmjP_VXQY_iVJCUAaYrXSQGa9g/viewform?hl=ko"
+  en: "https://docs.google.com/forms/d/e/1FAIpQLScMLRG-AkK7NUBE1OU0Y-g0PxJjcbW5Bfmro7er-qzWsfX2jQ/viewform?hl=en"
+
 # 영문 전자책(아마존 킨들) — 영문 쪽과 영문 표징어 사전의 책 링크. 새 장이 나오면 한 덩어리를 더 붙이면 됩니다. from·to 는 그 장의 항 번호.
 # KDP Select(90일 아마존 독점)에 등록되어 있으므로 영문 책 본문은 홈페이지에 올리지 않습니다.
 kindle:

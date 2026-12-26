@@ -18,5 +18,5 @@
     {% if newer %}<a href="{{ newer.url }}" class="next"><span class="muted">다음 글 →</span>{{ newer.title }}</a>{% endif %}
   </nav>
 </article>
-{% if post.id.startswith("q-") %}{% include "_freebook_ko.html" %}{% endif %}
+{% if post.id.startswith("q-") %}{% include "_ask_ko.html" %}{% include "_freebook_ko.html" %}{% endif %}
 {% endblock %}

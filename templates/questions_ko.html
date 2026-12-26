@@ -9,5 +9,6 @@
 <section class="wrap sec">
   <ul class="wd-list qlist">{% for w in q_ko %}<li><a href="{{ w.url }}"><b>{{ w.q }}</b><span>{{ w.a }}</span></a></li>{% endfor %}</ul>
 </section>
+{% include "_ask_ko.html" %}
 {% include "_freebook_ko.html" %}
 {% endblock %}
