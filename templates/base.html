@@ -120,7 +120,24 @@
   <div class="wrap foot-copy">© {{ year }} {{ site.name_en if lang == 'en' else site.name }}. All rights reserved.</div>
 </footer>
 <script src="/assets/app.js?v=11" defer></script>
-{% if site.goatcounter %}<script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>{% endif %}
+{% if site.goatcounter %}<script>
+// 방문 통계(고트카운터)에서 뺄 것 두 가지
+(function () {
+  // 1) 「찾기」 화면은 봇이 몰려 세지 않습니다
+  if (/^\/search(\/|$)/.test(location.pathname)) { window.goatcounter = window.goatcounter || {}; window.goatcounter.no_onload = true; }
+  // 2) 우리 컴퓨터: 주소 뒤에 ?count=off 를 붙여 한 번 열면 그 브라우저는 세지 않습니다 (되돌리기 ?count=on)
+  var m = location.search.match(/[?&]count=(off|on)(&|$)/);
+  if (!m) return;
+  var off = m[1] === 'off', ok = true;
+  try { if (off) localStorage.setItem('skipgc', 't'); else localStorage.removeItem('skipgc'); } catch (e) { ok = false; }
+  var d = document.createElement('div');
+  d.setAttribute('role', 'status');
+  d.style.cssText = 'position:fixed;left:0;right:0;top:0;z-index:9999;padding:16px;background:#12305a;color:#fff;font-size:18px;text-align:center';
+  d.textContent = !ok ? '이 브라우저에서는 설정을 저장하지 못했습니다.' : off ? '이제 이 브라우저의 방문은 통계에 세지 않습니다.' : '이제 이 브라우저의 방문을 다시 통계에 셉니다.';
+  document.body.appendChild(d);
+})();
+</script>
+<script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>{% endif %}
 <div class="share-panel" hidden>
   <div class="share-box" role="dialog" aria-modal="true" aria-labelledby="share-h">
     <div class="share-head"><b id="share-h">{% if lang == 'en' %}Share this page{% else %}이 페이지 공유하기{% endif %}</b><button type="button" class="share-x" aria-label="닫기">✕</button></div>
