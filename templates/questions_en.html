@@ -2,9 +2,10 @@
 {% block title %}Questions of Life and Faith: death, suffering, prayer, heaven and hell | Arcana Ecclesia{% endblock %}
 {% block description %}What happens when we die? Why does God allow suffering? Will I see my loved ones again? Short, honest answers from the inner sense of Scripture and the writings of Emanuel Swedenborg.{% endblock %}
 {% block main %}
-<section class="pagehead"><div class="wrap">
+<section class="pagehead ph-q"><div class="wrap">
   <h1>Questions of Life and Faith</h1>
-  <p>Honest questions are welcome here. Each answer is short, and shows where in Scripture you can look for yourself. Answers to questions sent to us are posted here too.</p>
+  <p>Honest questions are welcome here. Each answer is short, and shows where in Scripture you can look for yourself.</p>
+  <p class="ph-hi">Answers to questions sent to us are posted here too.</p>
 </div></section>
 <section class="wrap sec">
   <ul class="wd-list qlist">{% for w in items %}<li><a href="{{ w.url }}"><b>{{ w.q }}</b><span>{{ w.a }}</span></a></li>{% endfor %}</ul>
