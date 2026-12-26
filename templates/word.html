@@ -7,7 +7,16 @@
   <h1 class="wd-title">{{ w.word }}</h1>
   <p>『교회비의』에 나오는 “{{ w.word }}”의 영적인 뜻 · {{ w.count }}가지 풀이</p>
 </div></section>
+{% if easy %}
+<section class="wrap sec we wd-easy">
+  <h2>쉬운 풀이</h2>
+  <p class="we-a">{{ easy.a }}</p>
+  <ul>{% for r, t in easy.exs %}<li><b>{{ r }}</b> {{ t }}</li>{% endfor %}</ul>
+  <p>{{ easy.life }}</p>
+</section>
+{% endif %}
 <section class="wrap sec wd-entry">
+  {% if easy %}<h2 class="wd-full">『교회비의』의 풀이</h2>{% endif %}
   {% for g in w.groups %}
   <div class="wd-kind">
     <h2><span class="wd-tag k{{ {'최고의 뜻':0,'속뜻':1,'일반':2,'반대의 뜻':3}[g.kind] }}">{{ g.kind }}</span></h2>

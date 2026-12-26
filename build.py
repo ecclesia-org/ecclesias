@@ -54,6 +54,15 @@ for _w in q_en["items"]:
         _g.setdefault(_b, []).append(_n)
     _w["src_text"] = "; ".join(f"{_SRC[b]} {', '.join(n)}" for b, n in _g.items())
 
+easy_ko = json.load(open(ROOT / "content/data/words_easy_ko.json", encoding="utf-8"))["words"]
+_BK = {"1 Kings": "열왕기상", "2 Kings": "열왕기하", "2 Samuel": "사무엘하", "1 Samuel": "사무엘상", "Deuteronomy": "신명기", "Exodus": "출애굽기", "Ezekiel": "에스겔",
+       "Genesis": "창세기", "Hosea": "호세아", "Isaiah": "이사야", "Jeremiah": "예레미야", "Joel": "요엘", "John": "요한복음", "Jonah": "요나", "Leviticus": "레위기",
+       "Luke": "누가복음", "Malachi": "말라기", "Mark": "마가복음", "Matthew": "마태복음", "Psalm": "시편", "Revelation": "요한계시록", "Zechariah": "스가랴"}
+for _w in words_en["words"]:
+    if _w["slug"] in easy_ko:
+        easy_ko[_w["slug"]]["exs"] = [(f"{_BK.get(r.rsplit(' ', 1)[0], r.rsplit(' ', 1)[0])} {r.rsplit(' ', 1)[1]}", t)
+                                      for (r, _), t in zip(_w["ex"], easy_ko[_w["slug"]]["ex"])]
+
 env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape(["html"]))
 env.policies["json.dumps_kwargs"] = {"ensure_ascii": False, "sort_keys": False}
 env.filters["num"] = lambda n: f"{n:,}"
@@ -376,7 +385,7 @@ def main():
     en_by_ko = {w["ko"]: w for w in words_en["words"]}
     for i, w in enumerate(words):
         en = en_by_ko.get(w["word"])
-        render("word.html", w["url"], w=w, en=en, alts=[("ko", w["url"]), ("en", en["url"])] if en else None, jsonld=ld_word(w), prev=words[i - 1] if i else None, next=words[i + 1] if i + 1 < len(words) else None)
+        render("word.html", w["url"], w=w, en=en, easy=easy_ko.get(en["slug"]) if en else None, alts=[("ko", w["url"]), ("en", en["url"])] if en else None, jsonld=ld_word(w), prev=words[i - 1] if i else None, next=words[i + 1] if i + 1 < len(words) else None)
     inis = [c for c in "ㄱㄴㄷㄹㅁㅂㅅㅇㅈㅊㅋㅌㅍㅎ" if any(w["ini"] == c for w in words)]
     render("words.html", "/words/", words=words, inis=inis, source=words_data.get("source", ""))
     # ── 영문 표징어 사전 (/en/words/) ──
@@ -458,6 +467,7 @@ def main():
             "성경 낱말의 영적인 뜻을 모은 표징어 사전을 담고 있습니다.", "",
             "## 주요 자료",
             f"- [표징어 사전]({d}/words/): 성경 낱말(표징어)의 영적인 뜻 풀이 {len(words)}개 — 최고의 뜻·속뜻·반대의 뜻",
+            f"- [무료 한글 소책자 「성경 낱말에 담긴 뜻」]({d}/assets/free/bible-words-ko.pdf): 성경 낱말 50개의 속뜻과 삶의 질문 10가지(PDF)",
             f"- [영해설교]({d}/sermons/): 창세기·출애굽기·사복음서·계시록 등 1시간 영해설교 {len(sermons)}편",
             f"- [교회비의]({d}/books/): 사복음서 영적 해설서 — 지금까지 {len(published)}권 출간 ("
             + ", ".join(f"제{v['vol']}권 {v.get('range', '')}" + (f" {v['date']}" if v.get('date') else "") for v in published) + ")",
