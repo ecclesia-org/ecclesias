@@ -9,9 +9,14 @@
   <p>New Jerusalem Mission (새 예루살렘 선교회) in Ansan, Korea, studies the inner, spiritual sense of the Word in the light of Emanuel Swedenborg's writings.</p>
 </div></section>
 <section class="wrap sec" lang="en">
+  <div class="sec-head"><h2>Questions people ask</h2><a href="/en/questions/">All questions →</a></div>
+  <ul class="wd-list qlist">{% for w in q_en[:6] %}<li><a href="{{ w.url }}"><b>{{ w.q }}</b></a></li>{% endfor %}</ul>
+</section>
+<section class="wrap sec" lang="en">
   <div class="sec-head"><h2>What does this word mean in the Bible?</h2><a href="/en/words/">All {{ words_en|length }} words →</a></div>
   <ul class="wd-list">{% for w in words_en if w.slug in ['water','bread','rock','dove','wilderness','sword','light','jerusalem'] %}<li><a href="{{ w.url }}"><b>{{ w.word }}</b><span>{{ w.q }}</span></a></li>{% endfor %}</ul>
 </section>
+{% include "_freebook.html" %}
 {% if site.kindle %}<section class="wrap sec" lang="en" id="kindle">
   <div class="sec-head"><h2>Read Arcana Ecclesia on Kindle</h2></div>
   <p>The commentary opens the Gospel of Matthew verse by verse, from the original Greek to the inner sense. Each chapter is its own eBook.</p>

@@ -31,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=25">
+<link rel="stylesheet" href="/assets/style.css?v=26">
 </head>
 <body>
 <a class="skip" href="#main">{{ 'Skip to content' if lang == 'en' else '본문으로 바로 가기' }}</a>
@@ -49,6 +49,7 @@
       <nav aria-label="주 메뉴" id="mainnav">
         {% if lang == 'en' %}
         <a href="/en/"{% if page_path == '/en/' %} aria-current="page"{% endif %}>Home</a>
+        <a href="/en/questions/"{% if page_path.startswith('/en/questions') %} aria-current="page"{% endif %}>Questions</a>
         <a href="/en/words/"{% if page_path.startswith('/en/words') %} aria-current="page"{% endif %}>Bible Word Dictionary</a>
         {% if site.kindle %}<a href="/en/#kindle">Kindle Books</a>{% endif %}
         <a href="{{ site.channels.en.url }}" rel="noopener">YouTube</a>
@@ -83,7 +84,9 @@
     </div>
     <div class="foot-col">
       <span class="foot-h">Read and watch</span>
+      <a class="foot-ch" href="/en/questions/">Questions of Life and Faith</a>
       <a class="foot-ch" href="/en/words/">Bible Word Dictionary</a>
+      <a class="foot-ch" href="/assets/free/What-the-Bibles-Words-Mean.pdf">Free book (PDF)</a>
       <a class="foot-ch" href="{{ site.channels.en.url }}" rel="noopener">YouTube: Arcana Ecclesia</a>
     </div>
   </div>

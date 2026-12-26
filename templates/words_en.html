@@ -18,6 +18,7 @@
   <p class="wd-none" hidden>That word is not here yet. More are being added.</p>
   <p class="wd-src">Why do these words have an inner meaning? Emanuel Swedenborg (1688–1772) showed that natural things in the Word correspond to spiritual ones, as the face corresponds to the feelings behind it. The explanations here follow <i>Arcana Ecclesia</i>, a commentary on the four Gospels by Jeong-chae Ra of the New Jerusalem Mission in Korea.</p>
 </section>
+{% include "_freebook.html" %}
 <script>
 (function(){var q=document.getElementById('wq'),items=[].slice.call(document.querySelectorAll('.wd-list li')),groups=[].slice.call(document.querySelectorAll('.wd-group')),none=document.querySelector('.wd-none');
 q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),any=false;items.forEach(function(li){var ok=!v||li.dataset.w.indexOf(v)>=0;li.hidden=!ok;if(ok)any=true;});groups.forEach(function(g){g.hidden=!g.querySelector('li:not([hidden])');});none.hidden=any;});})();

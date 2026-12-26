@@ -43,6 +43,17 @@ words_en = json.load(open(ROOT / "content/data/words_en.json", encoding="utf-8")
 for _w in words_en["words"]:
     _w["url"] = f"/en/words/{_w['slug']}/"
 
+q_en = json.load(open(ROOT / "content/data/questions_en.json", encoding="utf-8"))
+_SRC = {"HH": "Heaven and Hell", "DP": "Divine Providence", "AC": "Arcana Coelestia", "TCR": "True Christian Religion",
+        "NJHD": "The New Jerusalem and Its Heavenly Doctrine", "NJFD Lord": "Doctrine of the Lord"}
+for _w in q_en["items"]:
+    _w["url"] = f"/en/questions/{_w['slug']}/"
+    _g = {}
+    for _s in _w["src"]:
+        _b, _n = _s.rsplit(" ", 1)
+        _g.setdefault(_b, []).append(_n)
+    _w["src_text"] = "; ".join(f"{_SRC[b]} {', '.join(n)}" for b, n in _g.items())
+
 env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape(["html"]))
 env.policies["json.dumps_kwargs"] = {"ensure_ascii": False, "sort_keys": False}
 env.filters["num"] = lambda n: f"{n:,}"
@@ -279,6 +290,15 @@ def ld_word_en(w):
                "author": {"@id": f"{site['domain']}/#ra"}, "publisher": {"@id": f"{site['domain']}/#org"}}, ORG, AUTHOR)
 
 
+def ld_question_en(w):
+    url = site["domain"] + w["url"]
+    return ld({"@type": "Article", "@id": url + "#article", "headline": w["q"][:110], "description": w["a"], "url": url, "mainEntityOfPage": url,
+               "inLanguage": "en", "datePublished": w.get("date") or q_en["updated"], "image": f"{site['domain']}/assets/og-main.jpg",
+               "author": {"@id": f"{site['domain']}/#org"}, "publisher": {"@id": f"{site['domain']}/#org"}},
+              {"@type": "FAQPage", "@id": url, "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": w["q"],
+               "acceptedAnswer": {"@type": "Answer", "text": w["a"] + " " + w["body"][0]}}]}, ORG)
+
+
 def ld_book(v):
     url = f"{site['domain']}/books/vol-{v['vol']}/"
     b = {"@type": "Book", "@id": url, "name": f"교회비의(敎會秘義) Arcana Ecclesia 제{v['vol']}권 — {v.get('range', '')}".strip(" —"),
@@ -371,6 +391,13 @@ def main():
                alts=[("en", w["url"]), ("ko", w["ko_url"])] if w["ko_url"] else None)
     render("words_en.html", "/en/words/", lang="en", alts=[("en", "/en/words/"), ("ko", "/words/")],
            groups=[{"name": g["name"], "words": [by_slug[s] for s in g["slugs"]]} for g in words_en["groups"]])
+    # ── 영문 삶의 질문 (/en/questions/) ──
+    qs = q_en["items"]
+    for i, w in enumerate(qs):
+        render("question_en.html", w["url"], lang="en", w=w, rel=[by_slug[s] for s in w["rel"]], others=[qs[(i + k) % len(qs)] for k in (1, 2, 3)],
+               jsonld=ld_question_en(w), alts=[("en", w["url"]), ("ko", f"/posts/{w['ko_id']}/")])
+    render("questions_en.html", "/en/questions/", lang="en", items=qs)
+    q_alts = {w["ko_id"]: [("ko", f"/posts/{w['ko_id']}/"), ("en", w["url"])] for w in qs}
     render("library_index.html", "/library/")
     for c in site["categories"]:
         render("library_cat.html", c["url"], cat=c)
@@ -386,12 +413,12 @@ def main():
     for i, p in enumerate(posts):
         same = [q for q in posts if q["category"] == p["category"] and q.get("sub") == p.get("sub")]
         k = same.index(p)
-        render("post.html", p["url"], post=p, cat=cats.get(p["category"]), jsonld=ld_post(p, cats.get(p["category"])),
+        render("post.html", p["url"], post=p, cat=cats.get(p["category"]), jsonld=ld_post(p, cats.get(p["category"])), alts=q_alts.get(p["id"]),
                newer=same[k - 1] if k > 0 else None, older=same[k + 1] if k + 1 < len(same) else None)
     render("swedenborg.html", "/swedenborg/",
            items=[p for p in posts if p.get("sub") == "스베덴보리 생애와 신학사상"])
     render("about.html", "/about/")
-    render("en.html", "/en/", lang="en", words_en=words_en["words"], alts=[("en", "/en/"), ("ko", "/")])
+    render("en.html", "/en/", lang="en", words_en=words_en["words"], q_en=q_en["items"], alts=[("en", "/en/"), ("ko", "/")])
     render("search.html", "/search/")
     render("404.html", "/404.html")
     render("offline.html", "/offline/")
@@ -416,6 +443,7 @@ def main():
     urls += [(f"/books/vol-{v["vol"]}/", "") for v in published]
     urls += [(p["url"], p["date"] if DATE_RE.match(p["date"]) else "") for p in posts]
     urls += [("/words/", "")] + [(w["url"], "") for w in words]
+    urls += [("/en/questions/", q_en["updated"])] + [(w["url"], q_en["updated"]) for w in q_en["items"]]
     urls += [("/en/words/", words_en["updated"])] + [(w["url"], words_en["updated"]) for w in words_en["words"]]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sm += [f"<url><loc>{site['domain']}{u}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>" for u, d in urls]
@@ -440,7 +468,9 @@ def main():
             "## 분류별 목록"] + [f"- [{c['name']}]({d}{c['url']}): {len(c['posts'])}편" for c in site["categories"]] + [
             "", "## English", "> The New Jerusalem Mission (Ansan, Korea) explains the inner, spiritual sense of the Bible in the light of Emanuel Swedenborg's writings.",
             f"- [Bible Word Dictionary]({d}/en/words/): the spiritual meaning of {len(words_en['words'])} words of Scripture, each with a short answer, passages and sources"] + [
+            f"- [Free book (PDF): What the Bible's Words Mean]({d}/assets/free/What-the-Bibles-Words-Mean.pdf): fifty words and ten questions, free to copy and share"] + [
             f"- [Arcana Ecclesia, {k['name']} (Kindle)]({k['url']}): verse-by-verse spiritual commentary in English" for k in site.get("kindle") or []] + [
+            f"- [{w['q']}]({d}{w['url']}): {w['a']}" for w in q_en["items"]] + [
             f"- [{w['q']}]({d}{w['url']})" for w in words_en["words"]] + [
             "", "## Optional", f"- [사이트맵]({d}/sitemap.xml)"]
     (OUT / "llms.txt").write_text("\n".join(llms) + "\n", encoding="utf-8")

@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}{{ w.q }} | Arcana Ecclesia{% endblock %}
+{% block description %}{{ w.a }}{% endblock %}
+{% block main %}
+<section class="pagehead"><div class="wrap">
+  <a class="crumb" href="/en/questions/">← Questions of Life and Faith</a>
+  <h1 class="wd-title">{{ w.q }}</h1>
+</div></section>
+<article class="wrap sec we">
+  <p class="we-a">{{ w.a }}</p>
+  {% for p in w.body %}<p>{{ p }}</p>{% endfor %}
+  <h2>Read it in Scripture</h2>
+  <ul>{% for r, t in w.ex %}<li><b>{{ r }}.</b> {{ t }}</li>{% endfor %}</ul>
+  <h2>Words that open this further</h2>
+  <div class="we-rel">{% for r in rel %}<a href="{{ r.url }}">{{ r.word }}</a>{% endfor %}</div>
+  <h2>Other questions</h2>
+  <ul>{% for o in others %}<li><a href="{{ o.url }}">{{ o.q }}</a></li>{% endfor %}</ul>
+  <p class="we-src">Drawn from the writings of Emanuel Swedenborg: {{ w.src_text }}. This article was written with the help of AI for the New Jerusalem Mission.
+  <br><a href="/posts/{{ w.ko_id }}/" lang="ko" hreflang="ko">한국어로 읽기 →</a></p>
+</article>
+{% endblock %}
