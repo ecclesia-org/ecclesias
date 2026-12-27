@@ -362,12 +362,12 @@ html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-r
 .ebook-text ul{margin:0 0 14px;padding-left:20px;color:var(--ink2)}
 .ebook-text li{margin:2px 0}.ebook-text li::marker{color:var(--gold-ink)}
 .ebook-side{flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:14px}
-.ebook-covers{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.ebook-covers{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .ebook-covers img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 16px rgba(28,37,56,.25)}
 .ebook-kakao{margin:6px 0 0;background:#FEE500;color:#191600;font-weight:700;font-size:18px;line-height:1.5;text-align:center;border-radius:6px;padding:12px 14px}
 .ebook-buy{font-size:19px;padding:16px 20px}
 .ebook-ask{text-align:center;font-size:15px;color:var(--mute)}
-@media (max-width:600px){.ebook-sec{padding-top:28px}.ebook{padding:26px 20px}.ebook-text,.ebook-side{flex-basis:100%}.ebook-covers{grid-template-columns:repeat(2,1fr);max-width:300px;margin:0 auto}}
+@media (max-width:600px){.ebook-sec{padding-top:28px}.ebook{padding:26px 20px}.ebook-text,.ebook-side{flex-basis:100%}.ebook-covers{grid-template-columns:repeat(3,1fr);max-width:330px;margin:0 auto}}
 
 /* 영문 표징어 사전 */
 .we{max-width:760px}
@@ -416,3 +416,5 @@ html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-r
 .q-more{text-align:right}
 .q-more small{display:block;margin-top:4px;font-size:15px;line-height:1.5;color:var(--navy)}
 @media(max-width:600px){.q-more{text-align:left}}
+
+.ken-soon{font-size:17px;color:var(--mute);margin-top:12px}

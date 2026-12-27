@@ -42,12 +42,14 @@ stores:
 # 한글 전자책(네이버 스마트스토어) — 첫 화면과 교회비의 화면의 안내 칸. 새 장이 나오면 range와 chapters만 고치면 됩니다.
 ebook:
   url: https://smartstore.naver.com/arcanaecclesia
-  range: 마태복음 1~4장
+  range: 마태복음 1~6장
   chapters:
     - {name: 마태복음 1장, cover: /assets/ebooks/matthew1.jpg}
     - {name: 마태복음 2장, cover: /assets/ebooks/matthew2.jpg}
     - {name: 마태복음 3장, cover: /assets/ebooks/matthew3.jpg}
     - {name: 마태복음 4장, cover: /assets/ebooks/matthew4.jpg}
+    - {name: 마태복음 5장, cover: /assets/ebooks/matthew5.jpg}
+    - {name: 마태복음 6장, cover: /assets/ebooks/matthew6.jpg}
 
 # 말씀 자료실 분류 — 세부 칸(subs)은 글의 sub 값과 같아야 합니다.
 categories:
@@ -84,3 +86,5 @@ kindle:
   - {name: Matthew 2, url: "https://www.amazon.com/dp/B0HWZZJX4X", cover: /assets/books/kindle-matthew2.jpg, from: 92, to: 298}
   - {name: Matthew 3, url: "https://www.amazon.com/dp/B0HX22JYDY", cover: /assets/books/kindle-matthew3.jpg, from: 299, to: 447}
   - {name: Matthew 4, url: "https://www.amazon.com/dp/B0HXMYD6MS", cover: /assets/books/kindle-matthew4.jpg, from: 448, to: 589}
+# 심사 중인 장 — 아마존에 열리면 위 kindle 목록으로 옮기고(주소·표지·항 번호) 여기서 지웁니다.
+kindle_soon: Matthew 5–6
