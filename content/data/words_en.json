@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-31",
  "note": "영문 표징어 사전 — words.json 과 『교회비의』 1~3권 해설을 바탕으로 새로 쓴 글. nos=교회비의 항, ac=스베덴보리 저작 항(원전에서 확인한 것만).",
  "groups": [
   {
@@ -23,7 +23,8 @@
     "star",
     "cloud",
     "rain",
-    "heaven"
+    "heaven",
+    "moon"
    ]
   },
   {
@@ -33,7 +34,8 @@
     "mountain",
     "wilderness",
     "sea",
-    "rock"
+    "rock",
+    "river"
    ]
   },
   {
@@ -57,7 +59,8 @@
     "serpent",
     "dove",
     "fish",
-    "locust"
+    "locust",
+    "eagle"
    ]
   },
   {
@@ -68,7 +71,10 @@
     "bride",
     "hand",
     "eye",
-    "blood"
+    "blood",
+    "mother",
+    "moses",
+    "david"
    ]
   },
   {
@@ -86,7 +92,8 @@
    "slugs": [
     "jerusalem",
     "egypt",
-    "babylon"
+    "babylon",
+    "temple"
    ]
   },
   {
@@ -94,7 +101,15 @@
    "slugs": [
     "baptism",
     "fasting",
-    "twelve"
+    "twelve",
+    "repentance"
+   ]
+  },
+  {
+   "name": "Heaven and Hell",
+   "slugs": [
+    "angel",
+    "satan"
    ]
   }
  ],
@@ -2219,6 +2234,435 @@
     "wilderness",
     "fasting",
     "rain"
+   ]
+  },
+  {
+   "slug": "angel",
+   "word": "Angel",
+   "ko": "천사",
+   "root": "Greek ἄγγελος (angelos) · Hebrew מַלְאָךְ (mal’akh)",
+   "q": "What do angels represent in the Bible?",
+   "a": "An angel means Divine truth that comes from the Lord and reaches people where they are. Angels do not speak from themselves. What is good and true in them is the Lord’s, so when an angel appears in Scripture, something of the Lord Himself is present.",
+   "high": "The Divine truth that goes out from the Lord’s Divine love and is present in the teaching of the Word.",
+   "inner": "Truth from the Lord, at work in heaven and in the church.",
+   "opp": "",
+   "ex": [
+    [
+     "Malachi 3:1",
+     "The angel sent ahead to prepare the way is truth from the Lord’s love, making a person ready for His coming."
+    ],
+    [
+     "Genesis 28:12",
+     "The angels going up and down the ladder are Divine truth, joining what is lowest in us with the Lord above."
+    ],
+    [
+     "Matthew 4:11",
+     "The angels who came to the Lord after His temptation are the Divine truth that was within Him, now serving Him in His human nature."
+    ]
+   ],
+   "life": "We may wait a long time to see wings. But if a verse has ever come to mind at the very moment you needed it, you have been near what this word means. Angels ask for no thanks. They would only want you to look past them, to the One who sent the word.",
+   "nos": [
+    64,
+    399,
+    546,
+    1403
+   ],
+   "ac": [
+    "AC 1925",
+    "AC 3701",
+    "AC 4085",
+    "AC 8192"
+   ],
+   "rel": [
+    "heaven",
+    "star",
+    "light"
+   ]
+  },
+  {
+   "slug": "satan",
+   "word": "Satan",
+   "ko": "사탄",
+   "root": "Greek Σατανᾶς (Satanas) · Hebrew שָׂטָן (satan)",
+   "q": "What is the difference between Satan and the devil in the Bible?",
+   "a": "The devil means evil in the will, the love of self that wants everything for itself. Satan means the falsity in the understanding that grows out of that evil and defends it. They are two sides of hell, one in what we want and the other in what we tell ourselves.",
+   "high": "",
+   "inner": "",
+   "opp": "The false thinking that rises from evil love, and all in hell who are in it.",
+   "ex": [
+    [
+     "Matthew 4:10",
+     "“Go away, Satan” is the Lord turning from the false persuasions that evil brings, and holding to what is Divine."
+    ],
+    [
+     "Revelation 12:9",
+     "The dragon is called both the devil and Satan because evil and the falsity that excuses it work together."
+    ],
+    [
+     "Revelation 2:9",
+     "A “synagogue of Satan” is teaching that has become false, whatever name it goes by."
+    ]
+   ],
+   "life": "It is easy to picture Satan somewhere far off. It is more useful to notice the voice that explains why, this once, the wrong thing is all right. The Lord did not argue with it for long. He answered from the Word and sent it away, and He gives us the same words to use.",
+   "nos": [
+    512,
+    513,
+    1192,
+    1562
+   ],
+   "ac": [
+    "AC 251",
+    "AC 9993"
+   ],
+   "rel": [
+    "serpent",
+    "darkness",
+    "babylon"
+   ]
+  },
+  {
+   "slug": "repentance",
+   "word": "Repentance",
+   "ko": "회개",
+   "root": "Greek μετάνοια (metanoia) · Hebrew שׁוּב (shuv)",
+   "q": "What does it really mean to repent in the Bible?",
+   "a": "To repent is to see a particular evil in yourself, to call it sin, and to stop doing it with the Lord’s help. Sorrow and prayer belong to it, but words alone are not yet repentance. It happens in what we do.",
+   "high": "",
+   "inner": "Turning from evil and falsity in one’s actual life, so that good from the Lord can take their place.",
+   "opp": "",
+   "ex": [
+    [
+     "Matthew 3:8",
+     "“Fruit worthy of repentance” is a life that has changed, because good done from love is the fruit."
+    ],
+    [
+     "Matthew 4:17",
+     "The Lord begins His preaching with this word, since heaven can come near only as evil is put away."
+    ],
+    [
+     "Luke 5:32",
+     "He came to call sinners to repentance: He comes as truth, to make good those who are willing to turn."
+    ]
+   ],
+   "life": "Asking forgiveness for everything at once can be a way of looking at nothing. Choose one thing. Name it before the Lord, ask for His strength, and leave it undone today. One evil truly given up is worth more than a hundred prayers of regret, and tomorrow you can begin again.",
+   "nos": [
+    369,
+    542,
+    962,
+    1436
+   ],
+   "ac": [
+    "AC 8389",
+    "AC 8391",
+    "AC 8393"
+   ],
+   "rel": [
+    "baptism",
+    "fruit",
+    "fasting"
+   ]
+  },
+  {
+   "slug": "temple",
+   "word": "Temple",
+   "ko": "성전",
+   "root": "Greek ναός (naos), ἱερόν (hieron) · Hebrew הֵיכָל (heykal)",
+   "q": "What does the temple represent in the Bible?",
+   "a": "The temple means the Lord’s Divine Human, and from Him heaven and the church. It also means each person in whom the church is alive. House of God and temple are close in meaning, but “house” speaks more of good, and “temple” more of truth.",
+   "high": "The Lord’s Divine Human.",
+   "inner": "Heaven and the church, and the person in whom truth from the Lord is joined with good.",
+   "opp": "A church that keeps its holy name but has lost its good and truth.",
+   "ex": [
+    [
+     "1 Kings 6:1",
+     "The temple Solomon built is the Lord’s Human made one with the Divine, and then the heaven and the church that are from Him."
+    ],
+    [
+     "Jeremiah 7:4",
+     "“The temple of the Lord,” said three times over, is trust in a holy place by people who have not mended their ways."
+    ],
+    [
+     "Matthew 21:12",
+     "Driving out the buyers and sellers is the Lord clearing the church, and the mind, of whatever uses holy things for gain."
+    ]
+   ],
+   "life": "The stones of the first temple were shaped at the quarry, and no hammer was heard while the house went up. Much of what the Lord builds in a person is like that. You may hear nothing for years. Then one day you find there is a quiet place in you where it is possible to pray.",
+   "nos": [
+    100,
+    194,
+    1110,
+    1153
+   ],
+   "ac": [
+    "AC 82",
+    "AC 2048",
+    "AC 3720"
+   ],
+   "rel": [
+    "house",
+    "jerusalem",
+    "heaven",
+    "rock"
+   ]
+  },
+  {
+   "slug": "moon",
+   "word": "Moon",
+   "ko": "달",
+   "root": "Greek σελήνη (selēnē) · Hebrew יָרֵחַ (yareach)",
+   "q": "What does the moon symbolize in the Bible?",
+   "a": "The moon means faith and charity from the Lord: truth that shines because love is behind it. As the moon has its light from the sun, so faith has its light from love, and gives none when that love is gone.",
+   "high": "The Lord as Divine spiritual love, present in Divine truth.",
+   "inner": "Spiritual love, that is, charity toward the neighbor, and the truth of faith that belongs to it.",
+   "opp": "Self-intelligence, a light that people suppose is their own.",
+   "ex": [
+    [
+     "Isaiah 13:10",
+     "The moon that no longer gives light is truth gone dark in a church that has come to its end."
+    ],
+    [
+     "Revelation 6:12",
+     "The moon turned to blood is the truth of faith falsified, when the good that gave it life has been lost."
+    ],
+    [
+     "Revelation 21:23",
+     "The holy city needs neither sun nor moon, because its people no longer trust their own love and cleverness. The Lord is their light."
+    ]
+   ],
+   "life": "There are nights when love for God cannot be felt at all, and only what you know of Him is left. That is moonlight. It is paler than day, but it comes from the same sun, and it is enough to walk home by. Keep doing the kind thing. Morning is not your work.",
+   "nos": [
+    156,
+    537,
+    691,
+    831,
+    880
+   ],
+   "ac": [
+    "AC 1530",
+    "AC 2495",
+    "AC 4060",
+    "AC 4696"
+   ],
+   "rel": [
+    "sun",
+    "star",
+    "light",
+    "darkness"
+   ]
+  },
+  {
+   "slug": "river",
+   "word": "River",
+   "ko": "강",
+   "root": "Greek ποταμός (potamos) · Hebrew נָהָר (nahar)",
+   "q": "What does a river symbolize in the Bible?",
+   "a": "A river means truth in abundance: a rich store of knowledge from the Lord that waters the mind and makes it able to understand. A cup of water is one truth received. A river is truth that keeps coming.",
+   "high": "",
+   "inner": "Plentiful truths and knowledges from the Lord, and the intelligence that grows from them.",
+   "opp": "Falsities in a flood, sweeping a person away.",
+   "ex": [
+    [
+     "Psalm 46:4",
+     "The river whose streams make glad the city of God is truth from the Lord, flowing without end into His church."
+    ],
+    [
+     "Ezekiel 47:9",
+     "Everything lives where the river comes: knowledge that was lifeless comes alive when the Lord’s truth flows into it."
+    ],
+    [
+     "Revelation 8:10–11",
+     "The rivers made bitter by the falling star are truths turned into falsities, which no longer give life."
+    ]
+   ],
+   "life": "Nobody drinks a river. You kneel at the edge and take what your hands will hold, and the water goes on past you to others. If the Bible seems too large to take in, begin with a handful. There will be more tomorrow, and it will not have run dry.",
+   "nos": [
+    347,
+    520,
+    561,
+    1204,
+    1205
+   ],
+   "ac": [
+    "AC 108",
+    "AC 2702",
+    "AC 3051"
+   ],
+   "rel": [
+    "water",
+    "sea",
+    "fish",
+    "tree"
+   ]
+  },
+  {
+   "slug": "eagle",
+   "word": "Eagle",
+   "ko": "독수리",
+   "root": "Greek ἀετός (aetos) · Hebrew נֶשֶׁר (nesher)",
+   "q": "What does the eagle symbolize in the Bible?",
+   "a": "An eagle means intelligence, the power of the mind to rise and see truth from above. It flies high and sees far, as reason does when the Lord lifts it into the light of heaven.",
+   "high": "The Divine wisdom and intelligence that are in the teaching of the Word.",
+   "inner": "Rational understanding of truth, given by the Lord.",
+   "opp": "Clever reasoning that serves what is false.",
+   "ex": [
+    [
+     "Exodus 19:4",
+     "“I bore you on eagles’ wings”: by means of truths the Lord raises His people into the light of heaven."
+    ],
+    [
+     "Isaiah 40:31",
+     "To mount up with wings like eagles is to grow in the understanding of truth, as those do who wait for the Lord."
+    ],
+    [
+     "Revelation 12:14",
+     "The two wings of the great eagle given to the woman are understanding from the Lord, which carries the new church to safety."
+    ]
+   ],
+   "life": "Down on the ground, a trouble fills the whole view. From higher up it has edges. When you cannot see your way, more staring at the problem may not help. Open the Word, ask to be lifted, and look again. The strength in those wings is not yours, and it was never meant to be.",
+   "nos": [
+    702,
+    1058,
+    1067,
+    1633
+   ],
+   "ac": [
+    "AC 3901",
+    "AC 5113",
+    "AC 8764"
+   ],
+   "rel": [
+    "dove",
+    "wilderness",
+    "light",
+    "heaven"
+   ]
+  },
+  {
+   "slug": "mother",
+   "word": "Mother",
+   "ko": "어머니",
+   "root": "Greek μήτηρ (mētēr) · Hebrew אֵם (’em)",
+   "q": "What does “honor your father and mother” mean spiritually?",
+   "a": "Mother means the church, because the church brings us to new birth and feeds us with truth. Father means good and mother means truth. So in the inner sense, to honor father and mother is to love the Lord and His kingdom.",
+   "high": "Divine truth, which is one with the Divine good that is meant by “father.”",
+   "inner": "The church that is in truth joined with good.",
+   "opp": "A church that has fallen away, in which falsity is joined with evil.",
+   "ex": [
+    [
+     "Exodus 20:12",
+     "To honor father and mother is to love what is good and what is true, and above all the Lord from whom they come."
+    ],
+    [
+     "Isaiah 50:1",
+     "The mother who has been sent away is a church that parted from the Lord by its own wrongdoing. He did not leave it."
+    ],
+    [
+     "Isaiah 66:13",
+     "“As a mother comforts her child”: the Lord consoles through the church, giving truth as gently as milk."
+    ]
+   ],
+   "life": "Some people had a mother who made this commandment easy, and some did not. Its deeper meaning is open to both. Whoever first taught you to be kind, or put a true word in your hands, was doing a mother’s work for the Lord. You honor it by passing it on.",
+   "nos": [
+    214,
+    216,
+    1008,
+    1384
+   ],
+   "ac": [
+    "AC 289",
+    "AC 3703",
+    "AC 8897"
+   ],
+   "rel": [
+    "father",
+    "bride",
+    "jerusalem"
+   ]
+  },
+  {
+   "slug": "moses",
+   "word": "Moses",
+   "ko": "모세",
+   "root": "Greek Μωϋσῆς (Mōusēs) · Hebrew מֹשֶׁה (Mosheh)",
+   "q": "What does Moses represent in the Bible?",
+   "a": "Moses represents the Lord as the Divine law, which is the Word. When Moses leads Israel out of Egypt and through the wilderness, it is a picture of how truth from the Lord leads a person out of the old life toward heaven.",
+   "high": "The Lord as Divine truth, the Word itself.",
+   "inner": "The Divine law, and the truth of the Word that guides those who are in faith.",
+   "opp": "",
+   "ex": [
+    [
+     "Exodus 14:16",
+     "Moses lifting his rod over the sea is Divine truth opening a way where our own knowledge can find none."
+    ],
+    [
+     "Numbers 12:3",
+     "He is called the meekest of all men because Divine truth has Divine love within it."
+    ],
+    [
+     "Matthew 17:3",
+     "Moses and Elijah talk with the Lord on the mountain because the whole Word, the Law and the Prophets, speaks of Him."
+    ]
+   ],
+   "life": "Israel complained of Moses almost from the first day, and he went on leading them. The commandments can feel like that: we argue with them, and they are still there in the morning, pointing the same way. They were not given to hold us back. They are the way out of Egypt.",
+   "nos": [
+    104,
+    318,
+    625,
+    1237
+   ],
+   "ac": [
+    "AC 5922",
+    "AC 6752",
+    "AC 7010"
+   ],
+   "rel": [
+    "egypt",
+    "wilderness",
+    "manna",
+    "sea"
+   ]
+  },
+  {
+   "slug": "david",
+   "word": "David",
+   "ko": "다윗",
+   "root": "Greek Δαυίδ (Dauid) · Hebrew דָּוִד (David)",
+   "q": "Why is Jesus called the Son of David?",
+   "a": "David represents the Lord, who took on our human nature, fought against all the hells through temptations, and made His Human Divine. The prophets promise David as king long after David had died, because they are speaking of the Lord.",
+   "high": "The Lord’s Divine Human as to Divine truth, glorified through temptations.",
+   "inner": "The spiritual church, in which faith lives from charity.",
+   "opp": "",
+   "ex": [
+    [
+     "1 Samuel 17:45",
+     "David going to meet the Philistine in the name of the Lord is the Lord in His own combats. The Philistine is faith without charity."
+    ],
+    [
+     "Ezekiel 34:23",
+     "The one shepherd, “My servant David,” is the Lord, who feeds His people with truth."
+    ],
+    [
+     "Matthew 9:27",
+     "The blind men call out to the Son of David because Divine truth in the Lord’s Human can open eyes that do not see."
+    ]
+   ],
+   "life": "David spent most of his life at war, and peace came in the days of his son Solomon. Those who are fighting something in themselves can take heart from that. The struggle is not a sign that the Lord is absent. He has been in this battle before you, and He is the one who wins it.",
+   "nos": [
+    29,
+    532,
+    660,
+    1498,
+    1651
+   ],
+   "ac": [
+    "AC 1888",
+    "AC 5313",
+    "AC 9548"
+   ],
+   "rel": [
+    "shepherd",
+    "jerusalem",
+    "lion"
    ]
   }
  ]
