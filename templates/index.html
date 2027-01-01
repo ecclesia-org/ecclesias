@@ -11,6 +11,7 @@
         <a class="btn btn-gold" href="/sermons/">영해설교 보기</a>
         <a class="btn btn-line" href="/books/">『교회비의』 소개</a>
         {% if site.ebook %}<a class="btn btn-line btn-ebook" href="#ebook">한글 전자책 구매</a>{% endif %}
+        {% if site.swedenborg_ebook %}<a class="btn btn-line btn-ebook" href="#heaven-hell">새 책 『{{ site.swedenborg_ebook.title }}』</a>{% endif %}
       </div>
     </div>
     <div class="hero-stats">
@@ -21,6 +22,7 @@
   </div>
 </section>
 
+{% include "_hh.html" %}
 {% include "_ebook.html" %}
 {% if q_ko %}
 <section class="wrap sec" id="questions">

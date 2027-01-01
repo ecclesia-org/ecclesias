@@ -478,6 +478,7 @@ def main():
             f"- [교회비의]({d}/books/): 사복음서 영적 해설서 — 지금까지 {len(published)}권 출간 ("
             + ", ".join(f"제{v['vol']}권 {v.get('range', '')}" + (f" {v['date']}" if v.get('date') else "") for v in published) + ")",
             *([f"- [교회비의 한글 전자책]({site['ebook']['url']}): 장별 전자책(PDF) {site['ebook']['range']}, 네이버 스마트스토어 판매"] if site.get("ebook") else []),
+            *[f"- [스베덴보리 『{site['swedenborg_ebook']['title']}』 한글 전자책 {b['name']}]({b['url']}): {b['what']}, PDF {b['pages']}쪽, {b['price']}원, 네이버 스마트스토어 판매" for b in site.get("swedenborg_ebook", {}).get("books", [])],
             f"- [말씀 자료실]({d}/library/): 교회비의 맛보기, 영상 대본, 쉽게 풀어 읽는 말씀, 스베덴보리 저작 발췌 (글 {len(posts)}편)",
             f"- [스베덴보리]({d}/swedenborg/): 스베덴보리의 생애와 신학사상",
             f"- [선교회 소개]({d}/about/)", f"- [English]({d}/en/)", "",

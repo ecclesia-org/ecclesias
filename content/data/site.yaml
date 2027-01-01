@@ -51,6 +51,13 @@ ebook:
     - {name: 마태복음 5장, cover: /assets/ebooks/matthew5.jpg}
     - {name: 마태복음 6장, cover: /assets/ebooks/matthew6.jpg}
 
+# 스베덴보리 저작 한글 전자책(네이버 스마트스토어) — 첫 화면·교회비의·스베덴보리 화면의 안내 칸(_hh.html). 책이 더 나오면 books 에 한 덩어리를 더 붙이면 됩니다.
+swedenborg_ebook:
+  title: 천국과 지옥
+  books:
+    - {name: 일반판, what: 스베덴보리의 글을 그대로 담은 판, pages: 438, price: "12,000", cover: /assets/ebooks/hh.jpg, url: "https://smartstore.naver.com/arcanaecclesia/products/13988797225"}
+    - {name: 주석판, what: 본문에 라정채 목자님의 해설 405개를 더한 판, pages: 604, price: "18,000", cover: /assets/ebooks/hh-annotated.jpg, url: "https://smartstore.naver.com/arcanaecclesia/products/13988800997"}
+
 # 말씀 자료실 분류 — 세부 칸(subs)은 글의 sub 값과 같아야 합니다.
 categories:
   - slug: swedenborg-works

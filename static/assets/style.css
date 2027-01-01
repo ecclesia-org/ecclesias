@@ -368,6 +368,13 @@ html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-r
 .ebook-buy{font-size:19px;padding:16px 20px}
 .ebook-ask{text-align:center;font-size:15px;color:var(--mute)}
 @media (max-width:600px){.ebook-sec{padding-top:28px}.ebook{padding:26px 20px}.ebook-text,.ebook-side{flex-basis:100%}.ebook-covers{grid-template-columns:repeat(3,1fr);max-width:330px;margin:0 auto}}
+.hh-side{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.hh-book{display:flex;flex-direction:column;gap:6px;text-align:center}
+.hh-cover img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 16px rgba(28,37,56,.25)}
+.hh-book>b{margin-top:8px;font-size:19px;color:var(--navy)}
+.hh-book>span{font-size:18px;color:var(--ink2)}
+.hh-book .btn{padding-left:10px;padding-right:10px;margin-top:4px}
+@media (max-width:600px){.hh-side{gap:14px}}
 
 /* 영문 표징어 사전 */
 .we{max-width:760px}
